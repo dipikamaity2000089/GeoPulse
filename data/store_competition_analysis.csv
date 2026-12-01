@@ -1,0 +1,4 @@
+StoreName,Nearest_Competitor,Nearest_Competitor_Distance_KM,Competition_Level
+Store A,Store B,1.51,Medium
+Store B,Store A,1.51,Medium
+Store C,Store A,1.51,Medium
