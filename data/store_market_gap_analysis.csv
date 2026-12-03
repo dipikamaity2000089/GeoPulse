@@ -1,0 +1,4 @@
+StoreName,Nearby_Device_Count,Nearby_Activity_Records,Market_Gap_Score,Market_Gap_Level
+Store A,20,192,0.0,Low
+Store B,15,21,25.0,Low
+Store C,0,0,100.0,High
