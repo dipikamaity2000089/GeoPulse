@@ -1,0 +1,4 @@
+StoreName,Nearest_Competitor,Nearest_Competitor_Distance_KM,Competition_Level,Competitor_Impact_Score,Competitor_Impact_Level
+Store A,Store B,1.51,Medium,62.11,High
+Store B,Store A,1.51,Medium,62.11,High
+Store C,Store A,1.51,Medium,62.11,High
