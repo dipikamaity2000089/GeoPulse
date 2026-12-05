@@ -1,0 +1,4 @@
+StoreName,Unique_Devices,Activity_Records,Device_Score,Activity_Score,Performance_Score,Performance_Level,Rank
+Store A,20,164,100.0,100.0,100.0,High,1
+Store B,0,0,0.0,0.0,0.0,Low,2
+Store C,0,0,0.0,0.0,0.0,Low,3
