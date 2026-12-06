@@ -1,0 +1,4 @@
+StoreName,Unique_Devices,Activity_Records,Customer_Demand_Score,Activity_Score,Revenue_Opportunity_Score,Revenue_Opportunity_Level,Rank
+Store A,20,164,100.0,100.0,100.0,High,1
+Store B,0,0,0.0,0.0,0.0,Low,2
+Store C,0,0,0.0,0.0,0.0,Low,3
