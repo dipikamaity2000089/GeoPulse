@@ -1,0 +1,4 @@
+candidate_id,candidate_name,city,original_score,simulated_score,score_difference,original_category,simulated_category,footfall_score,competitor_opportunity_score,cannibalization_score,rent_affordability_score
+CA007,Mumbai Candidate Site 02,Mumbai,85.63,85.63,-0.0,Excellent,Excellent,100.0,56.62,100.0,76.47
+CA007,Mumbai Candidate Site 02,Mumbai,85.63,85.63,-0.0,Excellent,Excellent,100.0,56.62,100.0,76.47
+CA007,Mumbai Candidate Site 02,Mumbai,85.63,81.66,-3.97,Excellent,Excellent,100.0,56.62,100.0,50.0
