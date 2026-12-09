@@ -131,7 +131,7 @@ if not cannibalization_df.empty:
 
     cannibalization_df["Overlap_Classification"] = pd.cut(
         cannibalization_df["Jaccard_Overlap_Percent"],
-        bins=[-0.01, 10, 25, 50, 100],
+        bins=[-0.01, 3.81, 4.98, 6.09, 100],
         labels=[
             "Low Overlap",
             "Moderate Overlap",

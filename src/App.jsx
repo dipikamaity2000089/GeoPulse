@@ -5,6 +5,8 @@ import { loadCSV } from "./csvLoader";
 import FootfallHeatmap from "./FootfallHeatmap";
 import StoreAnalysis from "./StoreAnalysis";
 import MobilityPatterns from "./MobilityPatterns";
+import Cannibalization from "./Cannibalization";
+import CompetitorAnalysis from "./CompetitorAnalysis";
 function App() {
   const [activePage, setActivePage] = useState("Overview");
   const [sidebarOpen, setSidebarOpen] = useState(true);
@@ -203,13 +205,19 @@ function App() {
         </header>
 
      <section style={{ padding: "25px", maxWidth: "1600px", margin: "auto" }}>
-  {activePage === "Footfall Heatmap" ? (
-    <FootfallHeatmap />
-  ) : activePage === "Store Analysis" ? (
-    <StoreAnalysis />
-  ) : activePage === "Mobility Patterns" ? (
-    <MobilityPatterns />
-     ) : activePage === "Overview" ? (
+{activePage === "Footfall Heatmap" ? (
+  <FootfallHeatmap />
+) : activePage === "Store Analysis" ? (
+  <StoreAnalysis />
+) : activePage === "Mobility Patterns" ? (
+  <MobilityPatterns />
+) : activePage === "Cannibalization" ? (
+  <Cannibalization />
+) : activePage === "Competitor Analysis" ? (
+  <CompetitorAnalysis />
+) : activePage === "Overview" ? (
+
+
             <>
               <div style={{ marginBottom: "25px" }}>
                 <h1 style={{ fontSize: "25px", margin: "0 0 8px" }}>
