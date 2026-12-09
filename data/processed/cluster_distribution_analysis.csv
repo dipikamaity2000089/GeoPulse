@@ -1,0 +1,16 @@
+city,cluster_id,candidate_locations,existing_stores,total_locations,existing_store_percentage,candidate_percentage,candidate_to_store_ratio,cluster_composition
+Bengaluru,1,3,3,6,50.0,50.0,1.0,Both Location Types
+Bengaluru,2,1,4,5,80.0,20.0,0.25,Both Location Types
+Bengaluru,3,1,3,4,75.0,25.0,0.33,Both Location Types
+Chennai,1,3,5,8,62.5,37.5,0.6,Both Location Types
+Chennai,2,2,3,5,60.0,40.0,0.67,Both Location Types
+Chennai,3,0,2,2,100.0,0.0,0.0,Existing Stores Only
+London,1,1,3,4,75.0,25.0,0.33,Both Location Types
+London,2,2,3,5,60.0,40.0,0.67,Both Location Types
+London,3,2,4,6,66.67,33.33,0.5,Both Location Types
+Mumbai,1,3,1,4,25.0,75.0,3.0,Both Location Types
+Mumbai,2,1,6,7,85.71,14.29,0.17,Both Location Types
+Mumbai,3,1,3,4,75.0,25.0,0.33,Both Location Types
+Singapore,1,0,5,5,100.0,0.0,0.0,Existing Stores Only
+Singapore,2,2,3,5,60.0,40.0,0.67,Both Location Types
+Singapore,3,3,2,5,40.0,60.0,1.5,Both Location Types
