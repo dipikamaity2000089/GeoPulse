@@ -7,6 +7,7 @@ import StoreAnalysis from "./StoreAnalysis";
 import MobilityPatterns from "./MobilityPatterns";
 import Cannibalization from "./Cannibalization";
 import CompetitorAnalysis from "./CompetitorAnalysis";
+import StoreRecommendations from "./StoreRecommendations";
 function App() {
   const [activePage, setActivePage] = useState("Overview");
   const [sidebarOpen, setSidebarOpen] = useState(true);
@@ -209,6 +210,8 @@ function App() {
   <FootfallHeatmap />
 ) : activePage === "Store Analysis" ? (
   <StoreAnalysis />
+) : activePage === "Store Recommendations" ? (
+  <StoreRecommendations />
 ) : activePage === "Mobility Patterns" ? (
   <MobilityPatterns />
 ) : activePage === "Cannibalization" ? (
