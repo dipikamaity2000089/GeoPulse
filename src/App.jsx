@@ -8,6 +8,7 @@ import MobilityPatterns from "./MobilityPatterns";
 import Cannibalization from "./Cannibalization";
 import CompetitorAnalysis from "./CompetitorAnalysis";
 import StoreRecommendations from "./StoreRecommendations";
+import LocationSimulator from "./LocationSimulator";
 function App() {
   const [activePage, setActivePage] = useState("Overview");
   const [sidebarOpen, setSidebarOpen] = useState(true);
@@ -218,6 +219,8 @@ function App() {
   <Cannibalization />
 ) : activePage === "Competitor Analysis" ? (
   <CompetitorAnalysis />
+) : activePage === "Location Simulator" ? (
+  <LocationSimulator />
 ) : activePage === "Overview" ? (
 
 
