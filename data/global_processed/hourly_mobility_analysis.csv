@@ -1,0 +1,121 @@
+City,Arrival_Hour,Total_Visits,Unique_Devices,Average_Dwell_Minutes,Country,State_Region
+Bengaluru,9,224,176,91.02,India,Karnataka
+Bengaluru,10,354,248,95.49,India,Karnataka
+Bengaluru,11,600,335,92.32,India,Karnataka
+Bengaluru,12,743,386,95.49,India,Karnataka
+Bengaluru,13,573,340,93.43,India,Karnataka
+Bengaluru,14,497,305,96.02,India,Karnataka
+Bengaluru,15,589,355,97.59,India,Karnataka
+Bengaluru,16,740,384,94.68,India,Karnataka
+Bengaluru,17,921,417,96.31,India,Karnataka
+Bengaluru,18,964,441,96.23,India,Karnataka
+Bengaluru,19,766,406,98.8,India,Karnataka
+Bengaluru,20,432,283,91.78,India,Karnataka
+Chennai,9,2195,1767,96.74,India,Tamil Nadu
+Chennai,10,3673,2565,95.0,India,Tamil Nadu
+Chennai,11,5812,3414,94.48,India,Tamil Nadu
+Chennai,12,7440,3878,95.27,India,Tamil Nadu
+Chennai,13,5902,3441,95.15,India,Tamil Nadu
+Chennai,14,5166,3212,94.78,India,Tamil Nadu
+Chennai,15,5931,3479,95.46,India,Tamil Nadu
+Chennai,16,7301,3829,95.46,India,Tamil Nadu
+Chennai,17,8891,4125,94.84,India,Tamil Nadu
+Chennai,18,9603,4241,94.76,India,Tamil Nadu
+Chennai,19,7337,3845,94.16,India,Tamil Nadu
+Chennai,20,4411,2905,94.96,India,Tamil Nadu
+Chicago,9,209,163,99.63,United States,Illinois
+Chicago,10,359,254,94.64,United States,Illinois
+Chicago,11,578,334,92.69,United States,Illinois
+Chicago,12,748,385,93.87,United States,Illinois
+Chicago,13,622,353,96.09,United States,Illinois
+Chicago,14,497,321,93.85,United States,Illinois
+Chicago,15,613,348,93.93,United States,Illinois
+Chicago,16,697,392,95.71,United States,Illinois
+Chicago,17,875,419,94.73,United States,Illinois
+Chicago,18,999,412,92.56,United States,Illinois
+Chicago,19,756,390,93.04,United States,Illinois
+Chicago,20,458,293,94.11,United States,Illinois
+Dubai,9,246,200,91.06,United Arab Emirates,Dubai
+Dubai,10,342,242,92.74,United Arab Emirates,Dubai
+Dubai,11,591,347,95.51,United Arab Emirates,Dubai
+Dubai,12,779,390,94.22,United Arab Emirates,Dubai
+Dubai,13,588,341,94.12,United Arab Emirates,Dubai
+Dubai,14,556,342,91.85,United Arab Emirates,Dubai
+Dubai,15,579,349,94.28,United Arab Emirates,Dubai
+Dubai,16,718,382,95.38,United Arab Emirates,Dubai
+Dubai,17,929,409,95.75,United Arab Emirates,Dubai
+Dubai,18,919,415,97.47,United Arab Emirates,Dubai
+Dubai,19,715,379,93.96,United Arab Emirates,Dubai
+Dubai,20,461,296,97.42,United Arab Emirates,Dubai
+London,9,246,192,97.65,United Kingdom,England
+London,10,341,249,96.16,United Kingdom,England
+London,11,609,347,93.87,United Kingdom,England
+London,12,703,381,96.37,United Kingdom,England
+London,13,573,340,97.56,United Kingdom,England
+London,14,484,306,96.15,United Kingdom,England
+London,15,574,348,93.24,United Kingdom,England
+London,16,734,384,95.64,United Kingdom,England
+London,17,871,432,93.27,United Kingdom,England
+London,18,937,424,94.27,United Kingdom,England
+London,19,774,376,98.79,United Kingdom,England
+London,20,447,298,93.73,United Kingdom,England
+Manchester,9,204,167,100.51,United Kingdom,England
+Manchester,10,347,252,98.6,United Kingdom,England
+Manchester,11,587,340,96.01,United Kingdom,England
+Manchester,12,767,396,96.13,United Kingdom,England
+Manchester,13,583,344,94.83,United Kingdom,England
+Manchester,14,557,335,96.29,United Kingdom,England
+Manchester,15,562,338,93.81,United Kingdom,England
+Manchester,16,712,392,94.35,United Kingdom,England
+Manchester,17,905,426,95.26,United Kingdom,England
+Manchester,18,868,411,95.67,United Kingdom,England
+Manchester,19,689,379,94.74,United Kingdom,England
+Manchester,20,465,296,92.47,United Kingdom,England
+Mumbai,9,239,193,91.38,India,Maharashtra
+Mumbai,10,379,275,95.24,India,Maharashtra
+Mumbai,11,598,350,96.78,India,Maharashtra
+Mumbai,12,765,401,95.24,India,Maharashtra
+Mumbai,13,580,347,93.83,India,Maharashtra
+Mumbai,14,530,340,93.35,India,Maharashtra
+Mumbai,15,560,347,98.88,India,Maharashtra
+Mumbai,16,756,394,92.91,India,Maharashtra
+Mumbai,17,883,406,96.96,India,Maharashtra
+Mumbai,18,927,417,95.39,India,Maharashtra
+Mumbai,19,717,381,93.41,India,Maharashtra
+Mumbai,20,409,291,92.69,India,Maharashtra
+New York,9,197,160,99.34,United States,New York
+New York,10,371,269,94.53,United States,New York
+New York,11,561,340,96.22,United States,New York
+New York,12,761,389,97.92,United States,New York
+New York,13,579,341,96.66,United States,New York
+New York,14,486,316,92.79,United States,New York
+New York,15,606,358,95.35,United States,New York
+New York,16,686,378,95.99,United States,New York
+New York,17,913,421,90.5,United States,New York
+New York,18,922,410,94.0,United States,New York
+New York,19,682,377,95.74,United States,New York
+New York,20,464,298,95.08,United States,New York
+Singapore,9,223,179,98.13,Singapore,Singapore
+Singapore,10,362,257,97.07,Singapore,Singapore
+Singapore,11,570,347,94.42,Singapore,Singapore
+Singapore,12,720,376,96.67,Singapore,Singapore
+Singapore,13,604,347,97.97,Singapore,Singapore
+Singapore,14,561,346,91.93,Singapore,Singapore
+Singapore,15,602,347,96.55,Singapore,Singapore
+Singapore,16,708,369,93.84,Singapore,Singapore
+Singapore,17,800,389,94.91,Singapore,Singapore
+Singapore,18,957,434,95.77,Singapore,Singapore
+Singapore,19,723,389,97.15,Singapore,Singapore
+Singapore,20,454,302,96.74,Singapore,Singapore
+Sydney,9,222,177,95.15,Australia,New South Wales
+Sydney,10,395,277,92.6,Australia,New South Wales
+Sydney,11,646,346,95.11,Australia,New South Wales
+Sydney,12,762,391,96.16,Australia,New South Wales
+Sydney,13,597,339,95.28,Australia,New South Wales
+Sydney,14,520,311,94.32,Australia,New South Wales
+Sydney,15,612,358,93.24,Australia,New South Wales
+Sydney,16,754,386,96.58,Australia,New South Wales
+Sydney,17,891,425,95.15,Australia,New South Wales
+Sydney,18,927,423,92.92,Australia,New South Wales
+Sydney,19,749,384,92.91,Australia,New South Wales
+Sydney,20,439,295,93.7,Australia,New South Wales

@@ -1,0 +1,1001 @@
+City,Store_ID,Total_Visits,Unique_Visitors,Repeat_Visitors,Country,State_Region,Repeat_Visitor_Percent
+Bengaluru,ST110,70,26,8,India,Karnataka,30.77
+Bengaluru,ST124,79,43,13,India,Karnataka,30.23
+Bengaluru,ST144,63,33,8,India,Karnataka,24.24
+Bengaluru,ST121,107,58,14,India,Karnataka,24.14
+Bengaluru,ST188,49,27,6,India,Karnataka,22.22
+Bengaluru,ST195,48,23,5,India,Karnataka,21.74
+Bengaluru,ST130,95,51,11,India,Karnataka,21.57
+Bengaluru,ST191,45,33,7,India,Karnataka,21.21
+Bengaluru,ST139,135,82,17,India,Karnataka,20.73
+Bengaluru,ST108,53,29,6,India,Karnataka,20.69
+Bengaluru,ST141,50,34,7,India,Karnataka,20.59
+Bengaluru,ST113,109,71,14,India,Karnataka,19.72
+Bengaluru,ST183,99,56,11,India,Karnataka,19.64
+Bengaluru,ST123,107,67,13,India,Karnataka,19.4
+Bengaluru,ST190,87,52,10,India,Karnataka,19.23
+Bengaluru,ST193,70,47,9,India,Karnataka,19.15
+Bengaluru,ST145,131,68,13,India,Karnataka,19.12
+Bengaluru,ST184,114,79,15,India,Karnataka,18.99
+Bengaluru,ST127,81,58,11,India,Karnataka,18.97
+Bengaluru,ST129,126,75,14,India,Karnataka,18.67
+Bengaluru,ST165,101,65,12,India,Karnataka,18.46
+Bengaluru,ST187,104,65,12,India,Karnataka,18.46
+Bengaluru,ST142,99,60,11,India,Karnataka,18.33
+Bengaluru,ST174,66,51,9,India,Karnataka,17.65
+Bengaluru,ST177,102,57,10,India,Karnataka,17.54
+Bengaluru,ST178,146,80,14,India,Karnataka,17.5
+Bengaluru,ST192,137,86,15,India,Karnataka,17.44
+Bengaluru,ST176,68,46,8,India,Karnataka,17.39
+Bengaluru,ST182,92,58,10,India,Karnataka,17.24
+Bengaluru,ST146,90,64,11,India,Karnataka,17.19
+Bengaluru,ST160,96,64,11,India,Karnataka,17.19
+Bengaluru,ST114,63,41,7,India,Karnataka,17.07
+Bengaluru,ST140,104,59,10,India,Karnataka,16.95
+Bengaluru,ST120,77,48,8,India,Karnataka,16.67
+Bengaluru,ST128,65,42,7,India,Karnataka,16.67
+Bengaluru,ST180,39,24,4,India,Karnataka,16.67
+Bengaluru,ST185,95,60,10,India,Karnataka,16.67
+Bengaluru,ST162,62,43,7,India,Karnataka,16.28
+Bengaluru,ST186,78,44,7,India,Karnataka,15.91
+Bengaluru,ST151,122,89,14,India,Karnataka,15.73
+Bengaluru,ST153,68,51,8,India,Karnataka,15.69
+Bengaluru,ST157,62,45,7,India,Karnataka,15.56
+Bengaluru,ST105,89,58,9,India,Karnataka,15.52
+Bengaluru,ST115,42,26,4,India,Karnataka,15.38
+Bengaluru,ST199,84,65,10,India,Karnataka,15.38
+Bengaluru,ST135,81,59,9,India,Karnataka,15.25
+Bengaluru,ST189,88,61,9,India,Karnataka,14.75
+Bengaluru,ST106,85,48,7,India,Karnataka,14.58
+Bengaluru,ST149,92,62,9,India,Karnataka,14.52
+Bengaluru,ST172,64,42,6,India,Karnataka,14.29
+Bengaluru,ST154,82,57,8,India,Karnataka,14.04
+Bengaluru,ST169,77,50,7,India,Karnataka,14.0
+Bengaluru,ST175,103,72,10,India,Karnataka,13.89
+Bengaluru,ST181,125,72,10,India,Karnataka,13.89
+Bengaluru,ST155,32,22,3,India,Karnataka,13.64
+Bengaluru,ST107,32,23,3,India,Karnataka,13.04
+Bengaluru,ST133,90,62,8,India,Karnataka,12.9
+Bengaluru,ST137,90,62,8,India,Karnataka,12.9
+Bengaluru,ST126,80,55,7,India,Karnataka,12.73
+Bengaluru,ST159,74,48,6,India,Karnataka,12.5
+Bengaluru,ST179,29,16,2,India,Karnataka,12.5
+Bengaluru,ST116,65,50,6,India,Karnataka,12.0
+Bengaluru,ST200,101,75,9,India,Karnataka,12.0
+Bengaluru,ST118,79,59,7,India,Karnataka,11.86
+Bengaluru,ST168,75,60,7,India,Karnataka,11.67
+Bengaluru,ST163,56,43,5,India,Karnataka,11.63
+Bengaluru,ST138,102,78,9,India,Karnataka,11.54
+Bengaluru,ST164,74,53,6,India,Karnataka,11.32
+Bengaluru,ST102,73,54,6,India,Karnataka,11.11
+Bengaluru,ST111,25,18,2,India,Karnataka,11.11
+Bengaluru,ST112,34,27,3,India,Karnataka,11.11
+Bengaluru,ST101,76,56,6,India,Karnataka,10.71
+Bengaluru,ST131,24,19,2,India,Karnataka,10.53
+Bengaluru,ST148,62,48,5,India,Karnataka,10.42
+Bengaluru,ST171,70,48,5,India,Karnataka,10.42
+Bengaluru,ST147,40,29,3,India,Karnataka,10.34
+Bengaluru,ST125,87,68,7,India,Karnataka,10.29
+Bengaluru,ST150,70,50,5,India,Karnataka,10.0
+Bengaluru,ST198,81,70,7,India,Karnataka,10.0
+Bengaluru,ST109,79,61,6,India,Karnataka,9.84
+Bengaluru,ST161,71,51,5,India,Karnataka,9.8
+Bengaluru,ST104,30,21,2,India,Karnataka,9.52
+Bengaluru,ST117,62,54,5,India,Karnataka,9.26
+Bengaluru,ST119,56,44,4,India,Karnataka,9.09
+Bengaluru,ST136,51,34,3,India,Karnataka,8.82
+Bengaluru,ST134,62,46,4,India,Karnataka,8.7
+Bengaluru,ST143,37,23,2,India,Karnataka,8.7
+Bengaluru,ST196,66,48,4,India,Karnataka,8.33
+Bengaluru,ST103,44,38,3,India,Karnataka,7.89
+Bengaluru,ST152,95,76,6,India,Karnataka,7.89
+Bengaluru,ST173,53,41,3,India,Karnataka,7.32
+Bengaluru,ST156,86,73,5,India,Karnataka,6.85
+Bengaluru,ST122,39,30,2,India,Karnataka,6.67
+Bengaluru,ST194,57,47,3,India,Karnataka,6.38
+Bengaluru,ST166,36,32,2,India,Karnataka,6.25
+Bengaluru,ST197,69,50,3,India,Karnataka,6.0
+Bengaluru,ST132,54,51,3,India,Karnataka,5.88
+Bengaluru,ST167,22,18,1,India,Karnataka,5.56
+Bengaluru,ST170,23,22,1,India,Karnataka,4.55
+Bengaluru,ST158,24,23,1,India,Karnataka,4.35
+Chennai,ST021,916,572,104,India,Tamil Nadu,18.18
+Chennai,ST039,974,599,105,India,Tamil Nadu,17.53
+Chennai,ST098,1065,685,119,India,Tamil Nadu,17.37
+Chennai,ST078,1017,678,117,India,Tamil Nadu,17.26
+Chennai,ST053,1066,661,114,India,Tamil Nadu,17.25
+Chennai,ST033,1100,754,130,India,Tamil Nadu,17.24
+Chennai,ST016,698,436,73,India,Tamil Nadu,16.74
+Chennai,ST089,895,577,96,India,Tamil Nadu,16.64
+Chennai,ST092,1135,762,126,India,Tamil Nadu,16.54
+Chennai,ST083,903,581,96,India,Tamil Nadu,16.52
+Chennai,ST051,1115,705,116,India,Tamil Nadu,16.45
+Chennai,ST035,1167,773,127,India,Tamil Nadu,16.43
+Chennai,ST038,1102,737,120,India,Tamil Nadu,16.28
+Chennai,ST072,899,554,90,India,Tamil Nadu,16.25
+Chennai,ST025,1118,766,124,India,Tamil Nadu,16.19
+Chennai,ST030,763,501,81,India,Tamil Nadu,16.17
+Chennai,ST042,1090,736,118,India,Tamil Nadu,16.03
+Chennai,ST060,1044,724,116,India,Tamil Nadu,16.02
+Chennai,ST099,1216,796,127,India,Tamil Nadu,15.95
+Chennai,ST012,513,328,52,India,Tamil Nadu,15.85
+Chennai,ST071,821,527,83,India,Tamil Nadu,15.75
+Chennai,ST100,986,685,107,India,Tamil Nadu,15.62
+Chennai,ST002,870,574,89,India,Tamil Nadu,15.51
+Chennai,ST029,1079,752,116,India,Tamil Nadu,15.43
+Chennai,ST084,1016,689,106,India,Tamil Nadu,15.38
+Chennai,ST065,1125,772,118,India,Tamil Nadu,15.28
+Chennai,ST075,882,583,89,India,Tamil Nadu,15.27
+Chennai,ST046,941,642,98,India,Tamil Nadu,15.26
+Chennai,ST057,630,427,65,India,Tamil Nadu,15.22
+Chennai,ST047,388,244,37,India,Tamil Nadu,15.16
+Chennai,ST005,872,594,90,India,Tamil Nadu,15.15
+Chennai,ST027,915,589,89,India,Tamil Nadu,15.11
+Chennai,ST040,956,617,93,India,Tamil Nadu,15.07
+Chennai,ST013,957,618,93,India,Tamil Nadu,15.05
+Chennai,ST001,884,608,91,India,Tamil Nadu,14.97
+Chennai,ST018,906,625,93,India,Tamil Nadu,14.88
+Chennai,ST064,927,646,95,India,Tamil Nadu,14.71
+Chennai,ST049,899,607,89,India,Tamil Nadu,14.66
+Chennai,ST045,767,548,80,India,Tamil Nadu,14.6
+Chennai,ST074,605,418,61,India,Tamil Nadu,14.59
+Chennai,ST082,722,482,70,India,Tamil Nadu,14.52
+Chennai,ST026,833,579,84,India,Tamil Nadu,14.51
+Chennai,ST094,923,628,91,India,Tamil Nadu,14.49
+Chennai,ST032,696,471,68,India,Tamil Nadu,14.44
+Chennai,ST022,490,312,45,India,Tamil Nadu,14.42
+Chennai,ST006,599,382,55,India,Tamil Nadu,14.4
+Chennai,ST003,584,410,59,India,Tamil Nadu,14.39
+Chennai,ST052,1065,746,107,India,Tamil Nadu,14.34
+Chennai,ST019,622,434,62,India,Tamil Nadu,14.29
+Chennai,ST056,820,553,79,India,Tamil Nadu,14.29
+Chennai,ST062,697,462,66,India,Tamil Nadu,14.29
+Chennai,ST085,889,599,85,India,Tamil Nadu,14.19
+Chennai,ST024,746,503,71,India,Tamil Nadu,14.12
+Chennai,ST097,591,393,55,India,Tamil Nadu,13.99
+Chennai,ST017,865,574,80,India,Tamil Nadu,13.94
+Chennai,ST076,695,481,67,India,Tamil Nadu,13.93
+Chennai,ST077,867,587,81,India,Tamil Nadu,13.8
+Chennai,ST037,750,518,71,India,Tamil Nadu,13.71
+Chennai,ST043,340,219,30,India,Tamil Nadu,13.7
+Chennai,ST041,649,476,65,India,Tamil Nadu,13.66
+Chennai,ST090,865,628,85,India,Tamil Nadu,13.54
+Chennai,ST068,741,503,68,India,Tamil Nadu,13.52
+Chennai,ST059,600,400,54,India,Tamil Nadu,13.5
+Chennai,ST096,649,437,59,India,Tamil Nadu,13.5
+Chennai,ST093,819,558,75,India,Tamil Nadu,13.44
+Chennai,ST063,509,350,46,India,Tamil Nadu,13.14
+Chennai,ST058,707,480,63,India,Tamil Nadu,13.12
+Chennai,ST081,933,640,84,India,Tamil Nadu,13.12
+Chennai,ST050,581,406,53,India,Tamil Nadu,13.05
+Chennai,ST023,731,507,66,India,Tamil Nadu,13.02
+Chennai,ST087,839,616,80,India,Tamil Nadu,12.99
+Chennai,ST036,580,388,50,India,Tamil Nadu,12.89
+Chennai,ST015,415,274,35,India,Tamil Nadu,12.77
+Chennai,ST014,528,345,44,India,Tamil Nadu,12.75
+Chennai,ST008,577,401,51,India,Tamil Nadu,12.72
+Chennai,ST034,642,441,55,India,Tamil Nadu,12.47
+Chennai,ST028,586,427,52,India,Tamil Nadu,12.18
+Chennai,ST054,773,544,66,India,Tamil Nadu,12.13
+Chennai,ST067,316,207,25,India,Tamil Nadu,12.08
+Chennai,ST048,684,477,57,India,Tamil Nadu,11.95
+Chennai,ST044,434,310,37,India,Tamil Nadu,11.94
+Chennai,ST069,594,433,51,India,Tamil Nadu,11.78
+Chennai,ST011,236,153,18,India,Tamil Nadu,11.76
+Chennai,ST091,564,430,50,India,Tamil Nadu,11.63
+Chennai,ST088,317,224,26,India,Tamil Nadu,11.61
+Chennai,ST009,760,527,61,India,Tamil Nadu,11.57
+Chennai,ST086,625,459,53,India,Tamil Nadu,11.55
+Chennai,ST080,482,334,38,India,Tamil Nadu,11.38
+Chennai,ST061,737,510,58,India,Tamil Nadu,11.37
+Chennai,ST079,287,204,23,India,Tamil Nadu,11.27
+Chennai,ST070,440,302,34,India,Tamil Nadu,11.26
+Chennai,ST010,398,291,32,India,Tamil Nadu,11.0
+Chennai,ST020,630,459,48,India,Tamil Nadu,10.46
+Chennai,ST055,374,272,27,India,Tamil Nadu,9.93
+Chennai,ST066,289,210,20,India,Tamil Nadu,9.52
+Chennai,ST073,392,284,27,India,Tamil Nadu,9.51
+Chennai,ST095,326,246,23,India,Tamil Nadu,9.35
+Chennai,ST007,394,286,24,India,Tamil Nadu,8.39
+Chennai,ST031,380,289,24,India,Tamil Nadu,8.3
+Chennai,ST004,263,205,15,India,Tamil Nadu,7.32
+Chicago,ST697,102,50,13,United States,Illinois,26.0
+Chicago,ST623,40,24,6,United States,Illinois,25.0
+Chicago,ST652,55,33,8,United States,Illinois,24.24
+Chicago,ST680,62,39,9,United States,Illinois,23.08
+Chicago,ST674,113,74,17,United States,Illinois,22.97
+Chicago,ST629,121,72,16,United States,Illinois,22.22
+Chicago,ST668,129,77,17,United States,Illinois,22.08
+Chicago,ST620,160,87,19,United States,Illinois,21.84
+Chicago,ST695,128,69,15,United States,Illinois,21.74
+Chicago,ST643,99,53,11,United States,Illinois,20.75
+Chicago,ST682,85,53,11,United States,Illinois,20.75
+Chicago,ST660,97,60,12,United States,Illinois,20.0
+Chicago,ST621,70,41,8,United States,Illinois,19.51
+Chicago,ST673,63,41,8,United States,Illinois,19.51
+Chicago,ST610,120,77,15,United States,Illinois,19.48
+Chicago,ST639,100,63,12,United States,Illinois,19.05
+Chicago,ST647,95,63,12,United States,Illinois,19.05
+Chicago,ST653,117,74,14,United States,Illinois,18.92
+Chicago,ST612,111,69,13,United States,Illinois,18.84
+Chicago,ST678,89,59,11,United States,Illinois,18.64
+Chicago,ST686,73,43,8,United States,Illinois,18.6
+Chicago,ST609,102,60,11,United States,Illinois,18.33
+Chicago,ST651,59,33,6,United States,Illinois,18.18
+Chicago,ST685,70,56,10,United States,Illinois,17.86
+Chicago,ST667,101,62,11,United States,Illinois,17.74
+Chicago,ST654,102,70,12,United States,Illinois,17.14
+Chicago,ST630,138,82,14,United States,Illinois,17.07
+Chicago,ST690,64,41,7,United States,Illinois,17.07
+Chicago,ST631,116,67,11,United States,Illinois,16.42
+Chicago,ST641,88,49,8,United States,Illinois,16.33
+Chicago,ST646,70,49,8,United States,Illinois,16.33
+Chicago,ST605,63,31,5,United States,Illinois,16.13
+Chicago,ST677,88,63,10,United States,Illinois,15.87
+Chicago,ST603,46,38,6,United States,Illinois,15.79
+Chicago,ST628,47,38,6,United States,Illinois,15.79
+Chicago,ST611,114,64,10,United States,Illinois,15.62
+Chicago,ST656,96,59,9,United States,Illinois,15.25
+Chicago,ST608,60,46,7,United States,Illinois,15.22
+Chicago,ST689,64,46,7,United States,Illinois,15.22
+Chicago,ST696,83,55,8,United States,Illinois,14.55
+Chicago,ST602,94,69,10,United States,Illinois,14.49
+Chicago,ST657,72,42,6,United States,Illinois,14.29
+Chicago,ST661,68,42,6,United States,Illinois,14.29
+Chicago,ST675,70,49,7,United States,Illinois,14.29
+Chicago,ST698,60,42,6,United States,Illinois,14.29
+Chicago,ST637,85,57,8,United States,Illinois,14.04
+Chicago,ST638,49,36,5,United States,Illinois,13.89
+Chicago,ST655,94,65,9,United States,Illinois,13.85
+Chicago,ST613,51,29,4,United States,Illinois,13.79
+Chicago,ST636,29,22,3,United States,Illinois,13.64
+Chicago,ST700,111,66,9,United States,Illinois,13.64
+Chicago,ST616,81,52,7,United States,Illinois,13.46
+Chicago,ST671,100,67,9,United States,Illinois,13.43
+Chicago,ST644,84,60,8,United States,Illinois,13.33
+Chicago,ST625,101,69,9,United States,Illinois,13.04
+Chicago,ST672,39,23,3,United States,Illinois,13.04
+Chicago,ST683,32,23,3,United States,Illinois,13.04
+Chicago,ST692,46,31,4,United States,Illinois,12.9
+Chicago,ST645,56,39,5,United States,Illinois,12.82
+Chicago,ST669,62,39,5,United States,Illinois,12.82
+Chicago,ST687,74,55,7,United States,Illinois,12.73
+Chicago,ST624,76,56,7,United States,Illinois,12.5
+Chicago,ST658,76,48,6,United States,Illinois,12.5
+Chicago,ST632,98,66,8,United States,Illinois,12.12
+Chicago,ST666,96,67,8,United States,Illinois,11.94
+Chicago,ST670,68,52,6,United States,Illinois,11.54
+Chicago,ST626,62,35,4,United States,Illinois,11.43
+Chicago,ST650,106,88,10,United States,Illinois,11.36
+Chicago,ST664,75,44,5,United States,Illinois,11.36
+Chicago,ST622,43,36,4,United States,Illinois,11.11
+Chicago,ST640,91,63,7,United States,Illinois,11.11
+Chicago,ST688,98,63,7,United States,Illinois,11.11
+Chicago,ST691,63,46,5,United States,Illinois,10.87
+Chicago,ST665,50,37,4,United States,Illinois,10.81
+Chicago,ST681,38,28,3,United States,Illinois,10.71
+Chicago,ST615,82,68,7,United States,Illinois,10.29
+Chicago,ST649,75,51,5,United States,Illinois,9.8
+Chicago,ST614,52,42,4,United States,Illinois,9.52
+Chicago,ST659,83,64,6,United States,Illinois,9.38
+Chicago,ST642,73,57,5,United States,Illinois,8.77
+Chicago,ST606,63,48,4,United States,Illinois,8.33
+Chicago,ST619,66,49,4,United States,Illinois,8.16
+Chicago,ST634,70,52,4,United States,Illinois,7.69
+Chicago,ST684,101,81,6,United States,Illinois,7.41
+Chicago,ST618,56,41,3,United States,Illinois,7.32
+Chicago,ST648,65,55,4,United States,Illinois,7.27
+Chicago,ST635,18,15,1,United States,Illinois,6.67
+Chicago,ST679,59,45,3,United States,Illinois,6.67
+Chicago,ST617,51,46,3,United States,Illinois,6.52
+Chicago,ST693,61,48,3,United States,Illinois,6.25
+Chicago,ST699,24,16,1,United States,Illinois,6.25
+Chicago,ST607,45,35,2,United States,Illinois,5.71
+Chicago,ST627,47,38,2,United States,Illinois,5.26
+Chicago,ST633,23,22,1,United States,Illinois,4.55
+Chicago,ST663,27,24,1,United States,Illinois,4.17
+Chicago,ST694,56,49,2,United States,Illinois,4.08
+Chicago,ST601,36,28,1,United States,Illinois,3.57
+Chicago,ST604,42,37,1,United States,Illinois,2.7
+Chicago,ST662,19,19,0,United States,Illinois,0.0
+Chicago,ST676,19,19,0,United States,Illinois,0.0
+Dubai,ST787,74,34,10,United Arab Emirates,Dubai,29.41
+Dubai,ST748,127,74,17,United Arab Emirates,Dubai,22.97
+Dubai,ST721,140,72,16,United Arab Emirates,Dubai,22.22
+Dubai,ST714,98,52,11,United Arab Emirates,Dubai,21.15
+Dubai,ST712,110,71,15,United Arab Emirates,Dubai,21.13
+Dubai,ST708,67,43,9,United Arab Emirates,Dubai,20.93
+Dubai,ST746,121,79,16,United Arab Emirates,Dubai,20.25
+Dubai,ST720,49,35,7,United Arab Emirates,Dubai,20.0
+Dubai,ST747,82,55,11,United Arab Emirates,Dubai,20.0
+Dubai,ST790,96,70,14,United Arab Emirates,Dubai,20.0
+Dubai,ST733,123,73,14,United Arab Emirates,Dubai,19.18
+Dubai,ST752,116,69,13,United Arab Emirates,Dubai,18.84
+Dubai,ST750,173,101,19,United Arab Emirates,Dubai,18.81
+Dubai,ST713,115,80,15,United Arab Emirates,Dubai,18.75
+Dubai,ST743,91,59,11,United Arab Emirates,Dubai,18.64
+Dubai,ST786,106,59,11,United Arab Emirates,Dubai,18.64
+Dubai,ST785,76,43,8,United Arab Emirates,Dubai,18.6
+Dubai,ST800,130,81,15,United Arab Emirates,Dubai,18.52
+Dubai,ST784,133,87,16,United Arab Emirates,Dubai,18.39
+Dubai,ST788,75,49,9,United Arab Emirates,Dubai,18.37
+Dubai,ST725,135,77,14,United Arab Emirates,Dubai,18.18
+Dubai,ST766,97,67,12,United Arab Emirates,Dubai,17.91
+Dubai,ST702,140,84,15,United Arab Emirates,Dubai,17.86
+Dubai,ST782,45,28,5,United Arab Emirates,Dubai,17.86
+Dubai,ST754,105,62,11,United Arab Emirates,Dubai,17.74
+Dubai,ST704,108,68,12,United Arab Emirates,Dubai,17.65
+Dubai,ST775,97,57,10,United Arab Emirates,Dubai,17.54
+Dubai,ST753,92,52,9,United Arab Emirates,Dubai,17.31
+Dubai,ST723,94,64,11,United Arab Emirates,Dubai,17.19
+Dubai,ST773,84,64,11,United Arab Emirates,Dubai,17.19
+Dubai,ST706,56,35,6,United Arab Emirates,Dubai,17.14
+Dubai,ST799,119,72,12,United Arab Emirates,Dubai,16.67
+Dubai,ST728,125,85,14,United Arab Emirates,Dubai,16.47
+Dubai,ST789,120,85,14,United Arab Emirates,Dubai,16.47
+Dubai,ST730,124,79,13,United Arab Emirates,Dubai,16.46
+Dubai,ST756,111,73,12,United Arab Emirates,Dubai,16.44
+Dubai,ST781,52,37,6,United Arab Emirates,Dubai,16.22
+Dubai,ST745,41,31,5,United Arab Emirates,Dubai,16.13
+Dubai,ST761,52,31,5,United Arab Emirates,Dubai,16.13
+Dubai,ST764,46,31,5,United Arab Emirates,Dubai,16.13
+Dubai,ST777,93,56,9,United Arab Emirates,Dubai,16.07
+Dubai,ST729,81,50,8,United Arab Emirates,Dubai,16.0
+Dubai,ST739,67,38,6,United Arab Emirates,Dubai,15.79
+Dubai,ST772,75,38,6,United Arab Emirates,Dubai,15.79
+Dubai,ST718,108,70,11,United Arab Emirates,Dubai,15.71
+Dubai,ST795,62,45,7,United Arab Emirates,Dubai,15.56
+Dubai,ST751,105,71,11,United Arab Emirates,Dubai,15.49
+Dubai,ST707,65,48,7,United Arab Emirates,Dubai,14.58
+Dubai,ST726,114,84,12,United Arab Emirates,Dubai,14.29
+Dubai,ST760,59,42,6,United Arab Emirates,Dubai,14.29
+Dubai,ST765,44,29,4,United Arab Emirates,Dubai,13.79
+Dubai,ST727,68,52,7,United Arab Emirates,Dubai,13.46
+Dubai,ST722,43,30,4,United Arab Emirates,Dubai,13.33
+Dubai,ST735,51,30,4,United Arab Emirates,Dubai,13.33
+Dubai,ST711,55,38,5,United Arab Emirates,Dubai,13.16
+Dubai,ST736,29,23,3,United Arab Emirates,Dubai,13.04
+Dubai,ST768,26,23,3,United Arab Emirates,Dubai,13.04
+Dubai,ST783,35,23,3,United Arab Emirates,Dubai,13.04
+Dubai,ST703,45,24,3,United Arab Emirates,Dubai,12.5
+Dubai,ST792,53,40,5,United Arab Emirates,Dubai,12.5
+Dubai,ST797,24,16,2,United Arab Emirates,Dubai,12.5
+Dubai,ST719,77,57,7,United Arab Emirates,Dubai,12.28
+Dubai,ST771,74,57,7,United Arab Emirates,Dubai,12.28
+Dubai,ST776,113,74,9,United Arab Emirates,Dubai,12.16
+Dubai,ST710,30,25,3,United Arab Emirates,Dubai,12.0
+Dubai,ST791,63,42,5,United Arab Emirates,Dubai,11.9
+Dubai,ST701,49,34,4,United Arab Emirates,Dubai,11.76
+Dubai,ST716,79,51,6,United Arab Emirates,Dubai,11.76
+Dubai,ST705,54,36,4,United Arab Emirates,Dubai,11.11
+Dubai,ST770,43,36,4,United Arab Emirates,Dubai,11.11
+Dubai,ST755,55,37,4,United Arab Emirates,Dubai,10.81
+Dubai,ST779,106,68,7,United Arab Emirates,Dubai,10.29
+Dubai,ST737,76,59,6,United Arab Emirates,Dubai,10.17
+Dubai,ST717,57,40,4,United Arab Emirates,Dubai,10.0
+Dubai,ST796,55,40,4,United Arab Emirates,Dubai,10.0
+Dubai,ST793,25,21,2,United Arab Emirates,Dubai,9.52
+Dubai,ST732,42,32,3,United Arab Emirates,Dubai,9.38
+Dubai,ST724,83,57,5,United Arab Emirates,Dubai,8.77
+Dubai,ST742,29,23,2,United Arab Emirates,Dubai,8.7
+Dubai,ST763,63,46,4,United Arab Emirates,Dubai,8.7
+Dubai,ST762,49,35,3,United Arab Emirates,Dubai,8.57
+Dubai,ST731,74,62,5,United Arab Emirates,Dubai,8.06
+Dubai,ST715,65,50,4,United Arab Emirates,Dubai,8.0
+Dubai,ST744,57,50,4,United Arab Emirates,Dubai,8.0
+Dubai,ST758,101,75,6,United Arab Emirates,Dubai,8.0
+Dubai,ST774,27,25,2,United Arab Emirates,Dubai,8.0
+Dubai,ST767,68,53,4,United Arab Emirates,Dubai,7.55
+Dubai,ST769,16,14,1,United Arab Emirates,Dubai,7.14
+Dubai,ST798,90,72,5,United Arab Emirates,Dubai,6.94
+Dubai,ST734,72,58,4,United Arab Emirates,Dubai,6.9
+Dubai,ST738,37,30,2,United Arab Emirates,Dubai,6.67
+Dubai,ST757,22,16,1,United Arab Emirates,Dubai,6.25
+Dubai,ST780,41,32,2,United Arab Emirates,Dubai,6.25
+Dubai,ST709,61,51,3,United Arab Emirates,Dubai,5.88
+Dubai,ST740,18,17,1,United Arab Emirates,Dubai,5.88
+Dubai,ST794,48,40,2,United Arab Emirates,Dubai,5.0
+Dubai,ST759,27,25,1,United Arab Emirates,Dubai,4.0
+Dubai,ST749,41,40,1,United Arab Emirates,Dubai,2.5
+Dubai,ST778,49,43,1,United Arab Emirates,Dubai,2.33
+Dubai,ST741,40,40,0,United Arab Emirates,Dubai,0.0
+London,ST333,24,13,4,United Kingdom,England,30.77
+London,ST394,78,46,13,United Kingdom,England,28.26
+London,ST380,33,18,5,United Kingdom,England,27.78
+London,ST308,76,40,11,United Kingdom,England,27.5
+London,ST357,162,78,21,United Kingdom,England,26.92
+London,ST323,77,41,11,United Kingdom,England,26.83
+London,ST392,62,31,8,United Kingdom,England,25.81
+London,ST360,136,70,17,United Kingdom,England,24.29
+London,ST385,101,68,16,United Kingdom,England,23.53
+London,ST345,74,44,10,United Kingdom,England,22.73
+London,ST371,137,81,18,United Kingdom,England,22.22
+London,ST332,158,91,20,United Kingdom,England,21.98
+London,ST317,66,42,9,United Kingdom,England,21.43
+London,ST301,139,71,15,United Kingdom,England,21.13
+London,ST340,82,49,10,United Kingdom,England,20.41
+London,ST400,110,69,14,United Kingdom,England,20.29
+London,ST354,129,79,16,United Kingdom,England,20.25
+London,ST374,53,36,7,United Kingdom,England,19.44
+London,ST386,79,47,9,United Kingdom,England,19.15
+London,ST316,81,53,10,United Kingdom,England,18.87
+London,ST397,109,69,13,United Kingdom,England,18.84
+London,ST310,64,32,6,United Kingdom,England,18.75
+London,ST322,120,76,14,United Kingdom,England,18.42
+London,ST339,69,49,9,United Kingdom,England,18.37
+London,ST306,107,71,13,United Kingdom,England,18.31
+London,ST376,109,71,13,United Kingdom,England,18.31
+London,ST343,61,39,7,United Kingdom,England,17.95
+London,ST334,91,56,10,United Kingdom,England,17.86
+London,ST303,109,74,13,United Kingdom,England,17.57
+London,ST381,80,52,9,United Kingdom,England,17.31
+London,ST398,81,52,9,United Kingdom,England,17.31
+London,ST307,63,42,7,United Kingdom,England,16.67
+London,ST326,110,78,13,United Kingdom,England,16.67
+London,ST346,76,48,8,United Kingdom,England,16.67
+London,ST367,61,36,6,United Kingdom,England,16.67
+London,ST355,135,92,15,United Kingdom,England,16.3
+London,ST383,48,31,5,United Kingdom,England,16.13
+London,ST305,103,69,11,United Kingdom,England,15.94
+London,ST388,57,38,6,United Kingdom,England,15.79
+London,ST377,89,70,11,United Kingdom,England,15.71
+London,ST315,124,83,13,United Kingdom,England,15.66
+London,ST363,102,83,13,United Kingdom,England,15.66
+London,ST329,72,45,7,United Kingdom,England,15.56
+London,ST313,92,66,10,United Kingdom,England,15.15
+London,ST328,83,53,8,United Kingdom,England,15.09
+London,ST338,68,53,8,United Kingdom,England,15.09
+London,ST362,61,40,6,United Kingdom,England,15.0
+London,ST321,94,67,10,United Kingdom,England,14.93
+London,ST390,81,47,7,United Kingdom,England,14.89
+London,ST330,38,27,4,United Kingdom,England,14.81
+London,ST351,83,55,8,United Kingdom,England,14.55
+London,ST318,78,56,8,United Kingdom,England,14.29
+London,ST350,69,49,7,United Kingdom,England,14.29
+London,ST364,82,63,9,United Kingdom,England,14.29
+London,ST378,109,70,10,United Kingdom,England,14.29
+London,ST396,99,78,11,United Kingdom,England,14.1
+London,ST358,107,80,11,United Kingdom,England,13.75
+London,ST389,69,45,6,United Kingdom,England,13.33
+London,ST368,86,53,7,United Kingdom,England,13.21
+London,ST353,90,61,8,United Kingdom,England,13.11
+London,ST309,32,23,3,United Kingdom,England,13.04
+London,ST314,35,23,3,United Kingdom,England,13.04
+London,ST347,76,62,8,United Kingdom,England,12.9
+London,ST324,86,63,8,United Kingdom,England,12.7
+London,ST312,26,16,2,United Kingdom,England,12.5
+London,ST387,67,49,6,United Kingdom,England,12.24
+London,ST359,25,17,2,United Kingdom,England,11.76
+London,ST370,59,34,4,United Kingdom,England,11.76
+London,ST395,131,91,10,United Kingdom,England,10.99
+London,ST342,100,83,9,United Kingdom,England,10.84
+London,ST361,58,47,5,United Kingdom,England,10.64
+London,ST348,66,48,5,United Kingdom,England,10.42
+London,ST352,44,29,3,United Kingdom,England,10.34
+London,ST335,81,59,6,United Kingdom,England,10.17
+London,ST393,83,71,7,United Kingdom,England,9.86
+London,ST336,52,41,4,United Kingdom,England,9.76
+London,ST320,38,31,3,United Kingdom,England,9.68
+London,ST365,105,84,8,United Kingdom,England,9.52
+London,ST399,82,63,6,United Kingdom,England,9.52
+London,ST366,30,23,2,United Kingdom,England,8.7
+London,ST311,39,35,3,United Kingdom,England,8.57
+London,ST391,36,24,2,United Kingdom,England,8.33
+London,ST379,52,38,3,United Kingdom,England,7.89
+London,ST337,41,26,2,United Kingdom,England,7.69
+London,ST384,34,26,2,United Kingdom,England,7.69
+London,ST356,53,40,3,United Kingdom,England,7.5
+London,ST372,63,55,4,United Kingdom,England,7.27
+London,ST373,25,15,1,United Kingdom,England,6.67
+London,ST327,42,32,2,United Kingdom,England,6.25
+London,ST375,45,37,2,United Kingdom,England,5.41
+London,ST325,22,19,1,United Kingdom,England,5.26
+London,ST319,24,20,1,United Kingdom,England,5.0
+London,ST369,33,27,1,United Kingdom,England,3.7
+London,ST349,40,32,1,United Kingdom,England,3.12
+London,ST304,41,35,1,United Kingdom,England,2.86
+London,ST382,44,41,1,United Kingdom,England,2.44
+London,ST302,37,37,0,United Kingdom,England,0.0
+London,ST331,20,20,0,United Kingdom,England,0.0
+London,ST341,16,16,0,United Kingdom,England,0.0
+London,ST344,24,24,0,United Kingdom,England,0.0
+Manchester,ST445,91,46,13,United Kingdom,England,28.26
+Manchester,ST460,94,48,11,United Kingdom,England,22.92
+Manchester,ST412,60,31,7,United Kingdom,England,22.58
+Manchester,ST494,107,63,14,United Kingdom,England,22.22
+Manchester,ST429,83,46,10,United Kingdom,England,21.74
+Manchester,ST414,88,57,12,United Kingdom,England,21.05
+Manchester,ST474,142,86,18,United Kingdom,England,20.93
+Manchester,ST422,124,67,14,United Kingdom,England,20.9
+Manchester,ST465,79,48,10,United Kingdom,England,20.83
+Manchester,ST436,101,58,12,United Kingdom,England,20.69
+Manchester,ST463,111,63,13,United Kingdom,England,20.63
+Manchester,ST485,123,78,16,United Kingdom,England,20.51
+Manchester,ST491,98,59,12,United Kingdom,England,20.34
+Manchester,ST427,41,25,5,United Kingdom,England,20.0
+Manchester,ST479,44,25,5,United Kingdom,England,20.0
+Manchester,ST440,146,91,18,United Kingdom,England,19.78
+Manchester,ST417,76,56,11,United Kingdom,England,19.64
+Manchester,ST411,83,51,10,United Kingdom,England,19.61
+Manchester,ST439,124,82,16,United Kingdom,England,19.51
+Manchester,ST476,91,57,11,United Kingdom,England,19.3
+Manchester,ST403,115,76,14,United Kingdom,England,18.42
+Manchester,ST434,96,62,11,United Kingdom,England,17.74
+Manchester,ST448,100,52,9,United Kingdom,England,17.31
+Manchester,ST464,76,52,9,United Kingdom,England,17.31
+Manchester,ST459,49,29,5,United Kingdom,England,17.24
+Manchester,ST444,51,35,6,United Kingdom,England,17.14
+Manchester,ST421,105,76,13,United Kingdom,England,17.11
+Manchester,ST409,67,48,8,United Kingdom,England,16.67
+Manchester,ST433,91,60,10,United Kingdom,England,16.67
+Manchester,ST447,76,42,7,United Kingdom,England,16.67
+Manchester,ST450,62,42,7,United Kingdom,England,16.67
+Manchester,ST454,33,24,4,United Kingdom,England,16.67
+Manchester,ST475,129,78,13,United Kingdom,England,16.67
+Manchester,ST481,98,66,11,United Kingdom,England,16.67
+Manchester,ST483,85,49,8,United Kingdom,England,16.33
+Manchester,ST484,98,68,11,United Kingdom,England,16.18
+Manchester,ST468,92,50,8,United Kingdom,England,16.0
+Manchester,ST498,90,69,11,United Kingdom,England,15.94
+Manchester,ST490,58,44,7,United Kingdom,England,15.91
+Manchester,ST467,120,78,12,United Kingdom,England,15.38
+Manchester,ST480,25,13,2,United Kingdom,England,15.38
+Manchester,ST486,77,52,8,United Kingdom,England,15.38
+Manchester,ST497,62,46,7,United Kingdom,England,15.22
+Manchester,ST499,79,60,9,United Kingdom,England,15.0
+Manchester,ST441,78,54,8,United Kingdom,England,14.81
+Manchester,ST500,92,68,10,United Kingdom,England,14.71
+Manchester,ST426,122,76,11,United Kingdom,England,14.47
+Manchester,ST477,109,83,12,United Kingdom,England,14.46
+Manchester,ST428,48,35,5,United Kingdom,England,14.29
+Manchester,ST493,60,35,5,United Kingdom,England,14.29
+Manchester,ST401,85,57,8,United Kingdom,England,14.04
+Manchester,ST432,68,43,6,United Kingdom,England,13.95
+Manchester,ST437,103,72,10,United Kingdom,England,13.89
+Manchester,ST438,36,29,4,United Kingdom,England,13.79
+Manchester,ST487,74,51,7,United Kingdom,England,13.73
+Manchester,ST419,42,22,3,United Kingdom,England,13.64
+Manchester,ST449,37,22,3,United Kingdom,England,13.64
+Manchester,ST466,88,66,9,United Kingdom,England,13.64
+Manchester,ST495,32,22,3,United Kingdom,England,13.64
+Manchester,ST423,81,59,8,United Kingdom,England,13.56
+Manchester,ST458,116,74,10,United Kingdom,England,13.51
+Manchester,ST443,48,30,4,United Kingdom,England,13.33
+Manchester,ST469,39,30,4,United Kingdom,England,13.33
+Manchester,ST404,49,31,4,United Kingdom,England,12.9
+Manchester,ST410,97,70,9,United Kingdom,England,12.86
+Manchester,ST407,58,39,5,United Kingdom,England,12.82
+Manchester,ST420,34,24,3,United Kingdom,England,12.5
+Manchester,ST446,48,32,4,United Kingdom,England,12.5
+Manchester,ST472,49,33,4,United Kingdom,England,12.12
+Manchester,ST478,90,66,8,United Kingdom,England,12.12
+Manchester,ST402,75,50,6,United Kingdom,England,12.0
+Manchester,ST408,70,51,6,United Kingdom,England,11.76
+Manchester,ST492,118,86,10,United Kingdom,England,11.63
+Manchester,ST471,89,69,8,United Kingdom,England,11.59
+Manchester,ST462,60,44,5,United Kingdom,England,11.36
+Manchester,ST405,71,53,6,United Kingdom,England,11.32
+Manchester,ST425,115,80,9,United Kingdom,England,11.25
+Manchester,ST406,127,92,10,United Kingdom,England,10.87
+Manchester,ST442,29,19,2,United Kingdom,England,10.53
+Manchester,ST489,48,38,4,United Kingdom,England,10.53
+Manchester,ST461,24,20,2,United Kingdom,England,10.0
+Manchester,ST416,103,72,7,United Kingdom,England,9.72
+Manchester,ST453,72,52,5,United Kingdom,England,9.62
+Manchester,ST413,49,33,3,United Kingdom,England,9.09
+Manchester,ST470,34,22,2,United Kingdom,England,9.09
+Manchester,ST452,45,35,3,United Kingdom,England,8.57
+Manchester,ST418,14,12,1,United Kingdom,England,8.33
+Manchester,ST482,18,12,1,United Kingdom,England,8.33
+Manchester,ST457,54,37,3,United Kingdom,England,8.11
+Manchester,ST424,44,27,2,United Kingdom,England,7.41
+Manchester,ST435,37,27,2,United Kingdom,England,7.41
+Manchester,ST415,61,41,3,United Kingdom,England,7.32
+Manchester,ST456,37,30,2,United Kingdom,England,6.67
+Manchester,ST488,18,15,1,United Kingdom,England,6.67
+Manchester,ST430,23,17,1,United Kingdom,England,5.88
+Manchester,ST473,46,43,2,United Kingdom,England,4.65
+Manchester,ST451,30,24,1,United Kingdom,England,4.17
+Manchester,ST496,26,24,1,United Kingdom,England,4.17
+Manchester,ST431,37,36,1,United Kingdom,England,2.78
+Manchester,ST455,49,41,1,United Kingdom,England,2.44
+Mumbai,ST255,138,79,21,India,Maharashtra,26.58
+Mumbai,ST224,112,74,18,India,Maharashtra,24.32
+Mumbai,ST275,171,97,23,India,Maharashtra,23.71
+Mumbai,ST234,122,76,18,India,Maharashtra,23.68
+Mumbai,ST225,91,51,12,India,Maharashtra,23.53
+Mumbai,ST266,127,69,16,India,Maharashtra,23.19
+Mumbai,ST246,26,13,3,India,Maharashtra,23.08
+Mumbai,ST256,119,74,17,India,Maharashtra,22.97
+Mumbai,ST251,101,53,12,India,Maharashtra,22.64
+Mumbai,ST233,59,31,7,India,Maharashtra,22.58
+Mumbai,ST279,73,49,11,India,Maharashtra,22.45
+Mumbai,ST218,44,27,6,India,Maharashtra,22.22
+Mumbai,ST221,81,47,10,India,Maharashtra,21.28
+Mumbai,ST252,33,19,4,India,Maharashtra,21.05
+Mumbai,ST247,131,84,17,India,Maharashtra,20.24
+Mumbai,ST276,60,41,8,India,Maharashtra,19.51
+Mumbai,ST204,34,21,4,India,Maharashtra,19.05
+Mumbai,ST277,81,58,11,India,Maharashtra,18.97
+Mumbai,ST209,79,48,9,India,Maharashtra,18.75
+Mumbai,ST207,108,65,12,India,Maharashtra,18.46
+Mumbai,ST232,124,72,13,India,Maharashtra,18.06
+Mumbai,ST284,66,39,7,India,Maharashtra,17.95
+Mumbai,ST250,102,67,12,India,Maharashtra,17.91
+Mumbai,ST261,120,73,13,India,Maharashtra,17.81
+Mumbai,ST254,77,45,8,India,Maharashtra,17.78
+Mumbai,ST230,91,68,12,India,Maharashtra,17.65
+Mumbai,ST223,118,74,13,India,Maharashtra,17.57
+Mumbai,ST281,106,63,11,India,Maharashtra,17.46
+Mumbai,ST248,60,41,7,India,Maharashtra,17.07
+Mumbai,ST219,94,59,10,India,Maharashtra,16.95
+Mumbai,ST242,113,73,12,India,Maharashtra,16.44
+Mumbai,ST269,103,68,11,India,Maharashtra,16.18
+Mumbai,ST272,103,68,11,India,Maharashtra,16.18
+Mumbai,ST264,95,62,10,India,Maharashtra,16.13
+Mumbai,ST271,105,81,13,India,Maharashtra,16.05
+Mumbai,ST296,39,25,4,India,Maharashtra,16.0
+Mumbai,ST288,102,69,11,India,Maharashtra,15.94
+Mumbai,ST268,54,38,6,India,Maharashtra,15.79
+Mumbai,ST298,47,32,5,India,Maharashtra,15.62
+Mumbai,ST222,91,58,9,India,Maharashtra,15.52
+Mumbai,ST235,96,58,9,India,Maharashtra,15.52
+Mumbai,ST245,94,65,10,India,Maharashtra,15.38
+Mumbai,ST294,104,79,12,India,Maharashtra,15.19
+Mumbai,ST283,89,53,8,India,Maharashtra,15.09
+Mumbai,ST201,86,60,9,India,Maharashtra,15.0
+Mumbai,ST285,26,20,3,India,Maharashtra,15.0
+Mumbai,ST292,58,40,6,India,Maharashtra,15.0
+Mumbai,ST287,65,47,7,India,Maharashtra,14.89
+Mumbai,ST231,114,82,12,India,Maharashtra,14.63
+Mumbai,ST217,74,55,8,India,Maharashtra,14.55
+Mumbai,ST228,21,14,2,India,Maharashtra,14.29
+Mumbai,ST243,56,35,5,India,Maharashtra,14.29
+Mumbai,ST265,79,50,7,India,Maharashtra,14.0
+Mumbai,ST282,104,72,10,India,Maharashtra,13.89
+Mumbai,ST290,54,36,5,India,Maharashtra,13.89
+Mumbai,ST295,99,65,9,India,Maharashtra,13.85
+Mumbai,ST270,90,58,8,India,Maharashtra,13.79
+Mumbai,ST273,73,51,7,India,Maharashtra,13.73
+Mumbai,ST253,83,52,7,India,Maharashtra,13.46
+Mumbai,ST213,23,15,2,India,Maharashtra,13.33
+Mumbai,ST259,55,39,5,India,Maharashtra,12.82
+Mumbai,ST241,37,24,3,India,Maharashtra,12.5
+Mumbai,ST257,48,32,4,India,Maharashtra,12.5
+Mumbai,ST274,90,66,8,India,Maharashtra,12.12
+Mumbai,ST212,30,25,3,India,Maharashtra,12.0
+Mumbai,ST244,78,50,6,India,Maharashtra,12.0
+Mumbai,ST278,67,50,6,India,Maharashtra,12.0
+Mumbai,ST239,84,67,8,India,Maharashtra,11.94
+Mumbai,ST299,84,59,7,India,Maharashtra,11.86
+Mumbai,ST297,42,35,4,India,Maharashtra,11.43
+Mumbai,ST260,27,18,2,India,Maharashtra,11.11
+Mumbai,ST293,65,45,5,India,Maharashtra,11.11
+Mumbai,ST262,51,37,4,India,Maharashtra,10.81
+Mumbai,ST214,85,67,7,India,Maharashtra,10.45
+Mumbai,ST210,36,29,3,India,Maharashtra,10.34
+Mumbai,ST286,87,58,6,India,Maharashtra,10.34
+Mumbai,ST205,35,30,3,India,Maharashtra,10.0
+Mumbai,ST216,28,20,2,India,Maharashtra,10.0
+Mumbai,ST238,34,30,3,India,Maharashtra,10.0
+Mumbai,ST289,88,70,7,India,Maharashtra,10.0
+Mumbai,ST226,51,41,4,India,Maharashtra,9.76
+Mumbai,ST229,57,42,4,India,Maharashtra,9.52
+Mumbai,ST263,129,95,9,India,Maharashtra,9.47
+Mumbai,ST236,87,74,7,India,Maharashtra,9.46
+Mumbai,ST208,44,32,3,India,Maharashtra,9.38
+Mumbai,ST203,59,43,4,India,Maharashtra,9.3
+Mumbai,ST220,54,44,4,India,Maharashtra,9.09
+Mumbai,ST240,29,22,2,India,Maharashtra,9.09
+Mumbai,ST300,29,22,2,India,Maharashtra,9.09
+Mumbai,ST237,90,67,6,India,Maharashtra,8.96
+Mumbai,ST267,106,79,7,India,Maharashtra,8.86
+Mumbai,ST211,34,24,2,India,Maharashtra,8.33
+Mumbai,ST258,32,29,2,India,Maharashtra,6.9
+Mumbai,ST202,75,67,4,India,Maharashtra,5.97
+Mumbai,ST215,42,34,2,India,Maharashtra,5.88
+Mumbai,ST249,39,34,2,India,Maharashtra,5.88
+Mumbai,ST280,24,17,1,India,Maharashtra,5.88
+Mumbai,ST291,47,36,2,India,Maharashtra,5.56
+Mumbai,ST227,22,20,1,India,Maharashtra,5.0
+Mumbai,ST206,54,52,2,India,Maharashtra,3.85
+New York,ST566,58,26,7,United States,New York,26.92
+New York,ST506,34,16,4,United States,New York,25.0
+New York,ST589,115,61,15,United States,New York,24.59
+New York,ST536,71,38,9,United States,New York,23.68
+New York,ST537,70,38,9,United States,New York,23.68
+New York,ST544,59,36,8,United States,New York,22.22
+New York,ST524,113,72,15,United States,New York,20.83
+New York,ST543,79,49,10,United States,New York,20.41
+New York,ST554,99,64,13,United States,New York,20.31
+New York,ST513,119,60,12,United States,New York,20.0
+New York,ST555,26,15,3,United States,New York,20.0
+New York,ST548,92,48,9,United States,New York,18.75
+New York,ST559,79,48,9,United States,New York,18.75
+New York,ST514,87,65,12,United States,New York,18.46
+New York,ST520,114,76,14,United States,New York,18.42
+New York,ST504,85,60,11,United States,New York,18.33
+New York,ST560,66,44,8,United States,New York,18.18
+New York,ST565,107,77,14,United States,New York,18.18
+New York,ST581,112,72,13,United States,New York,18.06
+New York,ST510,107,74,13,United States,New York,17.57
+New York,ST557,93,63,11,United States,New York,17.46
+New York,ST532,113,70,12,United States,New York,17.14
+New York,ST556,105,70,12,United States,New York,17.14
+New York,ST579,102,65,11,United States,New York,16.92
+New York,ST542,70,54,9,United States,New York,16.67
+New York,ST575,47,30,5,United States,New York,16.67
+New York,ST564,104,79,13,United States,New York,16.46
+New York,ST547,69,49,8,United States,New York,16.33
+New York,ST598,78,49,8,United States,New York,16.33
+New York,ST588,110,68,11,United States,New York,16.18
+New York,ST587,126,81,13,United States,New York,16.05
+New York,ST528,38,25,4,United States,New York,16.0
+New York,ST534,66,45,7,United States,New York,15.56
+New York,ST576,76,45,7,United States,New York,15.56
+New York,ST593,96,65,10,United States,New York,15.38
+New York,ST577,87,59,9,United States,New York,15.25
+New York,ST584,112,80,12,United States,New York,15.0
+New York,ST553,62,47,7,United States,New York,14.89
+New York,ST512,70,54,8,United States,New York,14.81
+New York,ST516,87,61,9,United States,New York,14.75
+New York,ST571,87,61,9,United States,New York,14.75
+New York,ST545,96,68,10,United States,New York,14.71
+New York,ST508,113,82,12,United States,New York,14.63
+New York,ST533,60,41,6,United States,New York,14.63
+New York,ST590,96,69,10,United States,New York,14.49
+New York,ST551,80,56,8,United States,New York,14.29
+New York,ST563,63,42,6,United States,New York,14.29
+New York,ST568,63,35,5,United States,New York,14.29
+New York,ST596,57,35,5,United States,New York,14.29
+New York,ST539,97,71,10,United States,New York,14.08
+New York,ST572,108,71,10,United States,New York,14.08
+New York,ST521,92,58,8,United States,New York,13.79
+New York,ST599,86,51,7,United States,New York,13.73
+New York,ST562,62,44,6,United States,New York,13.64
+New York,ST535,88,59,8,United States,New York,13.56
+New York,ST567,75,59,8,United States,New York,13.56
+New York,ST519,51,37,5,United States,New York,13.51
+New York,ST549,97,67,9,United States,New York,13.43
+New York,ST529,103,68,9,United States,New York,13.24
+New York,ST531,83,61,8,United States,New York,13.11
+New York,ST552,39,23,3,United States,New York,13.04
+New York,ST530,77,48,6,United States,New York,12.5
+New York,ST541,52,32,4,United States,New York,12.5
+New York,ST583,20,16,2,United States,New York,12.5
+New York,ST522,38,25,3,United States,New York,12.0
+New York,ST502,101,68,8,United States,New York,11.76
+New York,ST558,78,51,6,United States,New York,11.76
+New York,ST570,67,52,6,United States,New York,11.54
+New York,ST600,73,61,7,United States,New York,11.48
+New York,ST523,47,35,4,United States,New York,11.43
+New York,ST591,64,53,6,United States,New York,11.32
+New York,ST592,49,27,3,United States,New York,11.11
+New York,ST573,56,46,5,United States,New York,10.87
+New York,ST597,68,46,5,United States,New York,10.87
+New York,ST507,67,47,5,United States,New York,10.64
+New York,ST505,25,19,2,United States,New York,10.53
+New York,ST574,64,48,5,United States,New York,10.42
+New York,ST509,70,50,5,United States,New York,10.0
+New York,ST511,27,20,2,United States,New York,10.0
+New York,ST527,44,30,3,United States,New York,10.0
+New York,ST595,54,41,4,United States,New York,9.76
+New York,ST550,42,31,3,United States,New York,9.68
+New York,ST526,84,63,6,United States,New York,9.52
+New York,ST594,64,46,4,United States,New York,8.7
+New York,ST582,52,47,4,United States,New York,8.51
+New York,ST585,86,74,6,United States,New York,8.11
+New York,ST586,33,25,2,United States,New York,8.0
+New York,ST503,81,65,5,United States,New York,7.69
+New York,ST525,37,26,2,United States,New York,7.69
+New York,ST569,62,53,4,United States,New York,7.55
+New York,ST515,36,27,2,United States,New York,7.41
+New York,ST538,72,57,4,United States,New York,7.02
+New York,ST580,64,58,4,United States,New York,6.9
+New York,ST546,52,44,3,United States,New York,6.82
+New York,ST561,21,15,1,United States,New York,6.67
+New York,ST501,63,47,3,United States,New York,6.38
+New York,ST578,43,33,2,United States,New York,6.06
+New York,ST518,49,42,2,United States,New York,4.76
+New York,ST517,20,20,0,United States,New York,0.0
+New York,ST540,27,27,0,United States,New York,0.0
+Singapore,ST809,52,25,7,Singapore,Singapore,28.0
+Singapore,ST851,86,40,11,Singapore,Singapore,27.5
+Singapore,ST895,172,87,23,Singapore,Singapore,26.44
+Singapore,ST888,118,68,17,Singapore,Singapore,25.0
+Singapore,ST871,46,25,6,Singapore,Singapore,24.0
+Singapore,ST883,47,36,8,Singapore,Singapore,22.22
+Singapore,ST812,85,51,11,Singapore,Singapore,21.57
+Singapore,ST881,26,14,3,Singapore,Singapore,21.43
+Singapore,ST825,136,80,17,Singapore,Singapore,21.25
+Singapore,ST839,50,29,6,Singapore,Singapore,20.69
+Singapore,ST898,172,108,22,Singapore,Singapore,20.37
+Singapore,ST832,104,64,13,Singapore,Singapore,20.31
+Singapore,ST841,133,84,17,Singapore,Singapore,20.24
+Singapore,ST876,62,35,7,Singapore,Singapore,20.0
+Singapore,ST854,81,51,10,Singapore,Singapore,19.61
+Singapore,ST861,117,72,14,Singapore,Singapore,19.44
+Singapore,ST838,98,67,13,Singapore,Singapore,19.4
+Singapore,ST853,133,83,16,Singapore,Singapore,19.28
+Singapore,ST868,146,94,18,Singapore,Singapore,19.15
+Singapore,ST837,70,42,8,Singapore,Singapore,19.05
+Singapore,ST844,111,63,12,Singapore,Singapore,19.05
+Singapore,ST886,113,63,12,Singapore,Singapore,19.05
+Singapore,ST805,107,58,11,Singapore,Singapore,18.97
+Singapore,ST847,57,37,7,Singapore,Singapore,18.92
+Singapore,ST894,81,59,11,Singapore,Singapore,18.64
+Singapore,ST846,84,54,10,Singapore,Singapore,18.52
+Singapore,ST893,89,65,12,Singapore,Singapore,18.46
+Singapore,ST899,108,71,13,Singapore,Singapore,18.31
+Singapore,ST867,49,39,7,Singapore,Singapore,17.95
+Singapore,ST806,84,56,10,Singapore,Singapore,17.86
+Singapore,ST834,129,68,12,Singapore,Singapore,17.65
+Singapore,ST877,129,85,15,Singapore,Singapore,17.65
+Singapore,ST890,25,17,3,Singapore,Singapore,17.65
+Singapore,ST824,87,57,10,Singapore,Singapore,17.54
+Singapore,ST816,69,40,7,Singapore,Singapore,17.5
+Singapore,ST848,68,52,9,Singapore,Singapore,17.31
+Singapore,ST827,64,48,8,Singapore,Singapore,16.67
+Singapore,ST850,96,60,10,Singapore,Singapore,16.67
+Singapore,ST860,82,54,9,Singapore,Singapore,16.67
+Singapore,ST822,106,68,11,Singapore,Singapore,16.18
+Singapore,ST803,40,31,5,Singapore,Singapore,16.13
+Singapore,ST836,52,31,5,Singapore,Singapore,16.13
+Singapore,ST829,27,19,3,Singapore,Singapore,15.79
+Singapore,ST863,48,32,5,Singapore,Singapore,15.62
+Singapore,ST802,72,39,6,Singapore,Singapore,15.38
+Singapore,ST869,91,59,9,Singapore,Singapore,15.25
+Singapore,ST819,53,33,5,Singapore,Singapore,15.15
+Singapore,ST887,40,27,4,Singapore,Singapore,14.81
+Singapore,ST813,81,55,8,Singapore,Singapore,14.55
+Singapore,ST807,79,56,8,Singapore,Singapore,14.29
+Singapore,ST818,94,70,10,Singapore,Singapore,14.29
+Singapore,ST866,119,85,12,Singapore,Singapore,14.12
+Singapore,ST864,94,71,10,Singapore,Singapore,14.08
+Singapore,ST833,84,64,9,Singapore,Singapore,14.06
+Singapore,ST892,68,50,7,Singapore,Singapore,14.0
+Singapore,ST900,48,36,5,Singapore,Singapore,13.89
+Singapore,ST889,79,58,8,Singapore,Singapore,13.79
+Singapore,ST820,64,44,6,Singapore,Singapore,13.64
+Singapore,ST884,95,66,9,Singapore,Singapore,13.64
+Singapore,ST856,76,52,7,Singapore,Singapore,13.46
+Singapore,ST814,90,61,8,Singapore,Singapore,13.11
+Singapore,ST808,105,77,10,Singapore,Singapore,12.99
+Singapore,ST875,77,54,7,Singapore,Singapore,12.96
+Singapore,ST835,54,39,5,Singapore,Singapore,12.82
+Singapore,ST843,60,40,5,Singapore,Singapore,12.5
+Singapore,ST849,45,34,4,Singapore,Singapore,11.76
+Singapore,ST880,21,17,2,Singapore,Singapore,11.76
+Singapore,ST858,89,69,8,Singapore,Singapore,11.59
+Singapore,ST882,97,69,8,Singapore,Singapore,11.59
+Singapore,ST801,73,52,6,Singapore,Singapore,11.54
+Singapore,ST826,53,44,5,Singapore,Singapore,11.36
+Singapore,ST823,77,54,6,Singapore,Singapore,11.11
+Singapore,ST828,68,45,5,Singapore,Singapore,11.11
+Singapore,ST810,95,68,7,Singapore,Singapore,10.29
+Singapore,ST874,26,20,2,Singapore,Singapore,10.0
+Singapore,ST885,78,61,6,Singapore,Singapore,9.84
+Singapore,ST811,86,63,6,Singapore,Singapore,9.52
+Singapore,ST872,77,63,6,Singapore,Singapore,9.52
+Singapore,ST831,88,64,6,Singapore,Singapore,9.38
+Singapore,ST830,46,34,3,Singapore,Singapore,8.82
+Singapore,ST852,49,37,3,Singapore,Singapore,8.11
+Singapore,ST817,34,25,2,Singapore,Singapore,8.0
+Singapore,ST891,48,39,3,Singapore,Singapore,7.69
+Singapore,ST878,63,54,4,Singapore,Singapore,7.41
+Singapore,ST815,37,28,2,Singapore,Singapore,7.14
+Singapore,ST855,35,28,2,Singapore,Singapore,7.14
+Singapore,ST896,30,28,2,Singapore,Singapore,7.14
+Singapore,ST879,69,57,4,Singapore,Singapore,7.02
+Singapore,ST865,37,31,2,Singapore,Singapore,6.45
+Singapore,ST821,57,48,3,Singapore,Singapore,6.25
+Singapore,ST840,42,33,2,Singapore,Singapore,6.06
+Singapore,ST873,38,33,2,Singapore,Singapore,6.06
+Singapore,ST857,36,34,2,Singapore,Singapore,5.88
+Singapore,ST845,24,18,1,Singapore,Singapore,5.56
+Singapore,ST804,53,42,2,Singapore,Singapore,4.76
+Singapore,ST842,22,21,1,Singapore,Singapore,4.76
+Singapore,ST862,27,26,1,Singapore,Singapore,3.85
+Singapore,ST870,35,33,1,Singapore,Singapore,3.03
+Singapore,ST897,40,37,1,Singapore,Singapore,2.7
+Singapore,ST859,27,27,0,Singapore,Singapore,0.0
+Sydney,ST985,95,38,12,Australia,New South Wales,31.58
+Sydney,ST914,137,75,19,Australia,New South Wales,25.33
+Sydney,ST932,86,40,10,Australia,New South Wales,25.0
+Sydney,ST905,145,69,17,Australia,New South Wales,24.64
+Sydney,ST912,114,68,16,Australia,New South Wales,23.53
+Sydney,ST963,147,76,17,Australia,New South Wales,22.37
+Sydney,ST909,151,86,19,Australia,New South Wales,22.09
+Sydney,ST942,96,59,13,Australia,New South Wales,22.03
+Sydney,ST979,44,28,6,Australia,New South Wales,21.43
+Sydney,ST996,96,57,12,Australia,New South Wales,21.05
+Sydney,ST998,80,57,12,Australia,New South Wales,21.05
+Sydney,ST903,95,58,12,Australia,New South Wales,20.69
+Sydney,ST926,96,58,12,Australia,New South Wales,20.69
+Sydney,ST958,92,51,10,Australia,New South Wales,19.61
+Sydney,ST971,80,46,9,Australia,New South Wales,19.57
+Sydney,ST921,124,77,15,Australia,New South Wales,19.48
+Sydney,ST927,108,52,10,Australia,New South Wales,19.23
+Sydney,ST946,78,52,10,Australia,New South Wales,19.23
+Sydney,ST987,80,58,11,Australia,New South Wales,18.97
+Sydney,ST939,98,59,11,Australia,New South Wales,18.64
+Sydney,ST930,103,70,13,Australia,New South Wales,18.57
+Sydney,ST997,95,54,10,Australia,New South Wales,18.52
+Sydney,ST902,118,76,14,Australia,New South Wales,18.42
+Sydney,ST908,113,72,13,Australia,New South Wales,18.06
+Sydney,ST915,97,72,13,Australia,New South Wales,18.06
+Sydney,ST951,85,56,10,Australia,New South Wales,17.86
+Sydney,ST988,130,91,16,Australia,New South Wales,17.58
+Sydney,ST906,97,63,11,Australia,New South Wales,17.46
+Sydney,ST965,61,29,5,Australia,New South Wales,17.24
+Sydney,ST974,85,58,10,Australia,New South Wales,17.24
+Sydney,ST925,120,64,11,Australia,New South Wales,17.19
+Sydney,ST968,98,76,13,Australia,New South Wales,17.11
+Sydney,ST922,102,59,10,Australia,New South Wales,16.95
+Sydney,ST947,127,89,15,Australia,New South Wales,16.85
+Sydney,ST904,84,54,9,Australia,New South Wales,16.67
+Sydney,ST978,101,61,10,Australia,New South Wales,16.39
+Sydney,ST981,75,43,7,Australia,New South Wales,16.28
+Sydney,ST967,50,31,5,Australia,New South Wales,16.13
+Sydney,ST989,91,62,10,Australia,New South Wales,16.13
+Sydney,ST917,83,50,8,Australia,New South Wales,16.0
+Sydney,ST924,42,25,4,Australia,New South Wales,16.0
+Sydney,ST980,115,75,12,Australia,New South Wales,16.0
+Sydney,ST955,54,34,5,Australia,New South Wales,14.71
+Sydney,ST995,103,69,10,Australia,New South Wales,14.49
+Sydney,ST938,67,49,7,Australia,New South Wales,14.29
+Sydney,ST962,109,78,11,Australia,New South Wales,14.1
+Sydney,ST928,59,43,6,Australia,New South Wales,13.95
+Sydney,ST953,43,30,4,Australia,New South Wales,13.33
+Sydney,ST976,23,15,2,Australia,New South Wales,13.33
+Sydney,ST916,34,23,3,Australia,New South Wales,13.04
+Sydney,ST920,75,46,6,Australia,New South Wales,13.04
+Sydney,ST937,101,69,9,Australia,New South Wales,13.04
+Sydney,ST964,74,54,7,Australia,New South Wales,12.96
+Sydney,ST966,84,64,8,Australia,New South Wales,12.5
+Sydney,ST991,49,32,4,Australia,New South Wales,12.5
+Sydney,ST992,58,40,5,Australia,New South Wales,12.5
+Sydney,ST990,44,33,4,Australia,New South Wales,12.12
+Sydney,ST1000,72,58,7,Australia,New South Wales,12.07
+Sydney,ST935,70,50,6,Australia,New South Wales,12.0
+Sydney,ST975,39,25,3,Australia,New South Wales,12.0
+Sydney,ST994,79,59,7,Australia,New South Wales,11.86
+Sydney,ST944,94,68,8,Australia,New South Wales,11.76
+Sydney,ST959,40,26,3,Australia,New South Wales,11.54
+Sydney,ST993,83,62,7,Australia,New South Wales,11.29
+Sydney,ST949,55,36,4,Australia,New South Wales,11.11
+Sydney,ST950,96,63,7,Australia,New South Wales,11.11
+Sydney,ST972,85,63,7,Australia,New South Wales,11.11
+Sydney,ST957,75,55,6,Australia,New South Wales,10.91
+Sydney,ST919,40,28,3,Australia,New South Wales,10.71
+Sydney,ST954,40,28,3,Australia,New South Wales,10.71
+Sydney,ST929,86,57,6,Australia,New South Wales,10.53
+Sydney,ST934,56,38,4,Australia,New South Wales,10.53
+Sydney,ST918,70,48,5,Australia,New South Wales,10.42
+Sydney,ST977,81,59,6,Australia,New South Wales,10.17
+Sydney,ST901,64,50,5,Australia,New South Wales,10.0
+Sydney,ST913,58,41,4,Australia,New South Wales,9.76
+Sydney,ST984,63,53,5,Australia,New South Wales,9.43
+Sydney,ST956,48,32,3,Australia,New South Wales,9.38
+Sydney,ST983,64,55,5,Australia,New South Wales,9.09
+Sydney,ST911,99,80,7,Australia,New South Wales,8.75
+Sydney,ST936,85,59,5,Australia,New South Wales,8.47
+Sydney,ST923,31,24,2,Australia,New South Wales,8.33
+Sydney,ST969,46,36,3,Australia,New South Wales,8.33
+Sydney,ST933,97,77,6,Australia,New South Wales,7.79
+Sydney,ST910,38,26,2,Australia,New South Wales,7.69
+Sydney,ST940,54,42,3,Australia,New South Wales,7.14
+Sydney,ST941,52,42,3,Australia,New South Wales,7.14
+Sydney,ST970,62,57,4,Australia,New South Wales,7.02
+Sydney,ST999,51,44,3,Australia,New South Wales,6.82
+Sydney,ST931,58,45,3,Australia,New South Wales,6.67
+Sydney,ST986,34,32,2,Australia,New South Wales,6.25
+Sydney,ST943,22,18,1,Australia,New South Wales,5.56
+Sydney,ST948,26,19,1,Australia,New South Wales,5.26
+Sydney,ST945,26,20,1,Australia,New South Wales,5.0
+Sydney,ST982,21,20,1,Australia,New South Wales,5.0
+Sydney,ST907,22,21,1,Australia,New South Wales,4.76
+Sydney,ST960,52,44,2,Australia,New South Wales,4.55
+Sydney,ST961,30,22,1,Australia,New South Wales,4.55
+Sydney,ST973,33,29,1,Australia,New South Wales,3.45
+Sydney,ST952,26,26,0,Australia,New South Wales,0.0

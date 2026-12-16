@@ -1,0 +1,1001 @@
+Country,State_Region,City,Area,Store_ID,Stores_Within_1_KM,Stores_Within_3_KM,Stores_Within_5_KM
+India,Karnataka,Bengaluru,Suburban North,ST169,1,10,19
+India,Karnataka,Bengaluru,Central,ST185,2,10,19
+India,Karnataka,Bengaluru,North,ST102,0,9,20
+India,Karnataka,Bengaluru,Commercial District,ST110,0,9,16
+India,Karnataka,Bengaluru,North,ST125,2,9,14
+India,Karnataka,Bengaluru,Residential Zone,ST155,1,9,18
+India,Karnataka,Bengaluru,Residential Zone,ST167,1,9,19
+India,Karnataka,Bengaluru,North,ST168,2,9,15
+India,Karnataka,Bengaluru,Suburban South,ST184,0,9,17
+India,Karnataka,Bengaluru,West,ST192,0,9,13
+India,Karnataka,Bengaluru,Suburban North,ST104,0,8,15
+India,Karnataka,Bengaluru,Residential Zone,ST113,2,8,16
+India,Karnataka,Bengaluru,Commercial District,ST118,0,8,18
+India,Karnataka,Bengaluru,Suburban North,ST123,1,8,19
+India,Karnataka,Bengaluru,East,ST133,0,8,17
+India,Karnataka,Bengaluru,Suburban North,ST148,1,8,18
+India,Karnataka,Bengaluru,Suburban South,ST160,2,8,14
+India,Karnataka,Bengaluru,East,ST163,2,8,18
+India,Karnataka,Bengaluru,West,ST164,1,8,12
+India,Karnataka,Bengaluru,Urban Core,ST178,1,8,12
+India,Karnataka,Bengaluru,North,ST106,0,7,18
+India,Karnataka,Bengaluru,East,ST107,2,7,16
+India,Karnataka,Bengaluru,Suburban North,ST108,1,7,18
+India,Karnataka,Bengaluru,West,ST109,0,7,17
+India,Karnataka,Bengaluru,West,ST128,1,7,15
+India,Karnataka,Bengaluru,East,ST130,0,7,10
+India,Karnataka,Bengaluru,Suburban North,ST134,1,7,12
+India,Karnataka,Bengaluru,Transit Zone,ST136,2,7,18
+India,Karnataka,Bengaluru,East,ST144,0,7,18
+India,Karnataka,Bengaluru,West,ST147,1,7,18
+India,Karnataka,Bengaluru,Urban Core,ST149,0,7,20
+India,Karnataka,Bengaluru,Central,ST154,1,7,14
+India,Karnataka,Bengaluru,Urban Core,ST161,1,7,19
+India,Karnataka,Bengaluru,South,ST171,1,7,14
+India,Karnataka,Bengaluru,Urban Core,ST190,1,7,14
+India,Karnataka,Bengaluru,Suburban North,ST191,1,7,14
+India,Karnataka,Bengaluru,Central,ST101,1,6,11
+India,Karnataka,Bengaluru,West,ST112,0,6,15
+India,Karnataka,Bengaluru,Commercial District,ST115,1,6,13
+India,Karnataka,Bengaluru,South,ST132,0,6,15
+India,Karnataka,Bengaluru,West,ST140,1,6,15
+India,Karnataka,Bengaluru,West,ST141,0,6,16
+India,Karnataka,Bengaluru,West,ST142,0,6,17
+India,Karnataka,Bengaluru,Commercial District,ST153,2,6,9
+India,Karnataka,Bengaluru,Commercial District,ST162,1,6,15
+India,Karnataka,Bengaluru,Residential Zone,ST170,2,6,9
+India,Karnataka,Bengaluru,East,ST173,1,6,11
+India,Karnataka,Bengaluru,Commercial District,ST176,1,6,11
+India,Karnataka,Bengaluru,Urban Core,ST177,0,6,10
+India,Karnataka,Bengaluru,Transit Zone,ST188,1,6,18
+India,Karnataka,Bengaluru,West,ST194,0,6,12
+India,Karnataka,Bengaluru,Residential Zone,ST195,0,6,14
+India,Karnataka,Bengaluru,Residential Zone,ST196,1,6,14
+India,Karnataka,Bengaluru,Transit Zone,ST199,1,6,11
+India,Karnataka,Bengaluru,West,ST105,0,5,11
+India,Karnataka,Bengaluru,Residential Zone,ST117,0,5,14
+India,Karnataka,Bengaluru,Urban Core,ST120,1,5,10
+India,Karnataka,Bengaluru,Suburban North,ST122,0,5,13
+India,Karnataka,Bengaluru,Commercial District,ST124,0,5,10
+India,Karnataka,Bengaluru,Central,ST143,2,5,7
+India,Karnataka,Bengaluru,Suburban South,ST146,1,5,17
+India,Karnataka,Bengaluru,Suburban South,ST158,0,5,9
+India,Karnataka,Bengaluru,East,ST182,0,5,15
+India,Karnataka,Bengaluru,North,ST189,1,5,14
+India,Karnataka,Bengaluru,Commercial District,ST200,1,5,18
+India,Karnataka,Bengaluru,East,ST119,0,4,14
+India,Karnataka,Bengaluru,Suburban South,ST127,0,4,12
+India,Karnataka,Bengaluru,West,ST137,0,4,9
+India,Karnataka,Bengaluru,Transit Zone,ST139,1,4,8
+India,Karnataka,Bengaluru,Suburban South,ST145,0,4,17
+India,Karnataka,Bengaluru,West,ST165,2,4,8
+India,Karnataka,Bengaluru,West,ST174,2,4,11
+India,Karnataka,Bengaluru,Commercial District,ST179,0,4,14
+India,Karnataka,Bengaluru,North,ST180,0,4,9
+India,Karnataka,Bengaluru,Suburban South,ST181,1,4,9
+India,Karnataka,Bengaluru,Commercial District,ST183,0,4,7
+India,Karnataka,Bengaluru,Transit Zone,ST198,2,4,8
+India,Karnataka,Bengaluru,Residential Zone,ST111,0,3,7
+India,Karnataka,Bengaluru,North,ST114,0,3,3
+India,Karnataka,Bengaluru,Suburban North,ST116,0,3,6
+India,Karnataka,Bengaluru,North,ST121,0,3,10
+India,Karnataka,Bengaluru,Central,ST131,1,3,12
+India,Karnataka,Bengaluru,Suburban North,ST135,0,3,11
+India,Karnataka,Bengaluru,Residential Zone,ST138,0,3,9
+India,Karnataka,Bengaluru,Suburban North,ST150,0,3,14
+India,Karnataka,Bengaluru,East,ST152,0,3,19
+India,Karnataka,Bengaluru,North,ST157,0,3,13
+India,Karnataka,Bengaluru,Suburban South,ST172,0,3,12
+India,Karnataka,Bengaluru,East,ST193,0,3,5
+India,Karnataka,Bengaluru,West,ST197,0,3,6
+India,Karnataka,Bengaluru,West,ST103,0,2,6
+India,Karnataka,Bengaluru,Transit Zone,ST126,0,2,13
+India,Karnataka,Bengaluru,West,ST129,0,2,4
+India,Karnataka,Bengaluru,West,ST175,0,2,6
+India,Karnataka,Bengaluru,Residential Zone,ST151,0,1,10
+India,Karnataka,Bengaluru,Transit Zone,ST156,0,1,6
+India,Karnataka,Bengaluru,Commercial District,ST159,0,1,9
+India,Karnataka,Bengaluru,West,ST166,0,1,9
+India,Karnataka,Bengaluru,Commercial District,ST186,0,1,2
+India,Karnataka,Bengaluru,Transit Zone,ST187,0,1,4
+India,Tamil Nadu,Chennai,Suburban North,ST050,2,37,77
+India,Tamil Nadu,Chennai,North,ST006,6,36,77
+India,Tamil Nadu,Chennai,West,ST012,2,36,78
+India,Tamil Nadu,Chennai,East,ST052,1,36,74
+India,Tamil Nadu,Chennai,East,ST063,5,36,74
+India,Tamil Nadu,Chennai,Commercial District,ST100,3,36,74
+India,Tamil Nadu,Chennai,Commercial District,ST018,3,35,64
+India,Tamil Nadu,Chennai,Urban Core,ST061,5,35,72
+India,Tamil Nadu,Chennai,Suburban South,ST084,7,35,81
+India,Tamil Nadu,Chennai,Central,ST085,6,35,77
+India,Tamil Nadu,Chennai,Residential Zone,ST013,4,34,59
+India,Tamil Nadu,Chennai,West,ST042,4,34,78
+India,Tamil Nadu,Chennai,West,ST047,5,34,59
+India,Tamil Nadu,Chennai,Suburban North,ST048,5,34,76
+India,Tamil Nadu,Chennai,North,ST002,3,33,67
+India,Tamil Nadu,Chennai,East,ST007,5,33,56
+India,Tamil Nadu,Chennai,Residential Zone,ST067,7,33,73
+India,Tamil Nadu,Chennai,Residential Zone,ST017,5,32,78
+India,Tamil Nadu,Chennai,Transit Zone,ST026,1,32,78
+India,Tamil Nadu,Chennai,Transit Zone,ST036,5,32,56
+India,Tamil Nadu,Chennai,Suburban South,ST027,2,31,62
+India,Tamil Nadu,Chennai,West,ST028,4,31,53
+India,Tamil Nadu,Chennai,East,ST044,3,31,53
+India,Tamil Nadu,Chennai,Suburban South,ST046,3,31,58
+India,Tamil Nadu,Chennai,Urban Core,ST049,5,31,68
+India,Tamil Nadu,Chennai,Suburban South,ST060,5,31,74
+India,Tamil Nadu,Chennai,North,ST068,6,31,71
+India,Tamil Nadu,Chennai,Suburban North,ST008,3,30,54
+India,Tamil Nadu,Chennai,Commercial District,ST010,1,30,70
+India,Tamil Nadu,Chennai,East,ST019,4,30,51
+India,Tamil Nadu,Chennai,North,ST025,6,30,67
+India,Tamil Nadu,Chennai,Suburban South,ST045,2,30,61
+India,Tamil Nadu,Chennai,Commercial District,ST062,5,30,54
+India,Tamil Nadu,Chennai,Transit Zone,ST088,4,30,53
+India,Tamil Nadu,Chennai,North,ST089,4,30,53
+India,Tamil Nadu,Chennai,Residential Zone,ST095,3,30,58
+India,Tamil Nadu,Chennai,Commercial District,ST079,1,29,65
+India,Tamil Nadu,Chennai,Suburban North,ST022,3,28,65
+India,Tamil Nadu,Chennai,Suburban North,ST023,5,28,58
+India,Tamil Nadu,Chennai,West,ST041,2,28,55
+India,Tamil Nadu,Chennai,Commercial District,ST059,1,28,62
+India,Tamil Nadu,Chennai,North,ST021,0,27,59
+India,Tamil Nadu,Chennai,Urban Core,ST090,3,27,51
+India,Tamil Nadu,Chennai,Residential Zone,ST096,3,27,49
+India,Tamil Nadu,Chennai,West,ST009,4,26,53
+India,Tamil Nadu,Chennai,East,ST033,5,26,62
+India,Tamil Nadu,Chennai,Residential Zone,ST055,6,26,60
+India,Tamil Nadu,Chennai,Suburban North,ST069,3,25,57
+India,Tamil Nadu,Chennai,West,ST005,3,24,52
+India,Tamil Nadu,Chennai,North,ST057,2,24,58
+India,Tamil Nadu,Chennai,North,ST080,3,24,46
+India,Tamil Nadu,Chennai,East,ST082,4,24,54
+India,Tamil Nadu,Chennai,South,ST032,3,23,55
+India,Tamil Nadu,Chennai,West,ST066,1,23,48
+India,Tamil Nadu,Chennai,Central,ST001,3,22,50
+India,Tamil Nadu,Chennai,West,ST040,4,22,61
+India,Tamil Nadu,Chennai,East,ST073,4,22,45
+India,Tamil Nadu,Chennai,Urban Core,ST077,4,22,49
+India,Tamil Nadu,Chennai,Commercial District,ST076,4,21,44
+India,Tamil Nadu,Chennai,East,ST030,4,20,54
+India,Tamil Nadu,Chennai,Suburban North,ST034,3,20,42
+India,Tamil Nadu,Chennai,Suburban North,ST035,2,20,33
+India,Tamil Nadu,Chennai,Central,ST054,4,20,64
+India,Tamil Nadu,Chennai,West,ST064,4,20,44
+India,Tamil Nadu,Chennai,South,ST071,5,20,56
+India,Tamil Nadu,Chennai,West,ST074,4,20,37
+India,Tamil Nadu,Chennai,Urban Core,ST078,5,20,44
+India,Tamil Nadu,Chennai,Suburban North,ST091,4,20,64
+India,Tamil Nadu,Chennai,Transit Zone,ST099,2,20,51
+India,Tamil Nadu,Chennai,Suburban North,ST004,3,19,41
+India,Tamil Nadu,Chennai,Commercial District,ST024,3,19,46
+India,Tamil Nadu,Chennai,West,ST065,4,19,33
+India,Tamil Nadu,Chennai,Transit Zone,ST098,4,19,33
+India,Tamil Nadu,Chennai,Residential Zone,ST051,0,18,40
+India,Tamil Nadu,Chennai,Suburban South,ST072,2,18,44
+India,Tamil Nadu,Chennai,West,ST092,5,18,51
+India,Tamil Nadu,Chennai,Commercial District,ST015,3,17,35
+India,Tamil Nadu,Chennai,Central,ST031,2,17,39
+India,Tamil Nadu,Chennai,West,ST037,1,17,40
+India,Tamil Nadu,Chennai,Residential Zone,ST038,3,17,38
+India,Tamil Nadu,Chennai,Transit Zone,ST039,3,17,43
+India,Tamil Nadu,Chennai,Suburban South,ST081,2,17,41
+India,Tamil Nadu,Chennai,North,ST014,3,16,33
+India,Tamil Nadu,Chennai,Transit Zone,ST056,1,16,44
+India,Tamil Nadu,Chennai,Suburban South,ST058,5,16,31
+India,Tamil Nadu,Chennai,West,ST094,4,16,33
+India,Tamil Nadu,Chennai,West,ST097,2,16,32
+India,Tamil Nadu,Chennai,Suburban North,ST016,2,15,36
+India,Tamil Nadu,Chennai,Urban Core,ST020,2,15,32
+India,Tamil Nadu,Chennai,Commercial District,ST086,1,15,37
+India,Tamil Nadu,Chennai,Commercial District,ST053,4,14,28
+India,Tamil Nadu,Chennai,Residential Zone,ST070,4,14,29
+India,Tamil Nadu,Chennai,West,ST075,2,14,40
+India,Tamil Nadu,Chennai,Commercial District,ST083,2,14,36
+India,Tamil Nadu,Chennai,Central,ST043,3,13,27
+India,Tamil Nadu,Chennai,East,ST093,1,13,28
+India,Tamil Nadu,Chennai,West,ST003,1,12,25
+India,Tamil Nadu,Chennai,Residential Zone,ST011,0,11,41
+India,Tamil Nadu,Chennai,West,ST029,1,10,24
+India,Tamil Nadu,Chennai,Transit Zone,ST087,1,9,23
+United States,Illinois,Chicago,East,ST634,0,17,24
+United States,Illinois,Chicago,Commercial District,ST641,1,16,25
+United States,Illinois,Chicago,Transit Zone,ST683,1,14,29
+United States,Illinois,Chicago,West,ST616,1,13,25
+United States,Illinois,Chicago,Transit Zone,ST623,2,13,26
+United States,Illinois,Chicago,Central,ST675,2,13,22
+United States,Illinois,Chicago,Suburban South,ST679,1,13,20
+United States,Illinois,Chicago,Suburban North,ST686,1,13,24
+United States,Illinois,Chicago,Commercial District,ST690,0,13,23
+United States,Illinois,Chicago,Suburban South,ST695,2,13,23
+United States,Illinois,Chicago,Residential Zone,ST668,1,12,23
+United States,Illinois,Chicago,South,ST672,0,12,29
+United States,Illinois,Chicago,Transit Zone,ST680,2,12,22
+United States,Illinois,Chicago,Commercial District,ST632,1,11,18
+United States,Illinois,Chicago,Central,ST633,2,11,26
+United States,Illinois,Chicago,South,ST637,0,11,27
+United States,Illinois,Chicago,East,ST650,1,11,22
+United States,Illinois,Chicago,Urban Core,ST697,1,11,22
+United States,Illinois,Chicago,Central,ST614,2,10,20
+United States,Illinois,Chicago,Residential Zone,ST624,2,10,22
+United States,Illinois,Chicago,Residential Zone,ST635,1,10,27
+United States,Illinois,Chicago,Transit Zone,ST639,0,10,20
+United States,Illinois,Chicago,North,ST648,3,10,16
+United States,Illinois,Chicago,West,ST651,1,10,22
+United States,Illinois,Chicago,Residential Zone,ST655,2,10,20
+United States,Illinois,Chicago,Residential Zone,ST659,0,10,28
+United States,Illinois,Chicago,North,ST661,2,10,30
+United States,Illinois,Chicago,Central,ST674,0,10,28
+United States,Illinois,Chicago,Transit Zone,ST605,2,9,29
+United States,Illinois,Chicago,Suburban South,ST608,0,9,21
+United States,Illinois,Chicago,Residential Zone,ST612,1,9,19
+United States,Illinois,Chicago,Suburban North,ST617,0,9,30
+United States,Illinois,Chicago,Suburban North,ST618,0,9,21
+United States,Illinois,Chicago,East,ST627,1,9,22
+United States,Illinois,Chicago,Suburban South,ST630,3,9,29
+United States,Illinois,Chicago,Residential Zone,ST636,2,9,16
+United States,Illinois,Chicago,Suburban North,ST662,2,9,21
+United States,Illinois,Chicago,Suburban South,ST665,3,9,22
+United States,Illinois,Chicago,Suburban North,ST670,0,9,16
+United States,Illinois,Chicago,North,ST673,0,9,20
+United States,Illinois,Chicago,Urban Core,ST676,2,9,22
+United States,Illinois,Chicago,North,ST677,2,9,18
+United States,Illinois,Chicago,Commercial District,ST682,2,9,22
+United States,Illinois,Chicago,West,ST684,3,9,22
+United States,Illinois,Chicago,Suburban North,ST685,0,9,19
+United States,Illinois,Chicago,Suburban North,ST689,0,9,22
+United States,Illinois,Chicago,Residential Zone,ST601,1,8,17
+United States,Illinois,Chicago,Urban Core,ST606,2,8,16
+United States,Illinois,Chicago,East,ST609,1,8,23
+United States,Illinois,Chicago,Suburban South,ST611,1,8,25
+United States,Illinois,Chicago,West,ST613,0,8,23
+United States,Illinois,Chicago,North,ST615,1,8,17
+United States,Illinois,Chicago,Transit Zone,ST620,3,8,22
+United States,Illinois,Chicago,South,ST622,3,8,21
+United States,Illinois,Chicago,Central,ST628,2,8,20
+United States,Illinois,Chicago,South,ST631,0,8,28
+United States,Illinois,Chicago,Residential Zone,ST643,1,8,23
+United States,Illinois,Chicago,Suburban South,ST645,1,8,23
+United States,Illinois,Chicago,Urban Core,ST647,2,8,20
+United States,Illinois,Chicago,Transit Zone,ST649,0,8,25
+United States,Illinois,Chicago,North,ST656,3,8,24
+United States,Illinois,Chicago,Transit Zone,ST663,1,8,25
+United States,Illinois,Chicago,West,ST666,1,8,17
+United States,Illinois,Chicago,South,ST669,0,8,21
+United States,Illinois,Chicago,Suburban North,ST671,0,8,23
+United States,Illinois,Chicago,Commercial District,ST696,1,8,27
+United States,Illinois,Chicago,Residential Zone,ST602,0,7,21
+United States,Illinois,Chicago,North,ST625,0,7,22
+United States,Illinois,Chicago,Transit Zone,ST644,0,7,24
+United States,Illinois,Chicago,West,ST653,0,7,21
+United States,Illinois,Chicago,Commercial District,ST654,0,7,23
+United States,Illinois,Chicago,Urban Core,ST660,0,7,20
+United States,Illinois,Chicago,Urban Core,ST694,1,7,15
+United States,Illinois,Chicago,South,ST698,2,7,19
+United States,Illinois,Chicago,Residential Zone,ST607,2,6,20
+United States,Illinois,Chicago,North,ST621,1,6,17
+United States,Illinois,Chicago,Suburban North,ST646,0,6,22
+United States,Illinois,Chicago,Suburban North,ST664,0,6,20
+United States,Illinois,Chicago,South,ST681,0,6,13
+United States,Illinois,Chicago,Suburban North,ST700,1,6,16
+United States,Illinois,Chicago,Transit Zone,ST603,0,5,25
+United States,Illinois,Chicago,Commercial District,ST604,0,5,17
+United States,Illinois,Chicago,South,ST626,0,5,11
+United States,Illinois,Chicago,North,ST629,1,5,17
+United States,Illinois,Chicago,Commercial District,ST642,0,5,14
+United States,Illinois,Chicago,Transit Zone,ST657,0,5,13
+United States,Illinois,Chicago,Suburban North,ST691,0,5,22
+United States,Illinois,Chicago,Residential Zone,ST610,1,4,14
+United States,Illinois,Chicago,Central,ST652,0,4,21
+United States,Illinois,Chicago,North,ST667,0,4,16
+United States,Illinois,Chicago,Residential Zone,ST678,0,4,21
+United States,Illinois,Chicago,South,ST692,0,4,16
+United States,Illinois,Chicago,South,ST619,1,3,12
+United States,Illinois,Chicago,Transit Zone,ST640,0,3,12
+United States,Illinois,Chicago,Suburban North,ST687,2,3,8
+United States,Illinois,Chicago,Suburban North,ST688,1,3,6
+United States,Illinois,Chicago,Central,ST699,0,3,14
+United States,Illinois,Chicago,Commercial District,ST658,0,2,9
+United States,Illinois,Chicago,Urban Core,ST693,0,2,11
+United States,Illinois,Chicago,Residential Zone,ST638,0,1,14
+United Arab Emirates,Dubai,Dubai,Suburban North,ST760,2,11,14
+United Arab Emirates,Dubai,Dubai,South,ST752,2,10,17
+United Arab Emirates,Dubai,Dubai,Suburban South,ST764,1,10,13
+United Arab Emirates,Dubai,Dubai,Commercial District,ST765,2,10,13
+United Arab Emirates,Dubai,Dubai,Suburban North,ST780,1,10,14
+United Arab Emirates,Dubai,Dubai,Transit Zone,ST707,0,9,14
+United Arab Emirates,Dubai,Dubai,East,ST709,2,9,17
+United Arab Emirates,Dubai,Dubai,West,ST777,0,9,16
+United Arab Emirates,Dubai,Dubai,Central,ST794,1,9,18
+United Arab Emirates,Dubai,Dubai,East,ST701,1,8,18
+United Arab Emirates,Dubai,Dubai,Central,ST702,0,8,15
+United Arab Emirates,Dubai,Dubai,Suburban South,ST715,3,8,12
+United Arab Emirates,Dubai,Dubai,Urban Core,ST730,2,8,16
+United Arab Emirates,Dubai,Dubai,Commercial District,ST749,0,8,14
+United Arab Emirates,Dubai,Dubai,Residential Zone,ST762,1,8,17
+United Arab Emirates,Dubai,Dubai,South,ST786,2,8,16
+United Arab Emirates,Dubai,Dubai,Suburban North,ST788,0,8,18
+United Arab Emirates,Dubai,Dubai,Transit Zone,ST795,3,8,13
+United Arab Emirates,Dubai,Dubai,Suburban North,ST735,2,7,18
+United Arab Emirates,Dubai,Dubai,East,ST744,0,7,18
+United Arab Emirates,Dubai,Dubai,West,ST759,0,7,13
+United Arab Emirates,Dubai,Dubai,North,ST763,2,7,17
+United Arab Emirates,Dubai,Dubai,Transit Zone,ST779,3,7,13
+United Arab Emirates,Dubai,Dubai,Residential Zone,ST791,0,7,15
+United Arab Emirates,Dubai,Dubai,Commercial District,ST796,2,7,16
+United Arab Emirates,Dubai,Dubai,North,ST708,0,6,14
+United Arab Emirates,Dubai,Dubai,Transit Zone,ST720,1,6,15
+United Arab Emirates,Dubai,Dubai,Suburban South,ST722,2,6,16
+United Arab Emirates,Dubai,Dubai,Suburban South,ST723,2,6,13
+United Arab Emirates,Dubai,Dubai,North,ST733,3,6,12
+United Arab Emirates,Dubai,Dubai,Suburban South,ST738,1,6,17
+United Arab Emirates,Dubai,Dubai,Suburban South,ST745,0,6,11
+United Arab Emirates,Dubai,Dubai,Urban Core,ST746,1,6,13
+United Arab Emirates,Dubai,Dubai,Transit Zone,ST753,1,6,16
+United Arab Emirates,Dubai,Dubai,Residential Zone,ST757,0,6,8
+United Arab Emirates,Dubai,Dubai,Central,ST761,1,6,12
+United Arab Emirates,Dubai,Dubai,East,ST767,0,6,12
+United Arab Emirates,Dubai,Dubai,West,ST774,1,6,14
+United Arab Emirates,Dubai,Dubai,Transit Zone,ST783,1,6,15
+United Arab Emirates,Dubai,Dubai,North,ST789,0,6,17
+United Arab Emirates,Dubai,Dubai,North,ST798,1,6,16
+United Arab Emirates,Dubai,Dubai,South,ST704,0,5,12
+United Arab Emirates,Dubai,Dubai,West,ST706,1,5,17
+United Arab Emirates,Dubai,Dubai,Suburban South,ST716,0,5,11
+United Arab Emirates,Dubai,Dubai,Residential Zone,ST719,0,5,12
+United Arab Emirates,Dubai,Dubai,East,ST727,1,5,12
+United Arab Emirates,Dubai,Dubai,West,ST736,2,5,12
+United Arab Emirates,Dubai,Dubai,Urban Core,ST739,1,5,13
+United Arab Emirates,Dubai,Dubai,West,ST740,1,5,7
+United Arab Emirates,Dubai,Dubai,North,ST751,0,5,14
+United Arab Emirates,Dubai,Dubai,Central,ST755,1,5,8
+United Arab Emirates,Dubai,Dubai,North,ST756,0,5,12
+United Arab Emirates,Dubai,Dubai,East,ST771,0,5,9
+United Arab Emirates,Dubai,Dubai,Commercial District,ST773,1,5,15
+United Arab Emirates,Dubai,Dubai,Urban Core,ST787,0,5,12
+United Arab Emirates,Dubai,Dubai,Transit Zone,ST797,0,5,18
+United Arab Emirates,Dubai,Dubai,North,ST800,0,5,15
+United Arab Emirates,Dubai,Dubai,Commercial District,ST710,0,4,9
+United Arab Emirates,Dubai,Dubai,North,ST711,1,4,6
+United Arab Emirates,Dubai,Dubai,North,ST712,1,4,13
+United Arab Emirates,Dubai,Dubai,Commercial District,ST714,0,4,14
+United Arab Emirates,Dubai,Dubai,Transit Zone,ST724,0,4,11
+United Arab Emirates,Dubai,Dubai,Commercial District,ST726,1,4,16
+United Arab Emirates,Dubai,Dubai,Urban Core,ST728,1,4,9
+United Arab Emirates,Dubai,Dubai,Commercial District,ST734,1,4,10
+United Arab Emirates,Dubai,Dubai,Residential Zone,ST743,0,4,12
+United Arab Emirates,Dubai,Dubai,Residential Zone,ST766,1,4,12
+United Arab Emirates,Dubai,Dubai,Commercial District,ST769,1,4,16
+United Arab Emirates,Dubai,Dubai,Suburban North,ST770,0,4,10
+United Arab Emirates,Dubai,Dubai,North,ST772,1,4,10
+United Arab Emirates,Dubai,Dubai,Urban Core,ST784,0,4,16
+United Arab Emirates,Dubai,Dubai,Central,ST785,0,4,8
+United Arab Emirates,Dubai,Dubai,Central,ST792,0,4,15
+United Arab Emirates,Dubai,Dubai,Suburban North,ST725,0,3,11
+United Arab Emirates,Dubai,Dubai,West,ST729,0,3,10
+United Arab Emirates,Dubai,Dubai,North,ST731,0,3,17
+United Arab Emirates,Dubai,Dubai,North,ST741,0,3,9
+United Arab Emirates,Dubai,Dubai,Urban Core,ST742,0,3,10
+United Arab Emirates,Dubai,Dubai,Urban Core,ST747,0,3,9
+United Arab Emirates,Dubai,Dubai,Commercial District,ST748,1,3,6
+United Arab Emirates,Dubai,Dubai,West,ST775,0,3,8
+United Arab Emirates,Dubai,Dubai,Suburban South,ST776,0,3,6
+United Arab Emirates,Dubai,Dubai,East,ST778,0,3,12
+United Arab Emirates,Dubai,Dubai,Residential Zone,ST782,0,3,6
+United Arab Emirates,Dubai,Dubai,Residential Zone,ST790,0,3,12
+United Arab Emirates,Dubai,Dubai,Urban Core,ST705,0,2,13
+United Arab Emirates,Dubai,Dubai,Suburban South,ST713,0,2,8
+United Arab Emirates,Dubai,Dubai,East,ST718,0,2,7
+United Arab Emirates,Dubai,Dubai,East,ST754,0,2,4
+United Arab Emirates,Dubai,Dubai,Suburban North,ST768,0,2,8
+United Arab Emirates,Dubai,Dubai,East,ST793,0,2,5
+United Arab Emirates,Dubai,Dubai,Central,ST703,0,1,12
+United Arab Emirates,Dubai,Dubai,Urban Core,ST721,0,1,2
+United Arab Emirates,Dubai,Dubai,Residential Zone,ST737,0,1,16
+United Arab Emirates,Dubai,Dubai,Suburban North,ST750,0,1,2
+United Arab Emirates,Dubai,Dubai,Suburban South,ST758,0,1,7
+United Arab Emirates,Dubai,Dubai,North,ST799,0,1,7
+United Arab Emirates,Dubai,Dubai,Commercial District,ST717,0,0,8
+United Arab Emirates,Dubai,Dubai,South,ST732,0,0,4
+United Arab Emirates,Dubai,Dubai,West,ST781,0,0,7
+United Kingdom,England,London,East,ST353,0,14,22
+United Kingdom,England,London,South,ST364,1,14,25
+United Kingdom,England,London,North,ST373,1,14,19
+United Kingdom,England,London,Transit Zone,ST337,3,13,17
+United Kingdom,England,London,Suburban North,ST365,3,13,17
+United Kingdom,England,London,Suburban South,ST382,1,13,24
+United Kingdom,England,London,Transit Zone,ST397,0,13,21
+United Kingdom,England,London,Commercial District,ST316,2,12,27
+United Kingdom,England,London,North,ST327,1,12,24
+United Kingdom,England,London,Transit Zone,ST330,1,12,25
+United Kingdom,England,London,North,ST342,5,12,25
+United Kingdom,England,London,Transit Zone,ST366,3,12,24
+United Kingdom,England,London,Central,ST372,0,12,25
+United Kingdom,England,London,Suburban North,ST305,2,11,25
+United Kingdom,England,London,Suburban South,ST319,1,11,23
+United Kingdom,England,London,North,ST320,3,11,18
+United Kingdom,England,London,North,ST339,3,11,25
+United Kingdom,England,London,Suburban South,ST347,4,11,25
+United Kingdom,England,London,Urban Core,ST358,2,11,15
+United Kingdom,England,London,North,ST359,2,11,21
+United Kingdom,England,London,West,ST378,1,11,25
+United Kingdom,England,London,Transit Zone,ST389,0,11,28
+United Kingdom,England,London,Suburban South,ST301,1,10,22
+United Kingdom,England,London,Transit Zone,ST307,2,10,17
+United Kingdom,England,London,Central,ST310,1,10,22
+United Kingdom,England,London,Residential Zone,ST312,1,10,14
+United Kingdom,England,London,East,ST322,3,10,23
+United Kingdom,England,London,Transit Zone,ST323,2,10,19
+United Kingdom,England,London,Suburban South,ST325,0,10,13
+United Kingdom,England,London,South,ST332,1,10,13
+United Kingdom,England,London,Suburban South,ST340,0,10,22
+United Kingdom,England,London,Commercial District,ST341,3,10,18
+United Kingdom,England,London,West,ST348,2,10,20
+United Kingdom,England,London,North,ST349,2,10,24
+United Kingdom,England,London,East,ST385,0,10,20
+United Kingdom,England,London,Transit Zone,ST391,0,10,24
+United Kingdom,England,London,North,ST394,0,10,24
+United Kingdom,England,London,East,ST308,0,9,26
+United Kingdom,England,London,Transit Zone,ST331,0,9,29
+United Kingdom,England,London,Transit Zone,ST343,0,9,19
+United Kingdom,England,London,South,ST344,1,9,15
+United Kingdom,England,London,Suburban North,ST350,0,9,22
+United Kingdom,England,London,Suburban South,ST369,3,9,24
+United Kingdom,England,London,Urban Core,ST374,0,9,23
+United Kingdom,England,London,Urban Core,ST313,0,8,20
+United Kingdom,England,London,Central,ST318,2,8,14
+United Kingdom,England,London,North,ST321,1,8,13
+United Kingdom,England,London,Central,ST328,2,8,13
+United Kingdom,England,London,West,ST351,0,8,26
+United Kingdom,England,London,Commercial District,ST357,0,8,24
+United Kingdom,England,London,Residential Zone,ST371,1,8,22
+United Kingdom,England,London,North,ST381,0,8,19
+United Kingdom,England,London,Suburban South,ST388,0,8,18
+United Kingdom,England,London,Suburban South,ST390,0,8,17
+United Kingdom,England,London,Suburban South,ST400,2,8,23
+United Kingdom,England,London,Urban Core,ST302,1,7,14
+United Kingdom,England,London,Suburban South,ST303,1,7,14
+United Kingdom,England,London,Urban Core,ST306,0,7,16
+United Kingdom,England,London,East,ST309,1,7,12
+United Kingdom,England,London,East,ST315,0,7,30
+United Kingdom,England,London,East,ST326,1,7,22
+United Kingdom,England,London,Urban Core,ST336,2,7,17
+United Kingdom,England,London,North,ST361,0,7,21
+United Kingdom,England,London,Suburban North,ST363,0,7,21
+United Kingdom,England,London,Residential Zone,ST386,1,7,12
+United Kingdom,England,London,Urban Core,ST392,2,7,13
+United Kingdom,England,London,Residential Zone,ST393,0,7,25
+United Kingdom,England,London,Central,ST399,2,7,10
+United Kingdom,England,London,South,ST334,1,6,21
+United Kingdom,England,London,Residential Zone,ST356,1,6,14
+United Kingdom,England,London,Transit Zone,ST379,0,6,24
+United Kingdom,England,London,Suburban South,ST395,1,6,15
+United Kingdom,England,London,Transit Zone,ST314,1,5,15
+United Kingdom,England,London,North,ST317,2,5,18
+United Kingdom,England,London,Suburban North,ST324,1,5,18
+United Kingdom,England,London,Transit Zone,ST346,2,5,20
+United Kingdom,England,London,Commercial District,ST352,1,5,13
+United Kingdom,England,London,South,ST354,1,5,10
+United Kingdom,England,London,Suburban North,ST370,0,5,15
+United Kingdom,England,London,Suburban South,ST384,1,5,23
+United Kingdom,England,London,East,ST387,1,5,14
+United Kingdom,England,London,Urban Core,ST396,0,5,24
+United Kingdom,England,London,North,ST311,1,4,13
+United Kingdom,England,London,North,ST335,1,4,16
+United Kingdom,England,London,Suburban North,ST338,0,4,13
+United Kingdom,England,London,Central,ST345,0,4,19
+United Kingdom,England,London,Residential Zone,ST355,0,4,15
+United Kingdom,England,London,Urban Core,ST360,0,4,11
+United Kingdom,England,London,Suburban North,ST367,0,4,11
+United Kingdom,England,London,Residential Zone,ST368,1,4,12
+United Kingdom,England,London,West,ST376,1,4,14
+United Kingdom,England,London,Commercial District,ST380,1,4,11
+United Kingdom,England,London,Urban Core,ST329,0,3,13
+United Kingdom,England,London,Transit Zone,ST333,0,3,12
+United Kingdom,England,London,Residential Zone,ST362,1,3,16
+United Kingdom,England,London,Central,ST375,0,3,14
+United Kingdom,England,London,Residential Zone,ST377,1,3,8
+United Kingdom,England,London,North,ST383,0,3,22
+United Kingdom,England,London,East,ST398,0,3,8
+United Kingdom,England,London,Commercial District,ST304,0,2,9
+United Kingdom,England,Manchester,West,ST466,2,24,44
+United Kingdom,England,Manchester,Urban Core,ST423,1,23,43
+United Kingdom,England,Manchester,East,ST426,4,23,39
+United Kingdom,England,Manchester,Urban Core,ST436,2,23,45
+United Kingdom,England,Manchester,East,ST458,3,23,47
+United Kingdom,England,Manchester,Residential Zone,ST482,3,23,38
+United Kingdom,England,Manchester,South,ST472,4,22,52
+United Kingdom,England,Manchester,Commercial District,ST411,2,21,45
+United Kingdom,England,Manchester,Suburban South,ST422,2,21,53
+United Kingdom,England,Manchester,Suburban South,ST428,3,21,43
+United Kingdom,England,Manchester,South,ST429,4,21,53
+United Kingdom,England,Manchester,Transit Zone,ST456,2,21,46
+United Kingdom,England,Manchester,Residential Zone,ST497,2,21,38
+United Kingdom,England,Manchester,Transit Zone,ST444,2,20,45
+United Kingdom,England,Manchester,North,ST471,2,20,48
+United Kingdom,England,Manchester,West,ST486,1,20,50
+United Kingdom,England,Manchester,South,ST474,4,19,52
+United Kingdom,England,Manchester,North,ST491,1,19,52
+United Kingdom,England,Manchester,Urban Core,ST402,0,18,43
+United Kingdom,England,Manchester,West,ST408,2,18,50
+United Kingdom,England,Manchester,South,ST410,2,18,41
+United Kingdom,England,Manchester,South,ST421,4,18,36
+United Kingdom,England,Manchester,Residential Zone,ST430,3,18,53
+United Kingdom,England,Manchester,Suburban South,ST443,1,18,51
+United Kingdom,England,Manchester,Suburban North,ST445,1,18,51
+United Kingdom,England,Manchester,Transit Zone,ST409,2,17,38
+United Kingdom,England,Manchester,North,ST413,3,17,37
+United Kingdom,England,Manchester,South,ST434,2,17,28
+United Kingdom,England,Manchester,North,ST437,2,17,40
+United Kingdom,England,Manchester,North,ST464,1,17,56
+United Kingdom,England,Manchester,South,ST467,3,17,40
+United Kingdom,England,Manchester,West,ST490,0,17,54
+United Kingdom,England,Manchester,Commercial District,ST494,3,17,37
+United Kingdom,England,Manchester,Residential Zone,ST496,1,17,32
+United Kingdom,England,Manchester,Suburban North,ST403,2,16,25
+United Kingdom,England,Manchester,Residential Zone,ST405,1,16,38
+United Kingdom,England,Manchester,Transit Zone,ST406,4,16,42
+United Kingdom,England,Manchester,West,ST424,2,16,37
+United Kingdom,England,Manchester,South,ST447,2,16,39
+United Kingdom,England,Manchester,Residential Zone,ST448,1,16,32
+United Kingdom,England,Manchester,South,ST455,2,16,39
+United Kingdom,England,Manchester,East,ST457,0,16,49
+United Kingdom,England,Manchester,Transit Zone,ST469,3,16,37
+United Kingdom,England,Manchester,Suburban North,ST479,3,16,27
+United Kingdom,England,Manchester,Central,ST485,4,16,29
+United Kingdom,England,Manchester,Urban Core,ST420,0,15,32
+United Kingdom,England,Manchester,Residential Zone,ST425,1,15,26
+United Kingdom,England,Manchester,West,ST435,1,15,27
+United Kingdom,England,Manchester,Transit Zone,ST439,3,15,36
+United Kingdom,England,Manchester,West,ST441,3,15,28
+United Kingdom,England,Manchester,Central,ST465,1,15,38
+United Kingdom,England,Manchester,Suburban South,ST481,2,15,36
+United Kingdom,England,Manchester,Transit Zone,ST483,2,15,42
+United Kingdom,England,Manchester,East,ST492,2,15,35
+United Kingdom,England,Manchester,Commercial District,ST401,3,14,28
+United Kingdom,England,Manchester,East,ST404,1,14,30
+United Kingdom,England,Manchester,West,ST419,2,14,24
+United Kingdom,England,Manchester,South,ST431,3,14,35
+United Kingdom,England,Manchester,Suburban North,ST475,2,14,38
+United Kingdom,England,Manchester,Residential Zone,ST495,1,14,30
+United Kingdom,England,Manchester,North,ST498,2,14,32
+United Kingdom,England,Manchester,North,ST427,1,13,27
+United Kingdom,England,Manchester,South,ST442,1,13,37
+United Kingdom,England,Manchester,Commercial District,ST451,3,13,40
+United Kingdom,England,Manchester,Suburban South,ST462,1,13,38
+United Kingdom,England,Manchester,Suburban North,ST484,1,13,38
+United Kingdom,England,Manchester,East,ST500,1,13,24
+United Kingdom,England,Manchester,Central,ST412,1,12,42
+United Kingdom,England,Manchester,West,ST432,2,12,42
+United Kingdom,England,Manchester,South,ST449,1,12,29
+United Kingdom,England,Manchester,Residential Zone,ST453,2,12,26
+United Kingdom,England,Manchester,Urban Core,ST468,2,12,28
+United Kingdom,England,Manchester,Suburban North,ST470,1,12,26
+United Kingdom,England,Manchester,Central,ST476,1,12,20
+United Kingdom,England,Manchester,Suburban North,ST407,1,11,18
+United Kingdom,England,Manchester,East,ST415,2,11,27
+United Kingdom,England,Manchester,South,ST416,1,11,31
+United Kingdom,England,Manchester,Central,ST417,2,11,31
+United Kingdom,England,Manchester,Commercial District,ST418,1,11,26
+United Kingdom,England,Manchester,Transit Zone,ST438,1,11,31
+United Kingdom,England,Manchester,East,ST440,2,11,22
+United Kingdom,England,Manchester,North,ST450,3,11,20
+United Kingdom,England,Manchester,South,ST454,3,11,21
+United Kingdom,England,Manchester,Transit Zone,ST488,3,11,31
+United Kingdom,England,Manchester,Commercial District,ST433,1,10,24
+United Kingdom,England,Manchester,Urban Core,ST446,2,10,20
+United Kingdom,England,Manchester,Urban Core,ST452,2,10,24
+United Kingdom,England,Manchester,Suburban North,ST461,2,10,20
+United Kingdom,England,Manchester,Urban Core,ST487,1,10,29
+United Kingdom,England,Manchester,Commercial District,ST489,2,10,22
+United Kingdom,England,Manchester,North,ST414,2,9,20
+United Kingdom,England,Manchester,Commercial District,ST459,1,9,18
+United Kingdom,England,Manchester,Transit Zone,ST460,1,9,19
+United Kingdom,England,Manchester,North,ST463,2,9,21
+United Kingdom,England,Manchester,Suburban North,ST493,1,9,25
+United Kingdom,England,Manchester,Urban Core,ST477,2,8,21
+United Kingdom,England,Manchester,East,ST478,1,8,18
+United Kingdom,England,Manchester,Suburban South,ST480,2,8,17
+United Kingdom,England,Manchester,Suburban North,ST499,2,7,19
+United Kingdom,England,Manchester,South,ST473,0,5,15
+India,Maharashtra,Mumbai,West,ST277,1,10,19
+India,Maharashtra,Mumbai,Residential Zone,ST232,0,9,13
+India,Maharashtra,Mumbai,West,ST241,0,9,14
+India,Maharashtra,Mumbai,Transit Zone,ST203,0,8,16
+India,Maharashtra,Mumbai,West,ST239,2,8,12
+India,Maharashtra,Mumbai,Central,ST238,2,7,13
+India,Maharashtra,Mumbai,Transit Zone,ST298,1,7,14
+India,Maharashtra,Mumbai,East,ST300,1,7,14
+India,Maharashtra,Mumbai,Urban Core,ST213,2,6,15
+India,Maharashtra,Mumbai,Suburban South,ST215,1,6,8
+India,Maharashtra,Mumbai,Central,ST218,1,6,8
+India,Maharashtra,Mumbai,Central,ST233,1,6,13
+India,Maharashtra,Mumbai,Residential Zone,ST234,1,6,16
+India,Maharashtra,Mumbai,Suburban South,ST248,2,6,11
+India,Maharashtra,Mumbai,Transit Zone,ST260,1,6,10
+India,Maharashtra,Mumbai,South,ST265,0,6,10
+India,Maharashtra,Mumbai,Urban Core,ST284,1,6,15
+India,Maharashtra,Mumbai,South,ST285,2,6,18
+India,Maharashtra,Mumbai,South,ST206,1,5,15
+India,Maharashtra,Mumbai,East,ST209,0,5,16
+India,Maharashtra,Mumbai,Commercial District,ST220,1,5,15
+India,Maharashtra,Mumbai,Central,ST227,1,5,10
+India,Maharashtra,Mumbai,East,ST245,1,5,8
+India,Maharashtra,Mumbai,Urban Core,ST250,0,5,8
+India,Maharashtra,Mumbai,Residential Zone,ST257,0,5,14
+India,Maharashtra,Mumbai,Suburban North,ST263,1,5,19
+India,Maharashtra,Mumbai,Commercial District,ST290,1,5,14
+India,Maharashtra,Mumbai,Central,ST297,1,5,15
+India,Maharashtra,Mumbai,Residential Zone,ST201,0,4,8
+India,Maharashtra,Mumbai,Residential Zone,ST202,3,4,6
+India,Maharashtra,Mumbai,Central,ST204,0,4,9
+India,Maharashtra,Mumbai,East,ST207,3,4,6
+India,Maharashtra,Mumbai,North,ST214,3,4,6
+India,Maharashtra,Mumbai,Transit Zone,ST217,1,4,6
+India,Maharashtra,Mumbai,North,ST221,1,4,7
+India,Maharashtra,Mumbai,Suburban South,ST237,0,4,8
+India,Maharashtra,Mumbai,Transit Zone,ST240,0,4,6
+India,Maharashtra,Mumbai,Transit Zone,ST244,4,4,7
+India,Maharashtra,Mumbai,Suburban South,ST246,1,4,18
+India,Maharashtra,Mumbai,Urban Core,ST249,1,4,8
+India,Maharashtra,Mumbai,East,ST251,0,4,13
+India,Maharashtra,Mumbai,Urban Core,ST266,0,4,7
+India,Maharashtra,Mumbai,North,ST267,0,4,13
+India,Maharashtra,Mumbai,Residential Zone,ST274,1,4,12
+India,Maharashtra,Mumbai,Suburban North,ST275,0,4,8
+India,Maharashtra,Mumbai,West,ST281,1,4,6
+India,Maharashtra,Mumbai,South,ST282,2,4,14
+India,Maharashtra,Mumbai,Central,ST293,0,4,8
+India,Maharashtra,Mumbai,Commercial District,ST299,0,4,12
+India,Maharashtra,Mumbai,North,ST212,1,3,8
+India,Maharashtra,Mumbai,Suburban South,ST219,1,3,13
+India,Maharashtra,Mumbai,Suburban South,ST222,1,3,5
+India,Maharashtra,Mumbai,West,ST223,1,3,17
+India,Maharashtra,Mumbai,Transit Zone,ST224,0,3,11
+India,Maharashtra,Mumbai,Suburban North,ST225,1,3,6
+India,Maharashtra,Mumbai,Suburban South,ST231,0,3,5
+India,Maharashtra,Mumbai,Central,ST252,0,3,5
+India,Maharashtra,Mumbai,South,ST253,0,3,10
+India,Maharashtra,Mumbai,South,ST255,1,3,13
+India,Maharashtra,Mumbai,Urban Core,ST262,0,3,8
+India,Maharashtra,Mumbai,West,ST270,0,3,9
+India,Maharashtra,Mumbai,Central,ST272,0,3,4
+India,Maharashtra,Mumbai,West,ST278,0,3,8
+India,Maharashtra,Mumbai,East,ST287,0,3,8
+India,Maharashtra,Mumbai,North,ST294,0,3,13
+India,Maharashtra,Mumbai,Urban Core,ST205,0,2,8
+India,Maharashtra,Mumbai,Suburban North,ST208,0,2,7
+India,Maharashtra,Mumbai,East,ST211,0,2,11
+India,Maharashtra,Mumbai,Transit Zone,ST216,0,2,7
+India,Maharashtra,Mumbai,Transit Zone,ST228,0,2,6
+India,Maharashtra,Mumbai,North,ST229,0,2,9
+India,Maharashtra,Mumbai,Urban Core,ST236,0,2,8
+India,Maharashtra,Mumbai,West,ST242,0,2,3
+India,Maharashtra,Mumbai,Residential Zone,ST254,0,2,10
+India,Maharashtra,Mumbai,East,ST264,1,2,6
+India,Maharashtra,Mumbai,West,ST271,0,2,6
+India,Maharashtra,Mumbai,Central,ST280,0,2,6
+India,Maharashtra,Mumbai,West,ST283,0,2,6
+India,Maharashtra,Mumbai,Commercial District,ST286,0,2,5
+India,Maharashtra,Mumbai,Suburban South,ST288,0,2,11
+India,Maharashtra,Mumbai,Commercial District,ST289,0,2,6
+India,Maharashtra,Mumbai,Residential Zone,ST292,0,2,5
+India,Maharashtra,Mumbai,Commercial District,ST210,0,1,10
+India,Maharashtra,Mumbai,Transit Zone,ST226,0,1,4
+India,Maharashtra,Mumbai,West,ST230,0,1,3
+India,Maharashtra,Mumbai,Suburban South,ST235,0,1,8
+India,Maharashtra,Mumbai,Residential Zone,ST243,1,1,4
+India,Maharashtra,Mumbai,Urban Core,ST258,0,1,8
+India,Maharashtra,Mumbai,Transit Zone,ST259,0,1,7
+India,Maharashtra,Mumbai,East,ST268,0,1,3
+India,Maharashtra,Mumbai,Suburban North,ST273,0,1,7
+India,Maharashtra,Mumbai,Suburban South,ST276,0,1,9
+India,Maharashtra,Mumbai,Suburban South,ST291,1,1,7
+India,Maharashtra,Mumbai,North,ST295,1,1,3
+India,Maharashtra,Mumbai,Suburban North,ST296,1,1,5
+India,Maharashtra,Mumbai,Residential Zone,ST247,0,0,10
+India,Maharashtra,Mumbai,West,ST256,0,0,6
+India,Maharashtra,Mumbai,West,ST261,0,0,8
+India,Maharashtra,Mumbai,West,ST269,0,0,5
+India,Maharashtra,Mumbai,Transit Zone,ST279,0,0,7
+United States,New York,New York,Urban Core,ST504,1,12,23
+United States,New York,New York,Suburban North,ST528,1,11,22
+United States,New York,New York,Residential Zone,ST513,1,10,21
+United States,New York,New York,Residential Zone,ST545,2,10,21
+United States,New York,New York,Commercial District,ST549,0,10,24
+United States,New York,New York,South,ST594,0,10,15
+United States,New York,New York,South,ST600,2,10,20
+United States,New York,New York,East,ST511,2,9,22
+United States,New York,New York,Central,ST559,0,9,13
+United States,New York,New York,South,ST569,1,9,18
+United States,New York,New York,Suburban South,ST570,1,9,25
+United States,New York,New York,East,ST575,1,9,19
+United States,New York,New York,Suburban North,ST597,0,9,19
+United States,New York,New York,Suburban North,ST501,2,8,25
+United States,New York,New York,West,ST509,0,8,25
+United States,New York,New York,Urban Core,ST510,1,8,18
+United States,New York,New York,Transit Zone,ST515,2,8,20
+United States,New York,New York,North,ST521,3,8,20
+United States,New York,New York,North,ST526,1,8,18
+United States,New York,New York,Central,ST538,0,8,17
+United States,New York,New York,Suburban South,ST540,0,8,20
+United States,New York,New York,Transit Zone,ST541,1,8,19
+United States,New York,New York,East,ST544,0,8,16
+United States,New York,New York,South,ST558,0,8,14
+United States,New York,New York,Transit Zone,ST564,3,8,21
+United States,New York,New York,West,ST568,2,8,22
+United States,New York,New York,West,ST512,1,7,20
+United States,New York,New York,East,ST524,0,7,22
+United States,New York,New York,South,ST536,2,7,11
+United States,New York,New York,Central,ST556,0,7,17
+United States,New York,New York,Transit Zone,ST560,1,7,18
+United States,New York,New York,South,ST562,1,7,26
+United States,New York,New York,Central,ST576,0,7,20
+United States,New York,New York,Urban Core,ST584,1,7,16
+United States,New York,New York,Transit Zone,ST589,0,7,19
+United States,New York,New York,Suburban North,ST505,1,6,25
+United States,New York,New York,Commercial District,ST508,2,6,13
+United States,New York,New York,Suburban South,ST527,1,6,22
+United States,New York,New York,Urban Core,ST529,2,6,11
+United States,New York,New York,Residential Zone,ST543,1,6,17
+United States,New York,New York,East,ST548,2,6,22
+United States,New York,New York,Residential Zone,ST551,0,6,15
+United States,New York,New York,North,ST553,0,6,15
+United States,New York,New York,Urban Core,ST554,2,6,23
+United States,New York,New York,Commercial District,ST561,1,6,16
+United States,New York,New York,Suburban North,ST563,0,6,10
+United States,New York,New York,Suburban South,ST572,2,6,16
+United States,New York,New York,Transit Zone,ST573,0,6,24
+United States,New York,New York,West,ST579,0,6,13
+United States,New York,New York,Central,ST583,2,6,24
+United States,New York,New York,Transit Zone,ST586,1,6,24
+United States,New York,New York,Suburban North,ST587,2,6,16
+United States,New York,New York,East,ST588,0,6,27
+United States,New York,New York,Commercial District,ST592,0,6,18
+United States,New York,New York,Central,ST593,2,6,11
+United States,New York,New York,West,ST596,2,6,10
+United States,New York,New York,Central,ST502,0,5,10
+United States,New York,New York,Residential Zone,ST506,2,5,10
+United States,New York,New York,Central,ST507,2,5,17
+United States,New York,New York,Residential Zone,ST514,1,5,16
+United States,New York,New York,East,ST516,4,5,12
+United States,New York,New York,Transit Zone,ST520,1,5,12
+United States,New York,New York,Urban Core,ST523,0,5,18
+United States,New York,New York,South,ST530,0,5,14
+United States,New York,New York,Transit Zone,ST531,2,5,11
+United States,New York,New York,East,ST533,1,5,17
+United States,New York,New York,Suburban South,ST539,1,5,15
+United States,New York,New York,West,ST542,0,5,19
+United States,New York,New York,West,ST547,0,5,10
+United States,New York,New York,North,ST555,0,5,17
+United States,New York,New York,Suburban North,ST566,1,5,16
+United States,New York,New York,West,ST571,0,5,15
+United States,New York,New York,Urban Core,ST578,2,5,16
+United States,New York,New York,Transit Zone,ST582,1,5,16
+United States,New York,New York,Suburban South,ST585,1,5,19
+United States,New York,New York,Suburban South,ST591,1,5,11
+United States,New York,New York,North,ST595,2,5,15
+United States,New York,New York,Suburban South,ST598,0,5,20
+United States,New York,New York,Central,ST599,1,5,14
+United States,New York,New York,Suburban South,ST537,0,4,13
+United States,New York,New York,East,ST565,0,4,13
+United States,New York,New York,Central,ST567,0,4,15
+United States,New York,New York,Residential Zone,ST577,0,4,17
+United States,New York,New York,West,ST590,0,4,16
+United States,New York,New York,Commercial District,ST534,0,3,11
+United States,New York,New York,West,ST535,1,3,10
+United States,New York,New York,Transit Zone,ST546,0,3,5
+United States,New York,New York,South,ST550,0,3,9
+United States,New York,New York,West,ST552,1,3,14
+United States,New York,New York,Suburban North,ST574,1,3,6
+United States,New York,New York,South,ST503,0,2,17
+United States,New York,New York,Suburban North,ST517,0,2,9
+United States,New York,New York,East,ST518,1,2,10
+United States,New York,New York,Residential Zone,ST519,0,2,10
+United States,New York,New York,Commercial District,ST522,0,2,14
+United States,New York,New York,Transit Zone,ST525,1,2,5
+United States,New York,New York,Central,ST532,0,2,14
+United States,New York,New York,Urban Core,ST580,0,2,13
+United States,New York,New York,Suburban South,ST581,1,2,11
+United States,New York,New York,Transit Zone,ST557,1,1,10
+Singapore,Singapore,Singapore,West,ST896,2,14,33
+Singapore,Singapore,Singapore,Residential Zone,ST804,0,13,27
+Singapore,Singapore,Singapore,East,ST809,2,13,25
+Singapore,Singapore,Singapore,South,ST811,1,13,29
+Singapore,Singapore,Singapore,Urban Core,ST825,1,13,33
+Singapore,Singapore,Singapore,Suburban North,ST842,1,13,34
+Singapore,Singapore,Singapore,Central,ST871,1,13,32
+Singapore,Singapore,Singapore,North,ST815,1,12,33
+Singapore,Singapore,Singapore,Residential Zone,ST818,2,12,33
+Singapore,Singapore,Singapore,East,ST822,1,12,19
+Singapore,Singapore,Singapore,North,ST837,0,12,21
+Singapore,Singapore,Singapore,West,ST846,0,12,27
+Singapore,Singapore,Singapore,Commercial District,ST856,3,12,24
+Singapore,Singapore,Singapore,East,ST868,2,12,19
+Singapore,Singapore,Singapore,North,ST878,2,12,16
+Singapore,Singapore,Singapore,Commercial District,ST887,1,12,30
+Singapore,Singapore,Singapore,Transit Zone,ST802,3,11,20
+Singapore,Singapore,Singapore,Suburban South,ST808,1,11,14
+Singapore,Singapore,Singapore,South,ST813,0,11,22
+Singapore,Singapore,Singapore,West,ST819,1,11,19
+Singapore,Singapore,Singapore,South,ST836,2,11,32
+Singapore,Singapore,Singapore,Commercial District,ST850,1,11,27
+Singapore,Singapore,Singapore,Central,ST864,3,11,22
+Singapore,Singapore,Singapore,Suburban North,ST873,3,11,31
+Singapore,Singapore,Singapore,West,ST874,4,11,23
+Singapore,Singapore,Singapore,Suburban North,ST882,0,11,25
+Singapore,Singapore,Singapore,Suburban South,ST885,1,11,21
+Singapore,Singapore,Singapore,Residential Zone,ST886,0,11,30
+Singapore,Singapore,Singapore,Commercial District,ST890,0,11,25
+Singapore,Singapore,Singapore,Residential Zone,ST833,1,10,33
+Singapore,Singapore,Singapore,Urban Core,ST838,1,10,31
+Singapore,Singapore,Singapore,Urban Core,ST852,1,10,18
+Singapore,Singapore,Singapore,Residential Zone,ST858,1,10,19
+Singapore,Singapore,Singapore,North,ST860,1,10,29
+Singapore,Singapore,Singapore,Commercial District,ST875,1,10,31
+Singapore,Singapore,Singapore,East,ST877,3,10,24
+Singapore,Singapore,Singapore,Residential Zone,ST898,2,10,15
+Singapore,Singapore,Singapore,Transit Zone,ST899,1,10,32
+Singapore,Singapore,Singapore,Suburban South,ST812,0,9,19
+Singapore,Singapore,Singapore,West,ST814,2,9,26
+Singapore,Singapore,Singapore,West,ST817,0,9,23
+Singapore,Singapore,Singapore,Suburban South,ST828,2,9,20
+Singapore,Singapore,Singapore,Urban Core,ST832,2,9,28
+Singapore,Singapore,Singapore,Residential Zone,ST834,3,9,18
+Singapore,Singapore,Singapore,Suburban North,ST853,1,9,19
+Singapore,Singapore,Singapore,South,ST855,0,9,29
+Singapore,Singapore,Singapore,Central,ST859,1,9,28
+Singapore,Singapore,Singapore,Central,ST861,2,9,21
+Singapore,Singapore,Singapore,Residential Zone,ST863,1,9,16
+Singapore,Singapore,Singapore,Residential Zone,ST865,0,9,21
+Singapore,Singapore,Singapore,West,ST867,1,9,29
+Singapore,Singapore,Singapore,West,ST891,0,9,18
+Singapore,Singapore,Singapore,South,ST894,1,9,31
+Singapore,Singapore,Singapore,Central,ST900,1,9,16
+Singapore,Singapore,Singapore,North,ST801,0,8,29
+Singapore,Singapore,Singapore,Suburban North,ST826,1,8,21
+Singapore,Singapore,Singapore,Commercial District,ST830,1,8,19
+Singapore,Singapore,Singapore,Transit Zone,ST880,0,8,23
+Singapore,Singapore,Singapore,East,ST888,1,8,20
+Singapore,Singapore,Singapore,East,ST820,1,7,13
+Singapore,Singapore,Singapore,Central,ST821,1,7,16
+Singapore,Singapore,Singapore,Transit Zone,ST823,0,7,20
+Singapore,Singapore,Singapore,Suburban South,ST824,1,7,18
+Singapore,Singapore,Singapore,Commercial District,ST827,0,7,20
+Singapore,Singapore,Singapore,Urban Core,ST829,1,7,18
+Singapore,Singapore,Singapore,North,ST839,0,7,25
+Singapore,Singapore,Singapore,West,ST847,0,7,12
+Singapore,Singapore,Singapore,Suburban South,ST848,0,7,21
+Singapore,Singapore,Singapore,Commercial District,ST849,0,7,18
+Singapore,Singapore,Singapore,Transit Zone,ST866,0,7,29
+Singapore,Singapore,Singapore,West,ST897,0,7,18
+Singapore,Singapore,Singapore,Urban Core,ST803,1,6,19
+Singapore,Singapore,Singapore,Suburban North,ST806,0,6,15
+Singapore,Singapore,Singapore,East,ST816,0,6,16
+Singapore,Singapore,Singapore,Central,ST835,0,6,16
+Singapore,Singapore,Singapore,Residential Zone,ST840,1,6,19
+Singapore,Singapore,Singapore,North,ST851,0,6,14
+Singapore,Singapore,Singapore,Central,ST854,1,6,23
+Singapore,Singapore,Singapore,Commercial District,ST870,1,6,20
+Singapore,Singapore,Singapore,South,ST805,0,5,17
+Singapore,Singapore,Singapore,South,ST807,0,5,20
+Singapore,Singapore,Singapore,Central,ST810,1,5,12
+Singapore,Singapore,Singapore,Residential Zone,ST841,1,5,8
+Singapore,Singapore,Singapore,Suburban South,ST857,0,5,25
+Singapore,Singapore,Singapore,Residential Zone,ST869,0,5,28
+Singapore,Singapore,Singapore,West,ST872,1,5,16
+Singapore,Singapore,Singapore,West,ST881,1,5,15
+Singapore,Singapore,Singapore,Residential Zone,ST892,0,5,15
+Singapore,Singapore,Singapore,Transit Zone,ST844,1,4,14
+Singapore,Singapore,Singapore,Suburban South,ST876,0,4,10
+Singapore,Singapore,Singapore,South,ST893,0,4,14
+Singapore,Singapore,Singapore,Residential Zone,ST831,0,3,13
+Singapore,Singapore,Singapore,South,ST843,1,3,7
+Singapore,Singapore,Singapore,East,ST862,1,3,6
+Singapore,Singapore,Singapore,Suburban North,ST879,0,3,13
+Singapore,Singapore,Singapore,Suburban South,ST883,1,3,7
+Singapore,Singapore,Singapore,Suburban North,ST889,0,3,13
+Singapore,Singapore,Singapore,East,ST845,0,2,5
+Singapore,Singapore,Singapore,Commercial District,ST884,1,2,13
+Singapore,Singapore,Singapore,North,ST895,0,2,7
+Australia,New South Wales,Sydney,Suburban North,ST931,1,19,36
+Australia,New South Wales,Sydney,Urban Core,ST982,2,19,36
+Australia,New South Wales,Sydney,East,ST918,2,18,40
+Australia,New South Wales,Sydney,Transit Zone,ST984,2,18,37
+Australia,New South Wales,Sydney,Residential Zone,ST994,2,18,38
+Australia,New South Wales,Sydney,Residential Zone,ST937,2,17,32
+Australia,New South Wales,Sydney,Suburban North,ST958,2,17,30
+Australia,New South Wales,Sydney,North,ST933,1,16,37
+Australia,New South Wales,Sydney,Urban Core,ST962,1,16,31
+Australia,New South Wales,Sydney,Suburban South,ST992,1,16,30
+Australia,New South Wales,Sydney,East,ST999,2,16,38
+Australia,New South Wales,Sydney,South,ST905,0,15,27
+Australia,New South Wales,Sydney,East,ST928,1,15,37
+Australia,New South Wales,Sydney,Suburban South,ST934,2,15,37
+Australia,New South Wales,Sydney,Central,ST943,0,15,39
+Australia,New South Wales,Sydney,Residential Zone,ST968,4,15,35
+Australia,New South Wales,Sydney,West,ST998,4,15,35
+Australia,New South Wales,Sydney,Urban Core,ST919,4,14,35
+Australia,New South Wales,Sydney,Commercial District,ST921,5,14,33
+Australia,New South Wales,Sydney,Central,ST952,0,14,32
+Australia,New South Wales,Sydney,East,ST980,1,14,37
+Australia,New South Wales,Sydney,Commercial District,ST986,1,14,37
+Australia,New South Wales,Sydney,Residential Zone,ST990,0,14,37
+Australia,New South Wales,Sydney,West,ST906,0,13,19
+Australia,New South Wales,Sydney,Residential Zone,ST916,1,13,24
+Australia,New South Wales,Sydney,Commercial District,ST935,3,13,24
+Australia,New South Wales,Sydney,West,ST939,4,13,35
+Australia,New South Wales,Sydney,Suburban South,ST987,3,13,24
+Australia,New South Wales,Sydney,Urban Core,ST904,0,12,30
+Australia,New South Wales,Sydney,West,ST910,0,12,31
+Australia,New South Wales,Sydney,Residential Zone,ST912,0,12,31
+Australia,New South Wales,Sydney,Residential Zone,ST913,0,12,34
+Australia,New South Wales,Sydney,South,ST932,3,12,24
+Australia,New South Wales,Sydney,East,ST944,0,12,37
+Australia,New South Wales,Sydney,Central,ST967,1,12,24
+Australia,New South Wales,Sydney,South,ST972,1,12,30
+Australia,New South Wales,Sydney,East,ST977,3,12,31
+Australia,New South Wales,Sydney,West,ST981,2,12,32
+Australia,New South Wales,Sydney,Suburban North,ST997,1,12,30
+Australia,New South Wales,Sydney,Suburban South,ST920,2,11,27
+Australia,New South Wales,Sydney,Commercial District,ST930,2,11,29
+Australia,New South Wales,Sydney,West,ST940,1,11,25
+Australia,New South Wales,Sydney,Commercial District,ST959,1,11,36
+Australia,New South Wales,Sydney,South,ST960,1,11,19
+Australia,New South Wales,Sydney,South,ST970,2,11,29
+Australia,New South Wales,Sydney,Urban Core,ST976,1,11,39
+Australia,New South Wales,Sydney,Central,ST979,3,11,22
+Australia,New South Wales,Sydney,East,ST989,0,11,32
+Australia,New South Wales,Sydney,East,ST1000,2,11,32
+Australia,New South Wales,Sydney,Transit Zone,ST902,0,10,37
+Australia,New South Wales,Sydney,Suburban North,ST911,2,10,29
+Australia,New South Wales,Sydney,Transit Zone,ST917,2,10,33
+Australia,New South Wales,Sydney,West,ST954,0,10,31
+Australia,New South Wales,Sydney,North,ST983,0,10,33
+Australia,New South Wales,Sydney,Commercial District,ST922,2,9,28
+Australia,New South Wales,Sydney,East,ST927,0,9,24
+Australia,New South Wales,Sydney,Residential Zone,ST936,0,9,24
+Australia,New South Wales,Sydney,Transit Zone,ST951,1,9,17
+Australia,New South Wales,Sydney,Transit Zone,ST963,0,9,36
+Australia,New South Wales,Sydney,East,ST966,1,9,17
+Australia,New South Wales,Sydney,West,ST978,0,9,26
+Australia,New South Wales,Sydney,East,ST985,0,9,26
+Australia,New South Wales,Sydney,Suburban North,ST908,1,8,20
+Australia,New South Wales,Sydney,Residential Zone,ST909,0,8,16
+Australia,New South Wales,Sydney,South,ST964,2,8,19
+Australia,New South Wales,Sydney,North,ST965,1,8,25
+Australia,New South Wales,Sydney,Residential Zone,ST969,1,8,31
+Australia,New South Wales,Sydney,Transit Zone,ST995,2,8,29
+Australia,New South Wales,Sydney,East,ST996,0,8,23
+Australia,New South Wales,Sydney,Transit Zone,ST914,0,7,24
+Australia,New South Wales,Sydney,Residential Zone,ST915,1,7,16
+Australia,New South Wales,Sydney,Suburban South,ST923,1,7,20
+Australia,New South Wales,Sydney,Suburban North,ST942,0,7,19
+Australia,New South Wales,Sydney,Residential Zone,ST945,0,7,14
+Australia,New South Wales,Sydney,Suburban North,ST946,0,7,24
+Australia,New South Wales,Sydney,South,ST947,1,7,20
+Australia,New South Wales,Sydney,Commercial District,ST903,0,6,14
+Australia,New South Wales,Sydney,East,ST929,1,6,21
+Australia,New South Wales,Sydney,South,ST941,2,6,19
+Australia,New South Wales,Sydney,East,ST957,2,6,20
+Australia,New South Wales,Sydney,South,ST971,0,6,16
+Australia,New South Wales,Sydney,Commercial District,ST973,0,6,20
+Australia,New South Wales,Sydney,East,ST974,0,6,22
+Australia,New South Wales,Sydney,Suburban South,ST988,1,6,21
+Australia,New South Wales,Sydney,South,ST993,1,6,23
+Australia,New South Wales,Sydney,Suburban South,ST907,0,5,12
+Australia,New South Wales,Sydney,East,ST925,0,5,21
+Australia,New South Wales,Sydney,South,ST949,0,5,17
+Australia,New South Wales,Sydney,Commercial District,ST955,0,5,21
+Australia,New South Wales,Sydney,Commercial District,ST956,0,5,16
+Australia,New South Wales,Sydney,North,ST975,0,5,9
+Australia,New South Wales,Sydney,South,ST901,2,4,9
+Australia,New South Wales,Sydney,Transit Zone,ST924,0,4,12
+Australia,New South Wales,Sydney,South,ST926,0,4,12
+Australia,New South Wales,Sydney,Commercial District,ST938,2,4,10
+Australia,New South Wales,Sydney,North,ST948,0,4,16
+Australia,New South Wales,Sydney,East,ST950,2,4,9
+Australia,New South Wales,Sydney,Central,ST961,0,4,16
+Australia,New South Wales,Sydney,Transit Zone,ST953,1,3,12
+Australia,New South Wales,Sydney,East,ST991,1,3,13
