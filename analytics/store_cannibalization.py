@@ -58,10 +58,12 @@ if stores["City"].isna().any() or visits["City"].isna().any():
     raise ValueError("Missing City values found in input datasets.")
 
 if stores[store_id_col].duplicated().any():
-    raise ValueError("Duplicate Store_ID values found in store metadata.")
+    raise ValueError("Duplicate Store_ID values found.")
 
-if visits[[visit_store_col, device_id_col, "City"]].isna().any().any():
-    raise ValueError("Missing Store_ID, Device_ID, or City in visits.")
+if visits[
+    [visit_store_col, device_id_col, "City"]
+].isna().any().any():
+    raise ValueError("Missing required visit values found.")
 
 stores[store_lat_col] = pd.to_numeric(
     stores[store_lat_col], errors="coerce"
@@ -79,7 +81,7 @@ unknown_stores = set(visits[visit_store_col]) - set(store_city_map)
 
 if unknown_stores:
     raise ValueError(
-        f"Visits contain unknown stores: {list(unknown_stores)[:10]}"
+        f"Unknown stores found: {list(unknown_stores)[:10]}"
     )
 
 visit_city_mismatch = (
@@ -88,9 +90,7 @@ visit_city_mismatch = (
 )
 
 if visit_city_mismatch.any():
-    raise ValueError(
-        "Some visits have a City that does not match their store."
-    )
+    raise ValueError("Visit and store city mismatches found.")
 
 geography_columns = [
     column
@@ -98,7 +98,7 @@ geography_columns = [
     if column in stores.columns
 ]
 
-# 1. PREPARE CITY-WISE STORE VISITOR PROFILES
+# 1. CITY-WISE VISITOR PROFILES
 
 store_visitors = (
     visits.groupby(["City", visit_store_col])[device_id_col]
@@ -119,7 +119,7 @@ city_store_groups = {
     for city, group in stores.groupby("City")
 }
 
-# 2. DISTANCE CALCULATION USING HAVERSINE FORMULA
+# 2. HAVERSINE DISTANCE
 
 def calculate_distance_km(lat1, lon1, lat2, lon2):
     earth_radius = 6371.0
@@ -138,12 +138,13 @@ def calculate_distance_km(lat1, lon1, lat2, lon2):
     )
 
     a = np.clip(a, 0, 1)
-    c = 2 * np.arctan2(np.sqrt(a), np.sqrt(1 - a))
 
-    return earth_radius * c
+    return earth_radius * (
+        2 * np.arctan2(np.sqrt(a), np.sqrt(1 - a))
+    )
 
 
-# 3. COMPARE STORE PAIRS WITHIN EACH CITY
+# 3. CITY-WISE STORE PAIR COMPARISON
 
 results = []
 
@@ -159,6 +160,9 @@ for city, city_stores in city_store_groups.items():
 
         info_a = store_info[store_a]
         info_b = store_info[store_b]
+
+        if info_a["City"] != info_b["City"]:
+            raise ValueError("Cross-city store pair detected.")
 
         distance = calculate_distance_km(
             info_a[store_lat_col],
@@ -231,7 +235,27 @@ for city, city_stores in city_store_groups.items():
         results.append(result)
 
 
-# 4. BUILD RESULTS TABLE
+# 4. BUILD RESULTS
+
+output_columns = [
+    *geography_columns,
+    "Store_A",
+    "Store_A_Name",
+    "Store_A_Category",
+    "Store_B",
+    "Store_B_Name",
+    "Store_B_Category",
+    "Distance_KM",
+    "Store_A_Visitors",
+    "Store_B_Visitors",
+    "Shared_Visitors",
+    "Jaccard_Overlap_Percent",
+    "Store_A_Shared_Visitor_Percent",
+    "Store_B_Shared_Visitor_Percent",
+    "Store_A_Total_Visits",
+    "Store_B_Total_Visits",
+    "Overlap_Classification"
+]
 
 cannibalization_df = pd.DataFrame(results)
 
@@ -255,25 +279,7 @@ if not cannibalization_df.empty:
 
 else:
     cannibalization_df = pd.DataFrame(
-        columns=[
-            *geography_columns,
-            "Store_A",
-            "Store_A_Name",
-            "Store_A_Category",
-            "Store_B",
-            "Store_B_Name",
-            "Store_B_Category",
-            "Distance_KM",
-            "Store_A_Visitors",
-            "Store_B_Visitors",
-            "Shared_Visitors",
-            "Jaccard_Overlap_Percent",
-            "Store_A_Shared_Visitor_Percent",
-            "Store_B_Shared_Visitor_Percent",
-            "Store_A_Total_Visits",
-            "Store_B_Total_Visits",
-            "Overlap_Classification"
-        ]
+        columns=output_columns
     )
 
 
@@ -286,7 +292,7 @@ output_path = (
 cannibalization_df.to_csv(output_path, index=False)
 
 
-# 6. DISPLAY SUMMARY
+# 6. SUMMARY
 
 print("\n" + "=" * 65)
 print("CANNIBALIZATION ANALYSIS SUMMARY")
@@ -300,7 +306,6 @@ print(f"Nearby store pairs found: {len(cannibalization_df)}")
 if not cannibalization_df.empty:
 
     print("\nTOP 10 STORE PAIRS BY VISITOR OVERLAP")
-    print("-" * 65)
 
     columns_to_display = [
         "City",
@@ -322,7 +327,6 @@ if not cannibalization_df.empty:
     )
 
     print("\nOVERLAP CLASSIFICATION SUMMARY")
-    print("-" * 65)
 
     print(
         cannibalization_df["Overlap_Classification"]
@@ -331,6 +335,7 @@ if not cannibalization_df.empty:
     )
 
     print("\nCITY-WISE STORE PAIR SUMMARY")
+
     print(
         cannibalization_df.groupby("City")
         .size()

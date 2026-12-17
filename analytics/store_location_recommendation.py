@@ -4,6 +4,7 @@ import pandas as pd
 import numpy as np
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+
 STAGING_DIR = BASE_DIR / "data" / "global_staging"
 PROCESSED_DIR = BASE_DIR / "data" / "global_processed"
 
@@ -17,11 +18,21 @@ WEIGHTS = {
     "Accessibility_Score": 0.10
 }
 
+EXPECTED_CITIES = 10
+EXPECTED_STORES_PER_CITY = 100
+
 stores = pd.read_csv(STAGING_DIR / "store_metadata.csv")
 visits = pd.read_csv(STAGING_DIR / "store_visits.csv")
-competitors = pd.read_csv(PROCESSED_DIR / "competitor_proximity_analysis.csv")
-density = pd.read_csv(PROCESSED_DIR / "store_density_analysis.csv")
-mobility = pd.read_csv(PROCESSED_DIR / "store_transition_analysis.csv")
+competitors = pd.read_csv(
+    PROCESSED_DIR / "competitor_proximity_analysis.csv"
+)
+density = pd.read_csv(
+    PROCESSED_DIR / "store_density_analysis.csv"
+)
+mobility = pd.read_csv(
+    PROCESSED_DIR / "store_transition_analysis.csv"
+)
+
 
 def find_column(df, candidates):
     for column in candidates:
@@ -29,54 +40,13 @@ def find_column(df, candidates):
             return column
     return None
 
-store_id = find_column(stores, ["Store_ID", "store_id"])
 
-if store_id is None:
-    raise ValueError("Store_ID column not found in store metadata.")
+def validate_unique_keys(df, keys, name):
+    if df.duplicated(keys).any():
+        raise ValueError(
+            f"Duplicate records found in {name} for keys {keys}."
+        )
 
-if store_id != "Store_ID":
-    stores = stores.rename(columns={store_id: "Store_ID"})
-
-required_geo = ["Country", "State_Region", "City", "Area"]
-
-for column in required_geo:
-    if column not in stores.columns:
-        raise ValueError(f"Missing geography column in stores: {column}")
-
-for name, df in [
-    ("visits", visits),
-    ("competitors", competitors),
-    ("density", density),
-    ("mobility", mobility)
-]:
-    if "City" not in df.columns:
-        raise ValueError(f"City column missing in {name} data.")
-
-if "Store_ID" not in visits.columns:
-    raise ValueError("Store_ID missing in visits data.")
-
-if "Visit_ID" not in visits.columns or "Device_ID" not in visits.columns:
-    raise ValueError("Visit_ID or Device_ID missing in visits data.")
-
-if "Store_ID" not in competitors.columns:
-    raise ValueError("Store_ID missing in competitor analysis.")
-
-if "Store_ID" not in density.columns:
-    raise ValueError("Store_ID missing in density analysis.")
-
-if "Store_A" not in mobility.columns or "Store_B" not in mobility.columns:
-    raise ValueError("Store_A or Store_B missing in mobility analysis.")
-
-if "Transition_Count" not in mobility.columns:
-    raise ValueError("Transition_Count missing in mobility analysis.")
-
-store_keys = ["City", "Store_ID"]
-
-stores["City"] = stores["City"].astype(str).str.strip()
-visits["City"] = visits["City"].astype(str).str.strip()
-competitors["City"] = competitors["City"].astype(str).str.strip()
-density["City"] = density["City"].astype(str).str.strip()
-mobility["City"] = mobility["City"].astype(str).str.strip()
 
 def percentile_score_by_city(df, column, higher_is_better=True):
     values = pd.to_numeric(df[column], errors="coerce")
@@ -86,9 +56,11 @@ def percentile_score_by_city(df, column, higher_is_better=True):
     if not higher_is_better:
         scores = 100 - scores
 
-    return scores.fillna(50).round(2)
+    return scores.round(2)
+
 
 def normalize_accessibility(series):
+
     true_values = {
         "true", "1", "yes", "y", "available",
         "present", "nearby", "accessible"
@@ -100,6 +72,7 @@ def normalize_accessibility(series):
     }
 
     def convert(value):
+
         if pd.isna(value):
             return np.nan
 
@@ -118,9 +91,220 @@ def normalize_accessibility(series):
 
     return series.map(convert)
 
-# 1. FOOTFALL SCORE
 
-footfall = visits.groupby(store_keys).agg(
+# 1. STANDARDIZE AND VALIDATE INPUT DATA
+
+store_id_col = find_column(stores, ["Store_ID", "store_id"])
+
+if store_id_col is None:
+    raise ValueError("Store_ID column not found in store metadata.")
+
+if store_id_col != "Store_ID":
+    stores = stores.rename(
+        columns={store_id_col: "Store_ID"}
+    )
+
+required_geo = [
+    "Country",
+    "State_Region",
+    "City",
+    "Area"
+]
+
+for column in required_geo:
+    if column not in stores.columns:
+        raise ValueError(
+            f"Missing geography column: {column}"
+        )
+
+for name, df in [
+    ("visits", visits),
+    ("competitors", competitors),
+    ("density", density),
+    ("mobility", mobility)
+]:
+    if "City" not in df.columns:
+        raise ValueError(
+            f"City column missing in {name} data."
+        )
+
+if "Store_ID" not in visits.columns:
+    raise ValueError("Store_ID missing in visits.")
+
+if "Visit_ID" not in visits.columns:
+    raise ValueError("Visit_ID missing in visits.")
+
+if "Device_ID" not in visits.columns:
+    raise ValueError("Device_ID missing in visits.")
+
+if "Store_ID" not in competitors.columns:
+    raise ValueError("Store_ID missing in competitor analysis.")
+
+if "Competitors_Within_3_KM" not in competitors.columns:
+    raise ValueError("Competitors_Within_3_KM missing.")
+
+if "Store_ID" not in density.columns:
+    raise ValueError("Store_ID missing in density analysis.")
+
+if "Stores_Within_3_KM" not in density.columns:
+    raise ValueError("Stores_Within_3_KM missing.")
+
+if not {"Store_A", "Store_B", "Transition_Count"}.issubset(
+    mobility.columns
+):
+    raise ValueError("Required mobility columns are missing.")
+
+# Standardize identifier and geography formats.
+
+for df in [stores, visits, competitors, density, mobility]:
+    df["City"] = df["City"].astype("string").str.strip()
+
+for df in [stores, visits, competitors, density]:
+    df["Store_ID"] = df["Store_ID"].astype("string").str.strip()
+
+mobility["Store_A"] = (
+    mobility["Store_A"].astype("string").str.strip()
+)
+
+mobility["Store_B"] = (
+    mobility["Store_B"].astype("string").str.strip()
+)
+
+if stores[required_geo].isna().any().any():
+    raise ValueError("Missing geography values in store metadata.")
+
+if stores["Store_ID"].isna().any():
+    raise ValueError("Missing Store_ID values in store metadata.")
+
+if stores["City"].isna().any():
+    raise ValueError("Missing City values in store metadata.")
+
+validate_unique_keys(
+    stores, ["Store_ID"], "store metadata"
+)
+
+store_city_map = stores.set_index(
+    "Store_ID"
+)["City"].to_dict()
+
+valid_store_ids = set(store_city_map)
+
+# Validate visits.
+
+if visits[["Store_ID", "City"]].isna().any().any():
+    raise ValueError("Missing store or city values in visits.")
+
+unknown_visit_stores = (
+    set(visits["Store_ID"].dropna()) - valid_store_ids
+)
+
+if unknown_visit_stores:
+    raise ValueError(
+        f"Unknown stores in visits: {list(unknown_visit_stores)[:10]}"
+    )
+
+visit_city_mismatch = (
+    visits["City"] != visits["Store_ID"].map(store_city_map)
+)
+
+if visit_city_mismatch.any():
+    raise ValueError("Visit and store city mismatch found.")
+
+# Validate competitor and density source records.
+
+for name, df in [
+    ("competitor analysis", competitors),
+    ("density analysis", density)
+]:
+
+    if df[["Store_ID", "City"]].isna().any().any():
+        raise ValueError(f"Missing store or city in {name}.")
+
+    unknown_ids = (
+        set(df["Store_ID"].dropna()) - valid_store_ids
+    )
+
+    if unknown_ids:
+        raise ValueError(
+            f"Unknown stores in {name}: {list(unknown_ids)[:10]}"
+        )
+
+    mismatch = (
+        df["City"] != df["Store_ID"].map(store_city_map)
+    )
+
+    if mismatch.any():
+        raise ValueError(
+            f"Store and city mismatch in {name}."
+        )
+
+# Validate source uniqueness.
+
+store_keys = ["City", "Store_ID"]
+
+validate_unique_keys(
+    stores, store_keys, "stores"
+)
+
+validate_unique_keys(
+    competitors, store_keys, "competitor analysis"
+)
+
+validate_unique_keys(
+    density, store_keys, "density analysis"
+)
+
+# Validate mobility references.
+
+if mobility[["City", "Store_A", "Store_B"]].isna().any().any():
+    raise ValueError("Missing store or city in mobility analysis.")
+
+for column in ["Store_A", "Store_B"]:
+
+    unknown_ids = (
+        set(mobility[column].dropna()) - valid_store_ids
+    )
+
+    if unknown_ids:
+        raise ValueError(
+            f"Unknown stores in mobility {column}: "
+            f"{list(unknown_ids)[:10]}"
+        )
+
+    mismatch = (
+        mobility["City"]
+        != mobility[column].map(store_city_map)
+    )
+
+    if mismatch.any():
+        raise ValueError(
+            f"Cross-city store references found in {column}."
+        )
+
+# Validate dataset size.
+
+city_counts = (
+    stores.groupby("City")["Store_ID"].nunique()
+)
+
+if len(city_counts) != EXPECTED_CITIES:
+    raise ValueError(
+        f"Expected {EXPECTED_CITIES} cities, "
+        f"found {len(city_counts)}."
+    )
+
+if not city_counts.eq(EXPECTED_STORES_PER_CITY).all():
+    raise ValueError(
+        "Expected 100 stores per city. "
+        f"Actual counts:\n{city_counts}"
+    )
+
+
+# 2. FOOTFALL SCORE
+
+footfall = visits.groupby(
+    store_keys
+).agg(
     Total_Visits=("Visit_ID", "count"),
     Unique_Visitors=("Device_ID", "nunique")
 ).reset_index()
@@ -131,7 +315,8 @@ footfall["Footfall_Score"] = percentile_score_by_city(
     higher_is_better=True
 )
 
-# 2. COMPETITOR SCORE
+
+# 3. COMPETITOR SCORE
 
 competitors["Competitors_Within_3_KM"] = pd.to_numeric(
     competitors["Competitors_Within_3_KM"],
@@ -157,9 +342,12 @@ competitor_columns = [
     if column in competitors.columns
 ]
 
-competitor_data = competitors[competitor_columns].copy()
+competitor_data = competitors[
+    competitor_columns
+].copy()
 
-# 3. STORE DENSITY SCORE
+
+# 4. STORE DENSITY SCORE
 
 density["Stores_Within_3_KM"] = pd.to_numeric(
     density["Stores_Within_3_KM"],
@@ -181,12 +369,17 @@ density_data = density[
     ]
 ].copy()
 
-# 4. MOBILITY SCORE
+
+# 5. MOBILITY SCORE
 
 mobility["Transition_Count"] = pd.to_numeric(
     mobility["Transition_Count"],
     errors="coerce"
-).fillna(0)
+)
+
+mobility["Transition_Count"] = (
+    mobility["Transition_Count"].fillna(0)
+)
 
 mobility_score = mobility.groupby(
     ["City", "Store_A"]
@@ -205,16 +398,25 @@ mobility_score["Mobility_Score"] = percentile_score_by_city(
     higher_is_better=True
 )
 
-# 5. ACCESSIBILITY SCORE
+
+# 6. ACCESSIBILITY SCORE
 
 transit_col = find_column(
     stores,
-    ["Nearby_Transit_Access", "Transit_Access", "Transit_Accessibility"]
+    [
+        "Nearby_Transit_Access",
+        "Transit_Access",
+        "Transit_Accessibility"
+    ]
 )
 
 parking_col = find_column(
     stores,
-    ["Parking_Available", "Parking_Availability", "Parking_Access"]
+    [
+        "Parking_Available",
+        "Parking_Availability",
+        "Parking_Access"
+    ]
 )
 
 accessibility_parts = []
@@ -230,28 +432,24 @@ if parking_col:
     )
 
 if accessibility_parts:
-    stores["Accessibility_Score"] = pd.concat(
+
+    accessibility_values = pd.concat(
         accessibility_parts,
         axis=1
-    ).mean(axis=1)
+    )
+
+    stores["Accessibility_Score"] = (
+        accessibility_values.mean(axis=1)
+    )
+
 else:
-    stores["Accessibility_Score"] = 50.0
+    stores["Accessibility_Score"] = np.nan
 
-stores["Accessibility_Score"] = (
-    stores["Accessibility_Score"].fillna(50).round(2)
-)
 
-# 6. MERGE ALL SCORES
-
-geography_columns = [
-    "Country",
-    "State_Region",
-    "City",
-    "Area"
-]
+# 7. MERGE ALL SCORES
 
 recommendations = stores[
-    ["Store_ID"] + geography_columns
+    ["Store_ID"] + required_geo
 ].copy()
 
 recommendations = recommendations.merge(
@@ -291,16 +489,45 @@ recommendations = recommendations.merge(
 )
 
 recommendations["Accessibility_Score"] = (
-    stores["Accessibility_Score"].values
+    stores["Accessibility_Score"].to_numpy()
 )
 
+
+# 8. DATA COMPLETENESS AND MISSING SCORE HANDLING
+
 score_columns = list(WEIGHTS.keys())
+
+recommendations["Missing_Input_Factors"] = (
+    recommendations[score_columns]
+    .isna()
+    .apply(
+        lambda row: ", ".join(
+            [
+                column.replace("_Score", "")
+                for column in row.index
+                if row[column]
+            ]
+        ),
+        axis=1
+    )
+)
+
+recommendations["Data_Completeness_Percent"] = (
+    recommendations[score_columns]
+    .notna()
+    .sum(axis=1)
+    / len(score_columns)
+    * 100
+).round(2)
+
+# Preserve the existing neutral score for missing factors.
 
 recommendations[score_columns] = (
     recommendations[score_columns].fillna(50)
 )
 
-# 7. WEIGHTED SCORE
+
+# 9. WEIGHTED SCORE
 
 recommendations["Weighted_Score"] = sum(
     recommendations[column] * weight
@@ -311,7 +538,8 @@ recommendations["Weighted_Score"] = (
     recommendations["Weighted_Score"].round(2)
 )
 
-# 8. CITY-WISE RANKING
+
+# 10. CITY-WISE RANKING
 
 recommendations = recommendations.sort_values(
     ["City", "Weighted_Score", "Store_ID"],
@@ -333,7 +561,8 @@ recommendations["Recommendation_Category"] = pd.cut(
     ]
 )
 
-# 9. FINAL COLUMN ORDER
+
+# 11. FINAL COLUMN ORDER
 
 final_columns = [
     "Country",
@@ -344,6 +573,8 @@ final_columns = [
     "Store_ID",
     "Weighted_Score",
     "Recommendation_Category",
+    "Data_Completeness_Percent",
+    "Missing_Input_Factors",
     "Total_Visits",
     "Unique_Visitors",
     "Footfall_Score",
@@ -365,7 +596,8 @@ final_columns = [
 
 recommendations = recommendations[final_columns]
 
-# 10. VALIDATION
+
+# 12. FINAL VALIDATION
 
 if recommendations["Store_ID"].duplicated().any():
     raise ValueError("Duplicate Store_ID values found.")
@@ -373,28 +605,45 @@ if recommendations["Store_ID"].duplicated().any():
 if recommendations["City"].isna().any():
     raise ValueError("Missing City values found.")
 
+if recommendations[required_geo].isna().any().any():
+    raise ValueError("Missing geography values in recommendations.")
+
 if len(recommendations) != len(stores):
-    raise ValueError("Recommendation row count does not match stores.")
+    raise ValueError(
+        "Recommendation row count does not match store count."
+    )
 
-city_counts = recommendations.groupby("City")["Store_ID"].nunique()
-
-if len(city_counts) != 10:
-    raise ValueError("Expected 10 cities in recommendation output.")
-
-if not recommendations.groupby("City")["Location_Rank"].max().eq(
+final_city_counts = (
     recommendations.groupby("City")["Store_ID"].nunique()
-).all():
+)
+
+if not final_city_counts.eq(EXPECTED_STORES_PER_CITY).all():
+    raise ValueError("City-wise store count validation failed.")
+
+rank_counts = (
+    recommendations.groupby("City")["Location_Rank"].max()
+)
+
+if not rank_counts.eq(final_city_counts).all():
     raise ValueError("City-wise ranking validation failed.")
 
-# 11. SAVE RESULTS
+if not recommendations["Weighted_Score"].between(0, 100).all():
+    raise ValueError("Weighted score outside valid range.")
+
+
+# 13. SAVE RESULTS
 
 output_path = (
     PROCESSED_DIR / "store_location_recommendations.csv"
 )
 
-recommendations.to_csv(output_path, index=False)
+recommendations.to_csv(
+    output_path,
+    index=False
+)
 
-# 12. DISPLAY RESULTS
+
+# 14. DISPLAY RESULTS
 
 print("=" * 70)
 print("GEOPULSE GLOBAL STORE LOCATION RECOMMENDATION ENGINE")
@@ -413,6 +662,7 @@ display_columns = [
     "Store_ID",
     "Weighted_Score",
     "Recommendation_Category",
+    "Data_Completeness_Percent",
     "Footfall_Score",
     "Competitor_Score",
     "Density_Score",
@@ -423,11 +673,13 @@ display_columns = [
 print("\nTOP 5 STORES IN EACH CITY")
 
 for city in sorted(recommendations["City"].unique()):
+
     city_data = recommendations[
         recommendations["City"] == city
     ]
 
     print(f"\n{city.upper()}")
+
     print(
         city_data[display_columns]
         .head(5)
@@ -435,8 +687,7 @@ for city in sorted(recommendations["City"].unique()):
     )
 
 print("\nCITY-WISE STORE COUNTS")
-
-print(city_counts.to_string())
+print(final_city_counts.to_string())
 
 print("\nRECOMMENDATION CATEGORY SUMMARY")
 
@@ -446,7 +697,17 @@ print(
     .to_string()
 )
 
+print("\nDATA COMPLETENESS SUMMARY")
+
+print(
+    recommendations["Data_Completeness_Percent"]
+    .value_counts()
+    .sort_index()
+    .to_string()
+)
+
 print("\nOUTPUT CREATED")
 print(output_path)
 
 print("\nGLOBAL STORE LOCATION RECOMMENDATION ANALYSIS COMPLETED")
+print("=" * 70)

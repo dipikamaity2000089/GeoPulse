@@ -1,3 +1,4 @@
+
 export function parseCSV(text) {
   const rows = [];
   let row = [];
@@ -33,15 +34,17 @@ export function parseCSV(text) {
 
   const headers = rows[0]?.map(header => header.trim()) || [];
 
-  return rows.slice(1).filter(row => row.length > 1 || row[0] !== "").map(row => {
-    const record = {};
+  return rows.slice(1)
+    .filter(row => row.length > 1 || row[0] !== "")
+    .map(row => {
+      const record = {};
 
-    headers.forEach((header, index) => {
-      record[header] = row[index] ?? "";
+      headers.forEach((header, index) => {
+        record[header] = row[index] ?? "";
+      });
+
+      return record;
     });
-
-    return record;
-  });
 }
 
 export async function loadCSV(filename) {
@@ -51,7 +54,15 @@ export async function loadCSV(filename) {
     throw new Error(`Failed to load ${filename}`);
   }
 
-  const text = await response.text();
+  return parseCSV(await response.text());
+}
 
-  return parseCSV(text);
+export async function loadGlobalCSV(filename) {
+  const response = await fetch(`/data/global/${filename}`);
+
+  if (!response.ok) {
+    throw new Error(`Failed to load global dataset: ${filename}`);
+  }
+
+  return parseCSV(await response.text());
 }

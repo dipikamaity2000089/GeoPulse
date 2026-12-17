@@ -1,0 +1,1321 @@
+Country,State_Region,City,Area,Arrival_Hour,Total_Visits,Unique_Devices,Average_Dwell_Minutes
+India,Karnataka,Bengaluru,Central,9,9,9,94.11
+India,Karnataka,Bengaluru,Commercial District,9,25,24,92.48
+India,Karnataka,Bengaluru,East,9,12,12,82.58
+India,Karnataka,Bengaluru,North,9,28,23,98.11
+India,Karnataka,Bengaluru,Residential Zone,9,22,22,88.5
+India,Karnataka,Bengaluru,South,9,5,5,94.4
+India,Karnataka,Bengaluru,Suburban North,9,9,9,114.67
+India,Karnataka,Bengaluru,Suburban South,9,22,20,95.91
+India,Karnataka,Bengaluru,Transit Zone,9,30,29,98.1
+India,Karnataka,Bengaluru,Urban Core,9,29,28,88.31
+India,Karnataka,Bengaluru,West,9,33,32,73.52
+India,Karnataka,Bengaluru,Central,10,16,16,100.25
+India,Karnataka,Bengaluru,Commercial District,10,35,33,101.94
+India,Karnataka,Bengaluru,East,10,28,25,105.43
+India,Karnataka,Bengaluru,North,10,25,24,76.64
+India,Karnataka,Bengaluru,Residential Zone,10,29,29,101.24
+India,Karnataka,Bengaluru,South,10,5,5,114.2
+India,Karnataka,Bengaluru,Suburban North,10,34,30,82.59
+India,Karnataka,Bengaluru,Suburban South,10,38,34,100.45
+India,Karnataka,Bengaluru,Transit Zone,10,38,36,94.08
+India,Karnataka,Bengaluru,Urban Core,10,35,31,92.69
+India,Karnataka,Bengaluru,West,10,71,61,95.97
+India,Karnataka,Bengaluru,Central,11,34,28,82.47
+India,Karnataka,Bengaluru,Commercial District,11,57,45,99.7
+India,Karnataka,Bengaluru,East,11,64,57,98.56
+India,Karnataka,Bengaluru,North,11,58,55,100.0
+India,Karnataka,Bengaluru,Residential Zone,11,52,48,101.35
+India,Karnataka,Bengaluru,South,11,8,8,95.0
+India,Karnataka,Bengaluru,Suburban North,11,67,60,100.84
+India,Karnataka,Bengaluru,Suburban South,11,64,56,91.61
+India,Karnataka,Bengaluru,Transit Zone,11,50,45,78.52
+India,Karnataka,Bengaluru,Urban Core,11,32,29,94.44
+India,Karnataka,Bengaluru,West,11,114,95,80.7
+India,Karnataka,Bengaluru,Central,12,23,22,84.3
+India,Karnataka,Bengaluru,Commercial District,12,93,79,102.62
+India,Karnataka,Bengaluru,East,12,66,59,96.8
+India,Karnataka,Bengaluru,North,12,67,54,98.6
+India,Karnataka,Bengaluru,Residential Zone,12,54,51,90.8
+India,Karnataka,Bengaluru,South,12,15,12,98.6
+India,Karnataka,Bengaluru,Suburban North,12,69,55,91.09
+India,Karnataka,Bengaluru,Suburban South,12,71,58,86.04
+India,Karnataka,Bengaluru,Transit Zone,12,77,69,101.42
+India,Karnataka,Bengaluru,Urban Core,12,67,53,99.07
+India,Karnataka,Bengaluru,West,12,141,116,93.96
+India,Karnataka,Bengaluru,Central,13,30,29,91.2
+India,Karnataka,Bengaluru,Commercial District,13,65,58,81.58
+India,Karnataka,Bengaluru,East,13,48,41,88.81
+India,Karnataka,Bengaluru,North,13,56,50,94.77
+India,Karnataka,Bengaluru,Residential Zone,13,56,51,105.82
+India,Karnataka,Bengaluru,South,13,12,12,74.42
+India,Karnataka,Bengaluru,Suburban North,13,48,40,94.27
+India,Karnataka,Bengaluru,Suburban South,13,52,50,93.9
+India,Karnataka,Bengaluru,Transit Zone,13,53,47,100.57
+India,Karnataka,Bengaluru,Urban Core,13,43,39,91.65
+India,Karnataka,Bengaluru,West,13,110,96,94.78
+India,Karnataka,Bengaluru,Central,14,21,19,85.9
+India,Karnataka,Bengaluru,Commercial District,14,59,52,93.22
+India,Karnataka,Bengaluru,East,14,54,49,96.06
+India,Karnataka,Bengaluru,North,14,46,37,104.61
+India,Karnataka,Bengaluru,Residential Zone,14,41,36,87.98
+India,Karnataka,Bengaluru,South,14,6,6,102.67
+India,Karnataka,Bengaluru,Suburban North,14,47,43,85.85
+India,Karnataka,Bengaluru,Suburban South,14,40,36,99.38
+India,Karnataka,Bengaluru,Transit Zone,14,46,43,84.61
+India,Karnataka,Bengaluru,Urban Core,14,38,34,105.92
+India,Karnataka,Bengaluru,West,14,99,86,103.71
+India,Karnataka,Bengaluru,Central,15,24,22,89.96
+India,Karnataka,Bengaluru,Commercial District,15,60,52,95.65
+India,Karnataka,Bengaluru,East,15,66,60,94.58
+India,Karnataka,Bengaluru,North,15,44,41,92.8
+India,Karnataka,Bengaluru,Residential Zone,15,48,42,95.35
+India,Karnataka,Bengaluru,South,15,8,5,107.12
+India,Karnataka,Bengaluru,Suburban North,15,49,46,88.67
+India,Karnataka,Bengaluru,Suburban South,15,64,56,104.2
+India,Karnataka,Bengaluru,Transit Zone,15,52,45,102.69
+India,Karnataka,Bengaluru,Urban Core,15,44,40,93.77
+India,Karnataka,Bengaluru,West,15,130,117,102.64
+India,Karnataka,Bengaluru,Central,16,32,27,92.28
+India,Karnataka,Bengaluru,Commercial District,16,87,69,90.77
+India,Karnataka,Bengaluru,East,16,59,53,88.14
+India,Karnataka,Bengaluru,North,16,71,59,92.14
+India,Karnataka,Bengaluru,Residential Zone,16,51,47,87.96
+India,Karnataka,Bengaluru,South,16,10,10,147.0
+India,Karnataka,Bengaluru,Suburban North,16,71,58,101.68
+India,Karnataka,Bengaluru,Suburban South,16,82,71,108.39
+India,Karnataka,Bengaluru,Transit Zone,16,69,59,97.68
+India,Karnataka,Bengaluru,Urban Core,16,49,47,89.63
+India,Karnataka,Bengaluru,West,16,159,127,89.79
+India,Karnataka,Bengaluru,Central,17,41,40,104.56
+India,Karnataka,Bengaluru,Commercial District,17,105,93,95.31
+India,Karnataka,Bengaluru,East,17,104,82,102.96
+India,Karnataka,Bengaluru,North,17,78,67,97.36
+India,Karnataka,Bengaluru,Residential Zone,17,63,57,89.75
+India,Karnataka,Bengaluru,South,17,22,20,107.73
+India,Karnataka,Bengaluru,Suburban North,17,93,74,92.56
+India,Karnataka,Bengaluru,Suburban South,17,79,67,98.56
+India,Karnataka,Bengaluru,Transit Zone,17,82,65,85.27
+India,Karnataka,Bengaluru,Urban Core,17,81,67,104.78
+India,Karnataka,Bengaluru,West,17,173,136,93.66
+India,Karnataka,Bengaluru,Central,18,30,25,88.03
+India,Karnataka,Bengaluru,Commercial District,18,116,96,99.3
+India,Karnataka,Bengaluru,East,18,93,82,94.11
+India,Karnataka,Bengaluru,North,18,102,85,99.07
+India,Karnataka,Bengaluru,Residential Zone,18,87,69,94.84
+India,Karnataka,Bengaluru,South,18,15,15,102.67
+India,Karnataka,Bengaluru,Suburban North,18,88,78,93.25
+India,Karnataka,Bengaluru,Suburban South,18,102,79,95.37
+India,Karnataka,Bengaluru,Transit Zone,18,74,64,96.27
+India,Karnataka,Bengaluru,Urban Core,18,60,52,99.53
+India,Karnataka,Bengaluru,West,18,197,148,96.07
+India,Karnataka,Bengaluru,Central,19,38,33,96.37
+India,Karnataka,Bengaluru,Commercial District,19,91,80,89.81
+India,Karnataka,Bengaluru,East,19,71,64,104.25
+India,Karnataka,Bengaluru,North,19,63,54,102.73
+India,Karnataka,Bengaluru,Residential Zone,19,71,66,93.08
+India,Karnataka,Bengaluru,South,19,11,11,98.45
+India,Karnataka,Bengaluru,Suburban North,19,73,62,102.93
+India,Karnataka,Bengaluru,Suburban South,19,74,62,95.41
+India,Karnataka,Bengaluru,Transit Zone,19,62,57,106.06
+India,Karnataka,Bengaluru,Urban Core,19,59,50,102.56
+India,Karnataka,Bengaluru,West,19,153,124,98.54
+India,Karnataka,Bengaluru,Central,20,16,16,110.56
+India,Karnataka,Bengaluru,Commercial District,20,56,47,96.02
+India,Karnataka,Bengaluru,East,20,37,35,103.14
+India,Karnataka,Bengaluru,North,20,41,35,93.17
+India,Karnataka,Bengaluru,Residential Zone,20,37,36,88.38
+India,Karnataka,Bengaluru,South,20,7,6,71.0
+India,Karnataka,Bengaluru,Suburban North,20,43,40,93.05
+India,Karnataka,Bengaluru,Suburban South,20,37,34,85.11
+India,Karnataka,Bengaluru,Transit Zone,20,37,37,89.92
+India,Karnataka,Bengaluru,Urban Core,20,38,34,92.55
+India,Karnataka,Bengaluru,West,20,83,73,85.63
+India,Tamil Nadu,Chennai,Central,9,105,98,99.68
+India,Tamil Nadu,Chennai,Commercial District,9,238,227,97.18
+India,Tamil Nadu,Chennai,East,9,189,179,90.78
+India,Tamil Nadu,Chennai,North,9,186,173,100.6
+India,Tamil Nadu,Chennai,Residential Zone,9,182,176,105.13
+India,Tamil Nadu,Chennai,South,9,39,39,109.15
+India,Tamil Nadu,Chennai,Suburban North,9,215,203,96.42
+India,Tamil Nadu,Chennai,Suburban South,9,216,203,95.05
+India,Tamil Nadu,Chennai,Transit Zone,9,227,214,94.78
+India,Tamil Nadu,Chennai,Urban Core,9,155,149,87.13
+India,Tamil Nadu,Chennai,West,9,443,408,97.54
+India,Tamil Nadu,Chennai,Central,10,168,163,91.6
+India,Tamil Nadu,Chennai,Commercial District,10,440,403,96.91
+India,Tamil Nadu,Chennai,East,10,302,288,96.25
+India,Tamil Nadu,Chennai,North,10,337,308,90.05
+India,Tamil Nadu,Chennai,Residential Zone,10,304,289,89.15
+India,Tamil Nadu,Chennai,South,10,77,71,97.79
+India,Tamil Nadu,Chennai,Suburban North,10,376,350,95.12
+India,Tamil Nadu,Chennai,Suburban South,10,354,326,96.29
+India,Tamil Nadu,Chennai,Transit Zone,10,356,327,97.58
+India,Tamil Nadu,Chennai,Urban Core,10,258,248,96.59
+India,Tamil Nadu,Chennai,West,10,701,629,96.08
+India,Tamil Nadu,Chennai,Central,11,253,231,94.66
+India,Tamil Nadu,Chennai,Commercial District,11,633,562,92.15
+India,Tamil Nadu,Chennai,East,11,554,492,95.08
+India,Tamil Nadu,Chennai,North,11,521,467,96.35
+India,Tamil Nadu,Chennai,Residential Zone,11,503,449,94.98
+India,Tamil Nadu,Chennai,South,11,121,109,95.21
+India,Tamil Nadu,Chennai,Suburban North,11,550,508,96.43
+India,Tamil Nadu,Chennai,Suburban South,11,584,520,91.66
+India,Tamil Nadu,Chennai,Transit Zone,11,521,471,88.04
+India,Tamil Nadu,Chennai,Urban Core,11,402,372,93.79
+India,Tamil Nadu,Chennai,West,11,1170,997,97.89
+India,Tamil Nadu,Chennai,Central,12,313,276,95.02
+India,Tamil Nadu,Chennai,Commercial District,12,858,745,96.0
+India,Tamil Nadu,Chennai,East,12,670,581,96.59
+India,Tamil Nadu,Chennai,North,12,720,621,97.11
+India,Tamil Nadu,Chennai,Residential Zone,12,673,582,93.1
+India,Tamil Nadu,Chennai,South,12,157,141,94.23
+India,Tamil Nadu,Chennai,Suburban North,12,708,627,94.29
+India,Tamil Nadu,Chennai,Suburban South,12,704,604,92.83
+India,Tamil Nadu,Chennai,Transit Zone,12,646,554,96.29
+India,Tamil Nadu,Chennai,Urban Core,12,505,458,94.29
+India,Tamil Nadu,Chennai,West,12,1486,1192,96.01
+India,Tamil Nadu,Chennai,Central,13,272,246,91.15
+India,Tamil Nadu,Chennai,Commercial District,13,688,602,97.8
+India,Tamil Nadu,Chennai,East,13,586,513,96.34
+India,Tamil Nadu,Chennai,North,13,545,491,96.41
+India,Tamil Nadu,Chennai,Residential Zone,13,520,462,94.06
+India,Tamil Nadu,Chennai,South,13,121,106,91.9
+India,Tamil Nadu,Chennai,Suburban North,13,551,490,96.08
+India,Tamil Nadu,Chennai,Suburban South,13,562,502,96.96
+India,Tamil Nadu,Chennai,Transit Zone,13,525,459,93.37
+India,Tamil Nadu,Chennai,Urban Core,13,379,337,94.2
+India,Tamil Nadu,Chennai,West,13,1153,998,93.94
+India,Tamil Nadu,Chennai,Central,14,251,224,90.54
+India,Tamil Nadu,Chennai,Commercial District,14,601,551,95.69
+India,Tamil Nadu,Chennai,East,14,465,421,98.52
+India,Tamil Nadu,Chennai,North,14,460,419,92.55
+India,Tamil Nadu,Chennai,Residential Zone,14,421,380,90.81
+India,Tamil Nadu,Chennai,South,14,111,100,94.17
+India,Tamil Nadu,Chennai,Suburban North,14,446,411,95.7
+India,Tamil Nadu,Chennai,Suburban South,14,489,439,96.95
+India,Tamil Nadu,Chennai,Transit Zone,14,480,432,93.38
+India,Tamil Nadu,Chennai,Urban Core,14,374,350,100.93
+India,Tamil Nadu,Chennai,West,14,1068,925,93.32
+India,Tamil Nadu,Chennai,Central,15,252,233,98.21
+India,Tamil Nadu,Chennai,Commercial District,15,669,586,96.21
+India,Tamil Nadu,Chennai,East,15,565,509,98.82
+India,Tamil Nadu,Chennai,North,15,555,494,94.21
+India,Tamil Nadu,Chennai,Residential Zone,15,510,459,98.95
+India,Tamil Nadu,Chennai,South,15,128,118,95.85
+India,Tamil Nadu,Chennai,Suburban North,15,581,508,97.37
+India,Tamil Nadu,Chennai,Suburban South,15,613,544,91.65
+India,Tamil Nadu,Chennai,Transit Zone,15,538,478,98.16
+India,Tamil Nadu,Chennai,Urban Core,15,356,324,92.79
+India,Tamil Nadu,Chennai,West,15,1164,976,92.42
+India,Tamil Nadu,Chennai,Central,16,332,301,90.13
+India,Tamil Nadu,Chennai,Commercial District,16,768,679,96.11
+India,Tamil Nadu,Chennai,East,16,680,593,96.61
+India,Tamil Nadu,Chennai,North,16,676,580,93.98
+India,Tamil Nadu,Chennai,Residential Zone,16,604,531,97.55
+India,Tamil Nadu,Chennai,South,16,153,139,93.62
+India,Tamil Nadu,Chennai,Suburban North,16,711,612,94.81
+India,Tamil Nadu,Chennai,Suburban South,16,768,656,93.86
+India,Tamil Nadu,Chennai,Transit Zone,16,624,550,97.34
+India,Tamil Nadu,Chennai,Urban Core,16,488,426,92.19
+India,Tamil Nadu,Chennai,West,16,1497,1213,97.23
+India,Tamil Nadu,Chennai,Central,17,395,353,96.99
+India,Tamil Nadu,Chennai,Commercial District,17,1010,847,97.72
+India,Tamil Nadu,Chennai,East,17,832,715,92.39
+India,Tamil Nadu,Chennai,North,17,815,704,96.76
+India,Tamil Nadu,Chennai,Residential Zone,17,794,659,96.62
+India,Tamil Nadu,Chennai,South,17,173,156,91.08
+India,Tamil Nadu,Chennai,Suburban North,17,874,747,94.58
+India,Tamil Nadu,Chennai,Suburban South,17,818,679,93.84
+India,Tamil Nadu,Chennai,Transit Zone,17,823,702,91.6
+India,Tamil Nadu,Chennai,Urban Core,17,635,548,92.14
+India,Tamil Nadu,Chennai,West,17,1722,1364,95.64
+India,Tamil Nadu,Chennai,Central,18,437,383,88.29
+India,Tamil Nadu,Chennai,Commercial District,18,1110,912,95.56
+India,Tamil Nadu,Chennai,East,18,868,735,95.92
+India,Tamil Nadu,Chennai,North,18,878,734,96.95
+India,Tamil Nadu,Chennai,Residential Zone,18,872,730,94.27
+India,Tamil Nadu,Chennai,South,18,189,166,97.33
+India,Tamil Nadu,Chennai,Suburban North,18,868,731,93.18
+India,Tamil Nadu,Chennai,Suburban South,18,906,751,97.79
+India,Tamil Nadu,Chennai,Transit Zone,18,829,701,93.86
+India,Tamil Nadu,Chennai,Urban Core,18,656,562,95.93
+India,Tamil Nadu,Chennai,West,18,1990,1518,93.52
+India,Tamil Nadu,Chennai,Central,19,314,296,92.38
+India,Tamil Nadu,Chennai,Commercial District,19,800,698,95.38
+India,Tamil Nadu,Chennai,East,19,672,590,94.15
+India,Tamil Nadu,Chennai,North,19,683,580,94.78
+India,Tamil Nadu,Chennai,Residential Zone,19,626,554,96.45
+India,Tamil Nadu,Chennai,South,19,160,144,94.01
+India,Tamil Nadu,Chennai,Suburban North,19,682,592,92.41
+India,Tamil Nadu,Chennai,Suburban South,19,766,666,94.03
+India,Tamil Nadu,Chennai,Transit Zone,19,696,618,94.75
+India,Tamil Nadu,Chennai,Urban Core,19,501,433,91.32
+India,Tamil Nadu,Chennai,West,19,1437,1180,94.19
+India,Tamil Nadu,Chennai,Central,20,174,167,97.39
+India,Tamil Nadu,Chennai,Commercial District,20,509,463,96.69
+India,Tamil Nadu,Chennai,East,20,437,392,95.61
+India,Tamil Nadu,Chennai,North,20,403,359,94.67
+India,Tamil Nadu,Chennai,Residential Zone,20,371,340,98.66
+India,Tamil Nadu,Chennai,South,20,88,86,89.4
+India,Tamil Nadu,Chennai,Suburban North,20,429,394,96.99
+India,Tamil Nadu,Chennai,Suburban South,20,442,405,94.33
+India,Tamil Nadu,Chennai,Transit Zone,20,379,346,93.62
+India,Tamil Nadu,Chennai,Urban Core,20,306,283,90.44
+India,Tamil Nadu,Chennai,West,20,873,770,93.75
+United States,Illinois,Chicago,Central,9,9,9,87.33
+United States,Illinois,Chicago,Commercial District,9,23,23,108.65
+United States,Illinois,Chicago,East,9,11,11,90.45
+United States,Illinois,Chicago,North,9,21,21,101.81
+United States,Illinois,Chicago,Residential Zone,9,25,24,102.68
+United States,Illinois,Chicago,South,9,27,24,90.85
+United States,Illinois,Chicago,Suburban North,9,22,22,108.59
+United States,Illinois,Chicago,Suburban South,9,17,14,110.06
+United States,Illinois,Chicago,Transit Zone,9,23,20,106.78
+United States,Illinois,Chicago,Urban Core,9,11,10,77.91
+United States,Illinois,Chicago,West,9,20,19,90.6
+United States,Illinois,Chicago,Central,10,16,15,112.38
+United States,Illinois,Chicago,Commercial District,10,27,26,83.22
+United States,Illinois,Chicago,East,10,20,19,85.3
+United States,Illinois,Chicago,North,10,46,40,88.28
+United States,Illinois,Chicago,Residential Zone,10,57,53,99.79
+United States,Illinois,Chicago,South,10,34,31,102.76
+United States,Illinois,Chicago,Suburban North,10,38,38,98.53
+United States,Illinois,Chicago,Suburban South,10,26,23,93.31
+United States,Illinois,Chicago,Transit Zone,10,39,36,97.38
+United States,Illinois,Chicago,Urban Core,10,26,23,79.85
+United States,Illinois,Chicago,West,10,30,29,97.9
+United States,Illinois,Chicago,Central,11,33,33,82.42
+United States,Illinois,Chicago,Commercial District,11,58,50,83.29
+United States,Illinois,Chicago,East,11,28,25,93.71
+United States,Illinois,Chicago,North,11,66,61,87.61
+United States,Illinois,Chicago,Residential Zone,11,92,79,93.27
+United States,Illinois,Chicago,South,11,35,34,88.0
+United States,Illinois,Chicago,Suburban North,11,68,59,96.07
+United States,Illinois,Chicago,Suburban South,11,41,38,93.05
+United States,Illinois,Chicago,Transit Zone,11,68,57,98.6
+United States,Illinois,Chicago,Urban Core,11,45,41,97.58
+United States,Illinois,Chicago,West,11,44,36,102.55
+United States,Illinois,Chicago,Central,12,43,39,91.21
+United States,Illinois,Chicago,Commercial District,12,62,58,92.82
+United States,Illinois,Chicago,East,12,36,34,87.31
+United States,Illinois,Chicago,North,12,99,83,101.19
+United States,Illinois,Chicago,Residential Zone,12,94,80,99.74
+United States,Illinois,Chicago,South,12,62,57,98.48
+United States,Illinois,Chicago,Suburban North,12,110,91,87.81
+United States,Illinois,Chicago,Suburban South,12,71,65,95.68
+United States,Illinois,Chicago,Transit Zone,12,77,70,94.68
+United States,Illinois,Chicago,Urban Core,12,46,42,73.35
+United States,Illinois,Chicago,West,12,48,43,99.52
+United States,Illinois,Chicago,Central,13,28,25,93.18
+United States,Illinois,Chicago,Commercial District,13,60,55,94.02
+United States,Illinois,Chicago,East,13,28,28,92.0
+United States,Illinois,Chicago,North,13,72,66,101.42
+United States,Illinois,Chicago,Residential Zone,13,84,77,100.3
+United States,Illinois,Chicago,South,13,49,40,100.1
+United States,Illinois,Chicago,Suburban North,13,101,83,90.57
+United States,Illinois,Chicago,Suburban South,13,60,50,101.98
+United States,Illinois,Chicago,Transit Zone,13,68,58,94.32
+United States,Illinois,Chicago,Urban Core,13,42,34,91.45
+United States,Illinois,Chicago,West,13,30,28,93.03
+United States,Illinois,Chicago,Central,14,30,28,87.33
+United States,Illinois,Chicago,Commercial District,14,38,36,98.58
+United States,Illinois,Chicago,East,14,22,21,96.45
+United States,Illinois,Chicago,North,14,53,45,102.64
+United States,Illinois,Chicago,Residential Zone,14,66,55,96.12
+United States,Illinois,Chicago,South,14,38,37,105.03
+United States,Illinois,Chicago,Suburban North,14,58,50,89.07
+United States,Illinois,Chicago,Suburban South,14,49,43,88.14
+United States,Illinois,Chicago,Transit Zone,14,72,64,86.78
+United States,Illinois,Chicago,Urban Core,14,40,36,98.52
+United States,Illinois,Chicago,West,14,31,30,87.35
+United States,Illinois,Chicago,Central,15,23,22,113.61
+United States,Illinois,Chicago,Commercial District,15,51,43,95.96
+United States,Illinois,Chicago,East,15,29,27,110.97
+United States,Illinois,Chicago,North,15,68,60,90.21
+United States,Illinois,Chicago,Residential Zone,15,99,83,91.27
+United States,Illinois,Chicago,South,15,58,51,88.36
+United States,Illinois,Chicago,Suburban North,15,87,75,96.05
+United States,Illinois,Chicago,Suburban South,15,47,42,85.53
+United States,Illinois,Chicago,Transit Zone,15,66,54,91.89
+United States,Illinois,Chicago,Urban Core,15,38,32,97.58
+United States,Illinois,Chicago,West,15,47,40,93.89
+United States,Illinois,Chicago,Central,16,35,30,97.74
+United States,Illinois,Chicago,Commercial District,16,65,55,98.03
+United States,Illinois,Chicago,East,16,24,22,86.25
+United States,Illinois,Chicago,North,16,75,67,90.73
+United States,Illinois,Chicago,Residential Zone,16,121,100,96.67
+United States,Illinois,Chicago,South,16,54,49,97.7
+United States,Illinois,Chicago,Suburban North,16,90,76,103.48
+United States,Illinois,Chicago,Suburban South,16,66,58,97.91
+United States,Illinois,Chicago,Transit Zone,16,76,67,90.62
+United States,Illinois,Chicago,Urban Core,16,41,40,87.71
+United States,Illinois,Chicago,West,16,50,45,96.2
+United States,Illinois,Chicago,Central,17,47,42,100.15
+United States,Illinois,Chicago,Commercial District,17,78,68,96.85
+United States,Illinois,Chicago,East,17,36,31,93.81
+United States,Illinois,Chicago,North,17,111,91,93.42
+United States,Illinois,Chicago,Residential Zone,17,132,108,97.2
+United States,Illinois,Chicago,South,17,68,56,93.88
+United States,Illinois,Chicago,Suburban North,17,136,106,93.34
+United States,Illinois,Chicago,Suburban South,17,64,55,99.48
+United States,Illinois,Chicago,Transit Zone,17,92,79,97.58
+United States,Illinois,Chicago,Urban Core,17,56,52,87.62
+United States,Illinois,Chicago,West,17,55,49,85.93
+United States,Illinois,Chicago,Central,18,69,59,98.83
+United States,Illinois,Chicago,Commercial District,18,87,72,100.87
+United States,Illinois,Chicago,East,18,48,42,83.85
+United States,Illinois,Chicago,North,18,107,92,84.7
+United States,Illinois,Chicago,Residential Zone,18,131,101,92.62
+United States,Illinois,Chicago,South,18,84,66,100.02
+United States,Illinois,Chicago,Suburban North,18,131,111,91.81
+United States,Illinois,Chicago,Suburban South,18,77,67,98.43
+United States,Illinois,Chicago,Transit Zone,18,127,95,87.93
+United States,Illinois,Chicago,Urban Core,18,68,59,84.03
+United States,Illinois,Chicago,West,18,70,64,96.64
+United States,Illinois,Chicago,Central,19,34,33,96.74
+United States,Illinois,Chicago,Commercial District,19,99,82,83.35
+United States,Illinois,Chicago,East,19,29,26,88.9
+United States,Illinois,Chicago,North,19,82,69,89.5
+United States,Illinois,Chicago,Residential Zone,19,110,94,94.26
+United States,Illinois,Chicago,South,19,71,63,88.96
+United States,Illinois,Chicago,Suburban North,19,86,74,101.6
+United States,Illinois,Chicago,Suburban South,19,55,46,92.09
+United States,Illinois,Chicago,Transit Zone,19,91,82,101.27
+United States,Illinois,Chicago,Urban Core,19,50,40,93.04
+United States,Illinois,Chicago,West,19,49,45,92.27
+United States,Illinois,Chicago,Central,20,17,17,108.12
+United States,Illinois,Chicago,Commercial District,20,63,52,88.11
+United States,Illinois,Chicago,East,20,14,12,90.93
+United States,Illinois,Chicago,North,20,55,53,101.96
+United States,Illinois,Chicago,Residential Zone,20,61,55,96.15
+United States,Illinois,Chicago,South,20,37,35,98.0
+United States,Illinois,Chicago,Suburban North,20,65,52,97.89
+United States,Illinois,Chicago,Suburban South,20,32,29,92.38
+United States,Illinois,Chicago,Transit Zone,20,53,50,96.08
+United States,Illinois,Chicago,Urban Core,20,30,28,87.7
+United States,Illinois,Chicago,West,20,31,30,74.23
+United Arab Emirates,Dubai,Dubai,Central,9,16,16,108.19
+United Arab Emirates,Dubai,Dubai,Commercial District,9,19,19,101.63
+United Arab Emirates,Dubai,Dubai,East,9,21,20,95.9
+United Arab Emirates,Dubai,Dubai,North,9,48,44,76.92
+United Arab Emirates,Dubai,Dubai,Residential Zone,9,22,22,103.05
+United Arab Emirates,Dubai,Dubai,South,9,17,16,88.59
+United Arab Emirates,Dubai,Dubai,Suburban North,9,22,22,82.14
+United Arab Emirates,Dubai,Dubai,Suburban South,9,17,16,84.12
+United Arab Emirates,Dubai,Dubai,Transit Zone,9,17,17,89.94
+United Arab Emirates,Dubai,Dubai,Urban Core,9,32,32,95.38
+United Arab Emirates,Dubai,Dubai,West,9,15,14,96.07
+United Arab Emirates,Dubai,Dubai,Central,10,19,18,107.37
+United Arab Emirates,Dubai,Dubai,Commercial District,10,38,35,95.34
+United Arab Emirates,Dubai,Dubai,East,10,33,32,96.88
+United Arab Emirates,Dubai,Dubai,North,10,59,55,89.14
+United Arab Emirates,Dubai,Dubai,Residential Zone,10,28,28,100.04
+United Arab Emirates,Dubai,Dubai,South,10,15,15,98.2
+United Arab Emirates,Dubai,Dubai,Suburban North,10,30,26,96.17
+United Arab Emirates,Dubai,Dubai,Suburban South,10,29,28,91.0
+United Arab Emirates,Dubai,Dubai,Transit Zone,10,31,29,96.45
+United Arab Emirates,Dubai,Dubai,Urban Core,10,41,36,74.15
+United Arab Emirates,Dubai,Dubai,West,10,19,18,93.11
+United Arab Emirates,Dubai,Dubai,Central,11,36,33,105.08
+United Arab Emirates,Dubai,Dubai,Commercial District,11,48,46,91.94
+United Arab Emirates,Dubai,Dubai,East,11,52,45,103.12
+United Arab Emirates,Dubai,Dubai,North,11,109,93,94.48
+United Arab Emirates,Dubai,Dubai,Residential Zone,11,48,41,86.29
+United Arab Emirates,Dubai,Dubai,South,11,25,20,94.28
+United Arab Emirates,Dubai,Dubai,Suburban North,11,41,40,95.66
+United Arab Emirates,Dubai,Dubai,Suburban South,11,55,49,86.18
+United Arab Emirates,Dubai,Dubai,Transit Zone,11,40,35,90.8
+United Arab Emirates,Dubai,Dubai,Urban Core,11,94,82,99.83
+United Arab Emirates,Dubai,Dubai,West,11,43,37,102.67
+United Arab Emirates,Dubai,Dubai,Central,12,51,45,98.16
+United Arab Emirates,Dubai,Dubai,Commercial District,12,87,74,95.98
+United Arab Emirates,Dubai,Dubai,East,12,72,63,91.26
+United Arab Emirates,Dubai,Dubai,North,12,126,106,94.24
+United Arab Emirates,Dubai,Dubai,Residential Zone,12,58,54,100.19
+United Arab Emirates,Dubai,Dubai,South,12,38,30,99.76
+United Arab Emirates,Dubai,Dubai,Suburban North,12,58,49,92.55
+United Arab Emirates,Dubai,Dubai,Suburban South,12,83,74,102.8
+United Arab Emirates,Dubai,Dubai,Transit Zone,12,65,61,85.91
+United Arab Emirates,Dubai,Dubai,Urban Core,12,94,81,87.52
+United Arab Emirates,Dubai,Dubai,West,12,47,40,91.21
+United Arab Emirates,Dubai,Dubai,Central,13,37,34,94.59
+United Arab Emirates,Dubai,Dubai,Commercial District,13,68,56,101.78
+United Arab Emirates,Dubai,Dubai,East,13,47,41,95.34
+United Arab Emirates,Dubai,Dubai,North,13,95,81,94.74
+United Arab Emirates,Dubai,Dubai,Residential Zone,13,46,43,97.48
+United Arab Emirates,Dubai,Dubai,South,13,31,28,102.55
+United Arab Emirates,Dubai,Dubai,Suburban North,13,45,42,81.22
+United Arab Emirates,Dubai,Dubai,Suburban South,13,54,52,89.78
+United Arab Emirates,Dubai,Dubai,Transit Zone,13,44,37,81.84
+United Arab Emirates,Dubai,Dubai,Urban Core,13,79,69,97.38
+United Arab Emirates,Dubai,Dubai,West,13,42,37,94.71
+United Arab Emirates,Dubai,Dubai,Central,14,32,28,97.31
+United Arab Emirates,Dubai,Dubai,Commercial District,14,54,47,94.02
+United Arab Emirates,Dubai,Dubai,East,14,44,39,85.75
+United Arab Emirates,Dubai,Dubai,North,14,109,98,93.76
+United Arab Emirates,Dubai,Dubai,Residential Zone,14,46,42,96.85
+United Arab Emirates,Dubai,Dubai,South,14,22,20,87.23
+United Arab Emirates,Dubai,Dubai,Suburban North,14,39,35,94.72
+United Arab Emirates,Dubai,Dubai,Suburban South,14,47,42,86.36
+United Arab Emirates,Dubai,Dubai,Transit Zone,14,48,43,89.33
+United Arab Emirates,Dubai,Dubai,Urban Core,14,75,67,87.08
+United Arab Emirates,Dubai,Dubai,West,14,40,37,98.4
+United Arab Emirates,Dubai,Dubai,Central,15,30,25,87.07
+United Arab Emirates,Dubai,Dubai,Commercial District,15,49,42,98.61
+United Arab Emirates,Dubai,Dubai,East,15,49,46,96.37
+United Arab Emirates,Dubai,Dubai,North,15,98,85,96.89
+United Arab Emirates,Dubai,Dubai,Residential Zone,15,56,53,91.68
+United Arab Emirates,Dubai,Dubai,South,15,27,25,95.26
+United Arab Emirates,Dubai,Dubai,Suburban North,15,59,53,101.9
+United Arab Emirates,Dubai,Dubai,Suburban South,15,61,55,91.11
+United Arab Emirates,Dubai,Dubai,Transit Zone,15,40,38,89.95
+United Arab Emirates,Dubai,Dubai,Urban Core,15,72,63,94.04
+United Arab Emirates,Dubai,Dubai,West,15,38,34,86.32
+United Arab Emirates,Dubai,Dubai,Central,16,47,41,103.55
+United Arab Emirates,Dubai,Dubai,Commercial District,16,77,70,92.47
+United Arab Emirates,Dubai,Dubai,East,16,74,67,91.12
+United Arab Emirates,Dubai,Dubai,North,16,109,89,97.71
+United Arab Emirates,Dubai,Dubai,Residential Zone,16,56,49,96.73
+United Arab Emirates,Dubai,Dubai,South,16,41,37,93.34
+United Arab Emirates,Dubai,Dubai,Suburban North,16,59,54,99.71
+United Arab Emirates,Dubai,Dubai,Suburban South,16,67,64,102.81
+United Arab Emirates,Dubai,Dubai,Transit Zone,16,50,44,86.8
+United Arab Emirates,Dubai,Dubai,Urban Core,16,91,75,91.99
+United Arab Emirates,Dubai,Dubai,West,16,47,45,93.13
+United Arab Emirates,Dubai,Dubai,Central,17,62,54,93.81
+United Arab Emirates,Dubai,Dubai,Commercial District,17,85,70,106.31
+United Arab Emirates,Dubai,Dubai,East,17,101,88,95.78
+United Arab Emirates,Dubai,Dubai,North,17,162,131,92.22
+United Arab Emirates,Dubai,Dubai,Residential Zone,17,74,63,100.14
+United Arab Emirates,Dubai,Dubai,South,17,46,43,98.0
+United Arab Emirates,Dubai,Dubai,Suburban North,17,76,58,98.42
+United Arab Emirates,Dubai,Dubai,Suburban South,17,94,77,92.49
+United Arab Emirates,Dubai,Dubai,Transit Zone,17,64,53,92.56
+United Arab Emirates,Dubai,Dubai,Urban Core,17,107,90,86.36
+United Arab Emirates,Dubai,Dubai,West,17,58,42,107.34
+United Arab Emirates,Dubai,Dubai,Central,18,65,51,107.29
+United Arab Emirates,Dubai,Dubai,Commercial District,18,96,77,89.22
+United Arab Emirates,Dubai,Dubai,East,18,79,72,96.63
+United Arab Emirates,Dubai,Dubai,North,18,159,125,100.08
+United Arab Emirates,Dubai,Dubai,Residential Zone,18,89,72,92.17
+United Arab Emirates,Dubai,Dubai,South,18,48,44,90.56
+United Arab Emirates,Dubai,Dubai,Suburban North,18,73,60,102.63
+United Arab Emirates,Dubai,Dubai,Suburban South,18,99,82,103.12
+United Arab Emirates,Dubai,Dubai,Transit Zone,18,44,42,99.95
+United Arab Emirates,Dubai,Dubai,Urban Core,18,114,97,98.55
+United Arab Emirates,Dubai,Dubai,West,18,53,44,86.96
+United Arab Emirates,Dubai,Dubai,Central,19,44,42,84.36
+United Arab Emirates,Dubai,Dubai,Commercial District,19,73,65,95.78
+United Arab Emirates,Dubai,Dubai,East,19,64,58,90.23
+United Arab Emirates,Dubai,Dubai,North,19,130,109,80.58
+United Arab Emirates,Dubai,Dubai,Residential Zone,19,52,48,108.62
+United Arab Emirates,Dubai,Dubai,South,19,40,35,100.42
+United Arab Emirates,Dubai,Dubai,Suburban North,19,62,54,95.79
+United Arab Emirates,Dubai,Dubai,Suburban South,19,75,62,99.36
+United Arab Emirates,Dubai,Dubai,Transit Zone,19,44,39,99.23
+United Arab Emirates,Dubai,Dubai,Urban Core,19,83,67,96.13
+United Arab Emirates,Dubai,Dubai,West,19,48,45,100.52
+United Arab Emirates,Dubai,Dubai,Central,20,30,26,97.63
+United Arab Emirates,Dubai,Dubai,Commercial District,20,44,39,102.0
+United Arab Emirates,Dubai,Dubai,East,20,28,27,118.25
+United Arab Emirates,Dubai,Dubai,North,20,78,72,89.22
+United Arab Emirates,Dubai,Dubai,Residential Zone,20,41,35,90.39
+United Arab Emirates,Dubai,Dubai,South,20,22,19,79.14
+United Arab Emirates,Dubai,Dubai,Suburban North,20,39,35,98.74
+United Arab Emirates,Dubai,Dubai,Suburban South,20,53,49,101.08
+United Arab Emirates,Dubai,Dubai,Transit Zone,20,29,27,102.34
+United Arab Emirates,Dubai,Dubai,Urban Core,20,67,59,97.21
+United Arab Emirates,Dubai,Dubai,West,20,30,29,102.9
+United Kingdom,England,London,Central,9,15,15,114.07
+United Kingdom,England,London,Commercial District,9,16,15,108.69
+United Kingdom,England,London,East,9,22,21,105.68
+United Kingdom,England,London,North,9,29,27,95.03
+United Kingdom,England,London,Residential Zone,9,30,27,106.97
+United Kingdom,England,London,South,9,18,17,90.39
+United Kingdom,England,London,Suburban North,9,16,16,70.94
+United Kingdom,England,London,Suburban South,9,41,32,91.85
+United Kingdom,England,London,Transit Zone,9,25,25,88.24
+United Kingdom,England,London,Urban Core,9,23,22,96.39
+United Kingdom,England,London,West,9,11,10,121.09
+United Kingdom,England,London,Central,10,34,32,102.74
+United Kingdom,England,London,Commercial District,10,18,15,85.83
+United Kingdom,England,London,East,10,47,44,102.19
+United Kingdom,England,London,North,10,35,32,95.26
+United Kingdom,England,London,Residential Zone,10,26,25,70.42
+United Kingdom,England,London,South,10,21,19,85.29
+United Kingdom,England,London,Suburban North,10,30,30,113.1
+United Kingdom,England,London,Suburban South,10,49,48,94.86
+United Kingdom,England,London,Transit Zone,10,28,27,103.32
+United Kingdom,England,London,Urban Core,10,39,34,86.64
+United Kingdom,England,London,West,10,14,14,120.0
+United Kingdom,England,London,Central,11,36,30,92.0
+United Kingdom,England,London,Commercial District,11,34,30,84.68
+United Kingdom,England,London,East,11,64,56,92.98
+United Kingdom,England,London,North,11,84,74,95.4
+United Kingdom,England,London,Residential Zone,11,66,58,96.68
+United Kingdom,England,London,South,11,41,36,111.41
+United Kingdom,England,London,Suburban North,11,66,56,90.27
+United Kingdom,England,London,Suburban South,11,74,64,92.65
+United Kingdom,England,London,Transit Zone,11,49,47,83.92
+United Kingdom,England,London,Urban Core,11,65,57,93.89
+United Kingdom,England,London,West,11,30,29,101.07
+United Kingdom,England,London,Central,12,36,33,92.75
+United Kingdom,England,London,Commercial District,12,33,29,100.21
+United Kingdom,England,London,East,12,67,63,93.45
+United Kingdom,England,London,North,12,99,79,102.84
+United Kingdom,England,London,Residential Zone,12,72,59,93.29
+United Kingdom,England,London,South,12,57,50,92.14
+United Kingdom,England,London,Suburban North,12,46,45,103.93
+United Kingdom,England,London,Suburban South,12,98,84,100.9
+United Kingdom,England,London,Transit Zone,12,79,63,89.51
+United Kingdom,England,London,Urban Core,12,83,70,92.92
+United Kingdom,England,London,West,12,33,29,98.21
+United Kingdom,England,London,Central,13,41,38,101.49
+United Kingdom,England,London,Commercial District,13,23,22,104.57
+United Kingdom,England,London,East,13,70,63,92.56
+United Kingdom,England,London,North,13,70,62,101.4
+United Kingdom,England,London,Residential Zone,13,60,54,98.93
+United Kingdom,England,London,South,13,38,34,94.21
+United Kingdom,England,London,Suburban North,13,44,41,109.39
+United Kingdom,England,London,Suburban South,13,67,60,92.4
+United Kingdom,England,London,Transit Zone,13,52,47,89.38
+United Kingdom,England,London,Urban Core,13,74,74,99.53
+United Kingdom,England,London,West,13,34,28,94.88
+United Kingdom,England,London,Central,14,24,24,111.42
+United Kingdom,England,London,Commercial District,14,33,31,113.12
+United Kingdom,England,London,East,14,58,51,96.47
+United Kingdom,England,London,North,14,58,54,92.6
+United Kingdom,England,London,Residential Zone,14,51,48,85.73
+United Kingdom,England,London,South,14,32,30,100.28
+United Kingdom,England,London,Suburban North,14,52,46,88.63
+United Kingdom,England,London,Suburban South,14,48,43,101.08
+United Kingdom,England,London,Transit Zone,14,51,48,93.59
+United Kingdom,England,London,Urban Core,14,48,43,99.52
+United Kingdom,England,London,West,14,29,24,88.69
+United Kingdom,England,London,Central,15,42,36,93.76
+United Kingdom,England,London,Commercial District,15,34,31,81.68
+United Kingdom,England,London,East,15,56,52,93.38
+United Kingdom,England,London,North,15,58,55,84.6
+United Kingdom,England,London,Residential Zone,15,60,50,93.43
+United Kingdom,England,London,South,15,47,41,84.38
+United Kingdom,England,London,Suburban North,15,53,53,107.51
+United Kingdom,England,London,Suburban South,15,79,68,95.06
+United Kingdom,England,London,Transit Zone,15,56,50,101.18
+United Kingdom,England,London,Urban Core,15,68,60,90.88
+United Kingdom,England,London,West,15,21,19,97.24
+United Kingdom,England,London,Central,16,53,44,95.83
+United Kingdom,England,London,Commercial District,16,36,34,97.72
+United Kingdom,England,London,East,16,74,65,87.45
+United Kingdom,England,London,North,16,85,71,99.87
+United Kingdom,England,London,Residential Zone,16,72,61,97.81
+United Kingdom,England,London,South,16,50,45,87.48
+United Kingdom,England,London,Suburban North,16,72,61,87.51
+United Kingdom,England,London,Suburban South,16,79,70,100.35
+United Kingdom,England,London,Transit Zone,16,78,71,107.06
+United Kingdom,England,London,Urban Core,16,95,74,91.92
+United Kingdom,England,London,West,16,40,37,97.88
+United Kingdom,England,London,Central,17,69,54,88.58
+United Kingdom,England,London,Commercial District,17,45,40,85.11
+United Kingdom,England,London,East,17,112,84,93.69
+United Kingdom,England,London,North,17,94,82,92.87
+United Kingdom,England,London,Residential Zone,17,88,77,95.84
+United Kingdom,England,London,South,17,47,44,103.74
+United Kingdom,England,London,Suburban North,17,82,73,90.95
+United Kingdom,England,London,Suburban South,17,116,94,90.34
+United Kingdom,England,London,Transit Zone,17,91,81,96.15
+United Kingdom,England,London,Urban Core,17,81,73,94.1
+United Kingdom,England,London,West,17,46,39,96.8
+United Kingdom,England,London,Central,18,62,56,85.06
+United Kingdom,England,London,Commercial District,18,44,39,92.84
+United Kingdom,England,London,East,18,90,78,97.69
+United Kingdom,England,London,North,18,127,101,94.12
+United Kingdom,England,London,Residential Zone,18,105,91,92.45
+United Kingdom,England,London,South,18,48,44,108.33
+United Kingdom,England,London,Suburban North,18,82,71,100.67
+United Kingdom,England,London,Suburban South,18,126,99,94.43
+United Kingdom,England,London,Transit Zone,18,100,81,88.12
+United Kingdom,England,London,Urban Core,18,101,81,96.0
+United Kingdom,England,London,West,18,52,47,89.52
+United Kingdom,England,London,Central,19,49,44,102.02
+United Kingdom,England,London,Commercial District,19,39,33,98.95
+United Kingdom,England,London,East,19,92,77,102.36
+United Kingdom,England,London,North,19,95,80,96.63
+United Kingdom,England,London,Residential Zone,19,72,65,109.54
+United Kingdom,England,London,South,19,41,35,92.22
+United Kingdom,England,London,Suburban North,19,77,67,109.66
+United Kingdom,England,London,Suburban South,19,103,88,93.76
+United Kingdom,England,London,Transit Zone,19,76,66,93.61
+United Kingdom,England,London,Urban Core,19,98,80,89.32
+United Kingdom,England,London,West,19,32,29,105.34
+United Kingdom,England,London,Central,20,28,25,96.14
+United Kingdom,England,London,Commercial District,20,22,21,89.86
+United Kingdom,England,London,East,20,49,48,91.2
+United Kingdom,England,London,North,20,49,44,86.39
+United Kingdom,England,London,Residential Zone,20,47,44,94.38
+United Kingdom,England,London,South,20,44,41,80.64
+United Kingdom,England,London,Suburban North,20,33,28,106.94
+United Kingdom,England,London,Suburban South,20,62,57,98.6
+United Kingdom,England,London,Transit Zone,20,46,41,84.65
+United Kingdom,England,London,Urban Core,20,42,39,105.93
+United Kingdom,England,London,West,20,25,25,102.24
+United Kingdom,England,Manchester,Central,9,17,16,98.35
+United Kingdom,England,Manchester,Commercial District,9,12,12,107.67
+United Kingdom,England,Manchester,East,9,29,28,92.86
+United Kingdom,England,Manchester,North,9,28,27,87.79
+United Kingdom,England,Manchester,Residential Zone,9,17,17,107.18
+United Kingdom,England,Manchester,South,9,27,27,105.3
+United Kingdom,England,Manchester,Suburban North,9,13,13,113.31
+United Kingdom,England,Manchester,Suburban South,9,14,14,78.71
+United Kingdom,England,Manchester,Transit Zone,9,16,14,101.62
+United Kingdom,England,Manchester,Urban Core,9,16,15,106.19
+United Kingdom,England,Manchester,West,9,15,14,121.67
+United Kingdom,England,Manchester,Central,10,24,24,96.25
+United Kingdom,England,Manchester,Commercial District,10,18,17,88.44
+United Kingdom,England,Manchester,East,10,36,35,94.97
+United Kingdom,England,Manchester,North,10,35,34,109.11
+United Kingdom,England,Manchester,Residential Zone,10,26,25,90.19
+United Kingdom,England,Manchester,South,10,61,54,94.15
+United Kingdom,England,Manchester,Suburban North,10,38,34,117.0
+United Kingdom,England,Manchester,Suburban South,10,16,15,103.44
+United Kingdom,England,Manchester,Transit Zone,10,24,22,97.58
+United Kingdom,England,Manchester,Urban Core,10,38,37,90.37
+United Kingdom,England,Manchester,West,10,31,30,100.29
+United Kingdom,England,Manchester,Central,11,31,27,93.39
+United Kingdom,England,Manchester,Commercial District,11,44,38,97.64
+United Kingdom,England,Manchester,East,11,70,57,91.64
+United Kingdom,England,Manchester,North,11,61,55,92.26
+United Kingdom,England,Manchester,Residential Zone,11,46,38,94.59
+United Kingdom,England,Manchester,South,11,87,80,104.86
+United Kingdom,England,Manchester,Suburban North,11,68,62,97.44
+United Kingdom,England,Manchester,Suburban South,11,21,21,92.9
+United Kingdom,England,Manchester,Transit Zone,11,47,41,89.87
+United Kingdom,England,Manchester,Urban Core,11,56,48,89.29
+United Kingdom,England,Manchester,West,11,56,48,104.45
+United Kingdom,England,Manchester,Central,12,56,50,97.11
+United Kingdom,England,Manchester,Commercial District,12,62,54,110.34
+United Kingdom,England,Manchester,East,12,84,68,92.19
+United Kingdom,England,Manchester,North,12,74,66,80.18
+United Kingdom,England,Manchester,Residential Zone,12,62,56,102.37
+United Kingdom,England,Manchester,South,12,96,86,98.42
+United Kingdom,England,Manchester,Suburban North,12,84,72,103.0
+United Kingdom,England,Manchester,Suburban South,12,52,45,86.81
+United Kingdom,England,Manchester,Transit Zone,12,85,74,94.47
+United Kingdom,England,Manchester,Urban Core,12,58,48,95.38
+United Kingdom,England,Manchester,West,12,54,46,97.2
+United Kingdom,England,Manchester,Central,13,25,24,101.16
+United Kingdom,England,Manchester,Commercial District,13,30,29,98.37
+United Kingdom,England,Manchester,East,13,70,57,91.76
+United Kingdom,England,Manchester,North,13,73,63,109.21
+United Kingdom,England,Manchester,Residential Zone,13,38,34,94.84
+United Kingdom,England,Manchester,South,13,94,86,90.52
+United Kingdom,England,Manchester,Suburban North,13,63,58,90.46
+United Kingdom,England,Manchester,Suburban South,13,41,33,91.24
+United Kingdom,England,Manchester,Transit Zone,13,52,49,91.02
+United Kingdom,England,Manchester,Urban Core,13,47,42,94.38
+United Kingdom,England,Manchester,West,13,50,46,93.74
+United Kingdom,England,Manchester,Central,14,40,33,97.28
+United Kingdom,England,Manchester,Commercial District,14,40,36,102.15
+United Kingdom,England,Manchester,East,14,57,53,101.61
+United Kingdom,England,Manchester,North,14,68,61,99.94
+United Kingdom,England,Manchester,Residential Zone,14,47,39,101.4
+United Kingdom,England,Manchester,South,14,73,69,91.4
+United Kingdom,England,Manchester,Suburban North,14,54,48,92.33
+United Kingdom,England,Manchester,Suburban South,14,34,32,99.56
+United Kingdom,England,Manchester,Transit Zone,14,51,46,95.37
+United Kingdom,England,Manchester,Urban Core,14,43,40,93.26
+United Kingdom,England,Manchester,West,14,50,43,87.72
+United Kingdom,England,Manchester,Central,15,36,29,86.25
+United Kingdom,England,Manchester,Commercial District,15,52,46,85.46
+United Kingdom,England,Manchester,East,15,74,62,89.38
+United Kingdom,England,Manchester,North,15,68,62,96.74
+United Kingdom,England,Manchester,Residential Zone,15,39,34,99.51
+United Kingdom,England,Manchester,South,15,87,81,96.37
+United Kingdom,England,Manchester,Suburban North,15,42,36,93.71
+United Kingdom,England,Manchester,Suburban South,15,22,21,111.32
+United Kingdom,England,Manchester,Transit Zone,15,53,52,91.26
+United Kingdom,England,Manchester,Urban Core,15,49,47,102.39
+United Kingdom,England,Manchester,West,15,40,38,86.9
+United Kingdom,England,Manchester,Central,16,32,29,87.53
+United Kingdom,England,Manchester,Commercial District,16,54,46,95.56
+United Kingdom,England,Manchester,East,16,86,76,87.0
+United Kingdom,England,Manchester,North,16,63,54,97.41
+United Kingdom,England,Manchester,Residential Zone,16,34,33,91.65
+United Kingdom,England,Manchester,South,16,127,107,97.14
+United Kingdom,England,Manchester,Suburban North,16,82,69,94.49
+United Kingdom,England,Manchester,Suburban South,16,46,38,93.83
+United Kingdom,England,Manchester,Transit Zone,16,71,61,99.89
+United Kingdom,England,Manchester,Urban Core,16,65,59,91.34
+United Kingdom,England,Manchester,West,16,52,46,97.08
+United Kingdom,England,Manchester,Central,17,54,46,99.65
+United Kingdom,England,Manchester,Commercial District,17,54,45,86.46
+United Kingdom,England,Manchester,East,17,125,101,90.86
+United Kingdom,England,Manchester,North,17,96,83,93.3
+United Kingdom,England,Manchester,Residential Zone,17,60,52,89.17
+United Kingdom,England,Manchester,South,17,151,122,98.46
+United Kingdom,England,Manchester,Suburban North,17,98,79,97.99
+United Kingdom,England,Manchester,Suburban South,17,42,38,109.29
+United Kingdom,England,Manchester,Transit Zone,17,78,66,91.26
+United Kingdom,England,Manchester,Urban Core,17,76,67,89.09
+United Kingdom,England,Manchester,West,17,71,62,106.27
+United Kingdom,England,Manchester,Central,18,54,51,102.33
+United Kingdom,England,Manchester,Commercial District,18,56,51,86.29
+United Kingdom,England,Manchester,East,18,82,72,94.68
+United Kingdom,England,Manchester,North,18,106,84,105.07
+United Kingdom,England,Manchester,Residential Zone,18,63,49,92.25
+United Kingdom,England,Manchester,South,18,125,101,92.47
+United Kingdom,England,Manchester,Suburban North,18,81,71,94.91
+United Kingdom,England,Manchester,Suburban South,18,54,44,108.81
+United Kingdom,England,Manchester,Transit Zone,18,92,76,86.83
+United Kingdom,England,Manchester,Urban Core,18,84,73,96.1
+United Kingdom,England,Manchester,West,18,71,61,95.65
+United Kingdom,England,Manchester,Central,19,33,33,96.64
+United Kingdom,England,Manchester,Commercial District,19,46,43,100.13
+United Kingdom,England,Manchester,East,19,75,62,93.85
+United Kingdom,England,Manchester,North,19,89,79,90.22
+United Kingdom,England,Manchester,Residential Zone,19,57,48,100.49
+United Kingdom,England,Manchester,South,19,104,86,94.88
+United Kingdom,England,Manchester,Suburban North,19,75,61,91.45
+United Kingdom,England,Manchester,Suburban South,19,38,34,92.13
+United Kingdom,England,Manchester,Transit Zone,19,56,48,100.86
+United Kingdom,England,Manchester,Urban Core,19,80,70,91.65
+United Kingdom,England,Manchester,West,19,36,32,96.53
+United Kingdom,England,Manchester,Central,20,27,24,92.15
+United Kingdom,England,Manchester,Commercial District,20,39,32,79.9
+United Kingdom,England,Manchester,East,20,60,49,88.53
+United Kingdom,England,Manchester,North,20,46,41,103.26
+United Kingdom,England,Manchester,Residential Zone,20,30,27,89.3
+United Kingdom,England,Manchester,South,20,70,64,97.04
+United Kingdom,England,Manchester,Suburban North,20,34,29,104.03
+United Kingdom,England,Manchester,Suburban South,20,23,22,88.87
+United Kingdom,England,Manchester,Transit Zone,20,53,48,94.02
+United Kingdom,England,Manchester,Urban Core,20,47,43,89.4
+United Kingdom,England,Manchester,West,20,36,31,85.97
+India,Maharashtra,Mumbai,Central,9,11,11,102.45
+India,Maharashtra,Mumbai,Commercial District,9,20,19,95.75
+India,Maharashtra,Mumbai,East,9,27,26,93.44
+India,Maharashtra,Mumbai,North,9,25,25,94.48
+India,Maharashtra,Mumbai,Residential Zone,9,24,24,97.33
+India,Maharashtra,Mumbai,South,9,19,18,79.37
+India,Maharashtra,Mumbai,Suburban North,9,10,9,89.2
+India,Maharashtra,Mumbai,Suburban South,9,19,19,99.84
+India,Maharashtra,Mumbai,Transit Zone,9,22,22,104.18
+India,Maharashtra,Mumbai,Urban Core,9,17,16,79.47
+India,Maharashtra,Mumbai,West,9,45,41,80.8
+India,Maharashtra,Mumbai,Central,10,22,22,82.23
+India,Maharashtra,Mumbai,Commercial District,10,17,16,95.41
+India,Maharashtra,Mumbai,East,10,29,26,89.9
+India,Maharashtra,Mumbai,North,10,41,40,102.17
+India,Maharashtra,Mumbai,Residential Zone,10,42,38,87.52
+India,Maharashtra,Mumbai,South,10,22,21,89.23
+India,Maharashtra,Mumbai,Suburban North,10,30,30,93.97
+India,Maharashtra,Mumbai,Suburban South,10,50,45,93.64
+India,Maharashtra,Mumbai,Transit Zone,10,33,31,95.52
+India,Maharashtra,Mumbai,Urban Core,10,30,26,109.13
+India,Maharashtra,Mumbai,West,10,63,55,100.06
+India,Maharashtra,Mumbai,Central,11,46,43,84.2
+India,Maharashtra,Mumbai,Commercial District,11,35,33,101.31
+India,Maharashtra,Mumbai,East,11,48,42,105.25
+India,Maharashtra,Mumbai,North,11,38,35,106.29
+India,Maharashtra,Mumbai,Residential Zone,11,66,59,87.61
+India,Maharashtra,Mumbai,South,11,41,39,97.41
+India,Maharashtra,Mumbai,Suburban North,11,50,46,106.34
+India,Maharashtra,Mumbai,Suburban South,11,74,67,105.91
+India,Maharashtra,Mumbai,Transit Zone,11,47,43,101.66
+India,Maharashtra,Mumbai,Urban Core,11,49,43,81.29
+India,Maharashtra,Mumbai,West,11,104,89,93.02
+India,Maharashtra,Mumbai,Central,12,34,33,97.35
+India,Maharashtra,Mumbai,Commercial District,12,29,27,96.79
+India,Maharashtra,Mumbai,East,12,78,64,100.54
+India,Maharashtra,Mumbai,North,12,64,50,98.06
+India,Maharashtra,Mumbai,Residential Zone,12,88,76,94.33
+India,Maharashtra,Mumbai,South,12,49,41,87.51
+India,Maharashtra,Mumbai,Suburban North,12,49,44,96.14
+India,Maharashtra,Mumbai,Suburban South,12,88,76,95.52
+India,Maharashtra,Mumbai,Transit Zone,12,70,62,92.26
+India,Maharashtra,Mumbai,Urban Core,12,66,57,93.8
+India,Maharashtra,Mumbai,West,12,150,122,95.11
+India,Maharashtra,Mumbai,Central,13,27,26,87.78
+India,Maharashtra,Mumbai,Commercial District,13,39,34,102.46
+India,Maharashtra,Mumbai,East,13,52,46,98.5
+India,Maharashtra,Mumbai,North,13,39,37,97.36
+India,Maharashtra,Mumbai,Residential Zone,13,65,60,86.94
+India,Maharashtra,Mumbai,South,13,27,25,87.78
+India,Maharashtra,Mumbai,Suburban North,13,39,35,100.41
+India,Maharashtra,Mumbai,Suburban South,13,62,53,88.48
+India,Maharashtra,Mumbai,Transit Zone,13,58,53,102.57
+India,Maharashtra,Mumbai,Urban Core,13,49,42,91.57
+India,Maharashtra,Mumbai,West,13,123,104,91.7
+India,Maharashtra,Mumbai,Central,14,35,33,89.46
+India,Maharashtra,Mumbai,Commercial District,14,25,25,76.08
+India,Maharashtra,Mumbai,East,14,61,52,105.3
+India,Maharashtra,Mumbai,North,14,39,35,98.0
+India,Maharashtra,Mumbai,Residential Zone,14,59,53,98.08
+India,Maharashtra,Mumbai,South,14,38,34,94.05
+India,Maharashtra,Mumbai,Suburban North,14,57,53,87.79
+India,Maharashtra,Mumbai,Suburban South,14,53,51,97.28
+India,Maharashtra,Mumbai,Transit Zone,14,34,33,88.47
+India,Maharashtra,Mumbai,Urban Core,14,39,34,94.95
+India,Maharashtra,Mumbai,West,14,90,84,88.5
+India,Maharashtra,Mumbai,Central,15,33,32,94.73
+India,Maharashtra,Mumbai,Commercial District,15,30,29,97.0
+India,Maharashtra,Mumbai,East,15,55,51,95.44
+India,Maharashtra,Mumbai,North,15,47,42,103.68
+India,Maharashtra,Mumbai,Residential Zone,15,68,61,95.12
+India,Maharashtra,Mumbai,South,15,37,35,99.08
+India,Maharashtra,Mumbai,Suburban North,15,46,44,101.8
+India,Maharashtra,Mumbai,Suburban South,15,53,48,98.34
+India,Maharashtra,Mumbai,Transit Zone,15,52,50,93.29
+India,Maharashtra,Mumbai,Urban Core,15,42,40,103.79
+India,Maharashtra,Mumbai,West,15,97,86,102.86
+India,Maharashtra,Mumbai,Central,16,59,47,92.05
+India,Maharashtra,Mumbai,Commercial District,16,31,30,79.61
+India,Maharashtra,Mumbai,East,16,63,52,92.22
+India,Maharashtra,Mumbai,North,16,54,51,93.26
+India,Maharashtra,Mumbai,Residential Zone,16,90,79,90.64
+India,Maharashtra,Mumbai,South,16,62,52,93.76
+India,Maharashtra,Mumbai,Suburban North,16,67,57,86.46
+India,Maharashtra,Mumbai,Suburban South,16,79,67,99.49
+India,Maharashtra,Mumbai,Transit Zone,16,65,62,95.26
+India,Maharashtra,Mumbai,Urban Core,16,60,56,93.67
+India,Maharashtra,Mumbai,West,16,126,109,95.68
+India,Maharashtra,Mumbai,Central,17,58,54,108.88
+India,Maharashtra,Mumbai,Commercial District,17,54,45,101.65
+India,Maharashtra,Mumbai,East,17,90,66,95.0
+India,Maharashtra,Mumbai,North,17,55,52,94.65
+India,Maharashtra,Mumbai,Residential Zone,17,103,82,92.2
+India,Maharashtra,Mumbai,South,17,52,42,97.98
+India,Maharashtra,Mumbai,Suburban North,17,56,52,103.36
+India,Maharashtra,Mumbai,Suburban South,17,98,75,97.68
+India,Maharashtra,Mumbai,Transit Zone,17,92,74,94.35
+India,Maharashtra,Mumbai,Urban Core,17,67,61,92.09
+India,Maharashtra,Mumbai,West,17,158,122,96.55
+India,Maharashtra,Mumbai,Central,18,68,61,100.62
+India,Maharashtra,Mumbai,Commercial District,18,61,54,96.49
+India,Maharashtra,Mumbai,East,18,70,60,90.14
+India,Maharashtra,Mumbai,North,18,88,74,98.59
+India,Maharashtra,Mumbai,Residential Zone,18,109,88,97.78
+India,Maharashtra,Mumbai,South,18,54,45,89.54
+India,Maharashtra,Mumbai,Suburban North,18,60,51,86.67
+India,Maharashtra,Mumbai,Suburban South,18,113,96,99.61
+India,Maharashtra,Mumbai,Transit Zone,18,78,70,95.1
+India,Maharashtra,Mumbai,Urban Core,18,57,48,84.33
+India,Maharashtra,Mumbai,West,18,169,134,97.85
+India,Maharashtra,Mumbai,Central,19,46,43,94.78
+India,Maharashtra,Mumbai,Commercial District,19,39,33,97.1
+India,Maharashtra,Mumbai,East,19,50,45,76.94
+India,Maharashtra,Mumbai,North,19,52,51,92.75
+India,Maharashtra,Mumbai,Residential Zone,19,98,80,96.3
+India,Maharashtra,Mumbai,South,19,53,47,94.17
+India,Maharashtra,Mumbai,Suburban North,19,47,42,86.83
+India,Maharashtra,Mumbai,Suburban South,19,82,70,100.98
+India,Maharashtra,Mumbai,Transit Zone,19,71,66,96.28
+India,Maharashtra,Mumbai,Urban Core,19,51,48,93.9
+India,Maharashtra,Mumbai,West,19,128,112,91.75
+India,Maharashtra,Mumbai,Central,20,21,20,70.67
+India,Maharashtra,Mumbai,Commercial District,20,23,23,95.3
+India,Maharashtra,Mumbai,East,20,36,35,87.94
+India,Maharashtra,Mumbai,North,20,20,18,106.2
+India,Maharashtra,Mumbai,Residential Zone,20,55,50,97.05
+India,Maharashtra,Mumbai,South,20,30,29,97.7
+India,Maharashtra,Mumbai,Suburban North,20,36,33,99.31
+India,Maharashtra,Mumbai,Suburban South,20,51,47,93.33
+India,Maharashtra,Mumbai,Transit Zone,20,32,30,91.5
+India,Maharashtra,Mumbai,Urban Core,20,35,33,85.66
+India,Maharashtra,Mumbai,West,20,70,65,91.66
+United States,New York,New York,Central,9,23,23,92.87
+United States,New York,New York,Commercial District,9,6,6,85.5
+United States,New York,New York,East,9,20,20,117.95
+United States,New York,New York,North,9,9,8,91.89
+United States,New York,New York,Residential Zone,9,15,14,97.27
+United States,New York,New York,South,9,18,18,101.44
+United States,New York,New York,Suburban North,9,10,10,104.2
+United States,New York,New York,Suburban South,9,18,18,93.67
+United States,New York,New York,Transit Zone,9,30,27,111.27
+United States,New York,New York,Urban Core,9,20,17,96.5
+United States,New York,New York,West,9,28,27,87.64
+United States,New York,New York,Central,10,39,36,103.38
+United States,New York,New York,Commercial District,10,27,26,86.3
+United States,New York,New York,East,10,30,29,97.8
+United States,New York,New York,North,10,24,23,97.92
+United States,New York,New York,Residential Zone,10,29,28,107.41
+United States,New York,New York,South,10,30,28,94.2
+United States,New York,New York,Suburban North,10,29,28,92.0
+United States,New York,New York,Suburban South,10,41,38,92.22
+United States,New York,New York,Transit Zone,10,40,36,100.05
+United States,New York,New York,Urban Core,10,37,36,74.81
+United States,New York,New York,West,10,45,40,94.76
+United States,New York,New York,Central,11,70,62,96.73
+United States,New York,New York,Commercial District,11,23,22,109.22
+United States,New York,New York,East,11,55,50,95.05
+United States,New York,New York,North,11,27,26,107.7
+United States,New York,New York,Residential Zone,11,51,46,94.96
+United States,New York,New York,South,11,50,44,91.5
+United States,New York,New York,Suburban North,11,52,46,99.37
+United States,New York,New York,Suburban South,11,55,52,89.02
+United States,New York,New York,Transit Zone,11,65,60,94.55
+United States,New York,New York,Urban Core,11,61,53,98.3
+United States,New York,New York,West,11,52,49,94.92
+United States,New York,New York,Central,12,97,81,93.29
+United States,New York,New York,Commercial District,12,38,36,84.79
+United States,New York,New York,East,12,73,65,94.34
+United States,New York,New York,North,12,43,37,106.0
+United States,New York,New York,Residential Zone,12,63,54,97.1
+United States,New York,New York,South,12,53,49,107.08
+United States,New York,New York,Suburban North,12,51,44,94.84
+United States,New York,New York,Suburban South,12,83,72,96.24
+United States,New York,New York,Transit Zone,12,100,82,104.03
+United States,New York,New York,Urban Core,12,74,63,91.28
+United States,New York,New York,West,12,86,74,104.92
+United States,New York,New York,Central,13,72,66,96.53
+United States,New York,New York,Commercial District,13,34,32,98.68
+United States,New York,New York,East,13,70,59,86.93
+United States,New York,New York,North,13,26,23,99.23
+United States,New York,New York,Residential Zone,13,40,36,102.08
+United States,New York,New York,South,13,52,45,107.06
+United States,New York,New York,Suburban North,13,40,36,92.35
+United States,New York,New York,Suburban South,13,59,52,92.44
+United States,New York,New York,Transit Zone,13,68,58,97.44
+United States,New York,New York,Urban Core,13,45,39,102.2
+United States,New York,New York,West,13,73,63,95.49
+United States,New York,New York,Central,14,57,52,110.21
+United States,New York,New York,Commercial District,14,21,19,96.0
+United States,New York,New York,East,14,46,41,91.96
+United States,New York,New York,North,14,18,18,93.56
+United States,New York,New York,Residential Zone,14,50,41,97.24
+United States,New York,New York,South,14,46,42,85.02
+United States,New York,New York,Suburban North,14,29,25,89.59
+United States,New York,New York,Suburban South,14,38,33,84.18
+United States,New York,New York,Transit Zone,14,56,51,94.71
+United States,New York,New York,Urban Core,14,54,51,90.39
+United States,New York,New York,West,14,71,58,86.3
+United States,New York,New York,Central,15,79,71,87.03
+United States,New York,New York,Commercial District,15,32,31,97.0
+United States,New York,New York,East,15,67,59,94.34
+United States,New York,New York,North,15,23,22,102.78
+United States,New York,New York,Residential Zone,15,54,51,87.33
+United States,New York,New York,South,15,57,54,96.37
+United States,New York,New York,Suburban North,15,43,33,113.65
+United States,New York,New York,Suburban South,15,73,67,93.73
+United States,New York,New York,Transit Zone,15,76,69,96.13
+United States,New York,New York,Urban Core,15,46,44,100.2
+United States,New York,New York,West,15,56,49,94.05
+United States,New York,New York,Central,16,86,79,98.84
+United States,New York,New York,Commercial District,16,38,35,103.47
+United States,New York,New York,East,16,74,68,89.93
+United States,New York,New York,North,16,35,33,89.29
+United States,New York,New York,Residential Zone,16,64,60,94.28
+United States,New York,New York,South,16,55,52,87.71
+United States,New York,New York,Suburban North,16,41,39,93.76
+United States,New York,New York,Suburban South,16,71,62,97.17
+United States,New York,New York,Transit Zone,16,96,82,104.71
+United States,New York,New York,Urban Core,16,57,49,101.4
+United States,New York,New York,West,16,69,57,89.93
+United States,New York,New York,Central,17,113,97,81.42
+United States,New York,New York,Commercial District,17,50,40,100.38
+United States,New York,New York,East,17,87,76,84.28
+United States,New York,New York,North,17,32,29,83.78
+United States,New York,New York,Residential Zone,17,86,71,93.06
+United States,New York,New York,South,17,76,67,103.09
+United States,New York,New York,Suburban North,17,74,66,92.11
+United States,New York,New York,Suburban South,17,97,80,87.53
+United States,New York,New York,Transit Zone,17,116,92,91.13
+United States,New York,New York,Urban Core,17,80,66,95.2
+United States,New York,New York,West,17,102,92,88.89
+United States,New York,New York,Central,18,117,87,96.27
+United States,New York,New York,Commercial District,18,62,51,89.81
+United States,New York,New York,East,18,100,77,94.96
+United States,New York,New York,North,18,35,29,91.31
+United States,New York,New York,Residential Zone,18,95,83,94.16
+United States,New York,New York,South,18,68,61,83.81
+United States,New York,New York,Suburban North,18,67,56,106.46
+United States,New York,New York,Suburban South,18,95,82,97.62
+United States,New York,New York,Transit Zone,18,111,95,89.31
+United States,New York,New York,Urban Core,18,76,68,93.49
+United States,New York,New York,West,18,96,83,94.56
+United States,New York,New York,Central,19,77,66,97.71
+United States,New York,New York,Commercial District,19,28,28,83.39
+United States,New York,New York,East,19,82,75,90.44
+United States,New York,New York,North,19,29,28,105.52
+United States,New York,New York,Residential Zone,19,55,46,88.36
+United States,New York,New York,South,19,62,54,103.92
+United States,New York,New York,Suburban North,19,54,47,99.76
+United States,New York,New York,Suburban South,19,73,65,103.37
+United States,New York,New York,Transit Zone,19,73,66,90.48
+United States,New York,New York,Urban Core,19,62,58,99.58
+United States,New York,New York,West,19,87,76,91.3
+United States,New York,New York,Central,20,60,52,84.88
+United States,New York,New York,Commercial District,20,25,24,96.84
+United States,New York,New York,East,20,47,42,89.28
+United States,New York,New York,North,20,17,17,90.76
+United States,New York,New York,Residential Zone,20,31,29,110.13
+United States,New York,New York,South,20,43,41,100.63
+United States,New York,New York,Suburban North,20,35,32,93.03
+United States,New York,New York,Suburban South,20,50,44,95.12
+United States,New York,New York,Transit Zone,20,62,56,96.44
+United States,New York,New York,Urban Core,20,48,44,98.35
+United States,New York,New York,West,20,46,45,95.85
+Singapore,Singapore,Singapore,Central,9,17,17,132.41
+Singapore,Singapore,Singapore,Commercial District,9,15,15,98.47
+Singapore,Singapore,Singapore,East,9,22,22,92.73
+Singapore,Singapore,Singapore,North,9,16,15,101.94
+Singapore,Singapore,Singapore,Residential Zone,9,31,30,95.68
+Singapore,Singapore,Singapore,South,9,25,21,87.08
+Singapore,Singapore,Singapore,Suburban North,9,13,13,72.38
+Singapore,Singapore,Singapore,Suburban South,9,23,21,98.52
+Singapore,Singapore,Singapore,Transit Zone,9,15,15,87.73
+Singapore,Singapore,Singapore,Urban Core,9,23,22,103.35
+Singapore,Singapore,Singapore,West,9,23,23,106.09
+Singapore,Singapore,Singapore,Central,10,36,33,83.47
+Singapore,Singapore,Singapore,Commercial District,10,29,28,97.48
+Singapore,Singapore,Singapore,East,10,45,42,93.6
+Singapore,Singapore,Singapore,North,10,33,31,98.91
+Singapore,Singapore,Singapore,Residential Zone,10,65,60,98.29
+Singapore,Singapore,Singapore,South,10,33,30,97.12
+Singapore,Singapore,Singapore,Suburban North,10,30,29,96.23
+Singapore,Singapore,Singapore,Suburban South,10,23,21,114.78
+Singapore,Singapore,Singapore,Transit Zone,10,23,20,92.91
+Singapore,Singapore,Singapore,Urban Core,10,22,19,106.55
+Singapore,Singapore,Singapore,West,10,23,22,97.0
+Singapore,Singapore,Singapore,Central,11,45,42,92.33
+Singapore,Singapore,Singapore,Commercial District,11,40,37,97.4
+Singapore,Singapore,Singapore,East,11,55,46,101.07
+Singapore,Singapore,Singapore,North,11,41,36,86.73
+Singapore,Singapore,Singapore,Residential Zone,11,114,96,94.43
+Singapore,Singapore,Singapore,South,11,52,48,86.25
+Singapore,Singapore,Singapore,Suburban North,11,40,37,91.2
+Singapore,Singapore,Singapore,Suburban South,11,55,46,92.89
+Singapore,Singapore,Singapore,Transit Zone,11,35,32,93.37
+Singapore,Singapore,Singapore,Urban Core,11,41,38,96.8
+Singapore,Singapore,Singapore,West,11,52,48,103.98
+Singapore,Singapore,Singapore,Central,12,64,59,94.67
+Singapore,Singapore,Singapore,Commercial District,12,62,56,95.63
+Singapore,Singapore,Singapore,East,12,66,56,100.83
+Singapore,Singapore,Singapore,North,12,70,63,97.56
+Singapore,Singapore,Singapore,Residential Zone,12,128,104,100.05
+Singapore,Singapore,Singapore,South,12,56,53,107.36
+Singapore,Singapore,Singapore,Suburban North,12,57,51,88.46
+Singapore,Singapore,Singapore,Suburban South,12,64,58,92.64
+Singapore,Singapore,Singapore,Transit Zone,12,61,52,95.95
+Singapore,Singapore,Singapore,Urban Core,12,41,35,89.68
+Singapore,Singapore,Singapore,West,12,51,44,94.33
+Singapore,Singapore,Singapore,Central,13,52,46,98.48
+Singapore,Singapore,Singapore,Commercial District,13,33,31,102.88
+Singapore,Singapore,Singapore,East,13,55,46,102.33
+Singapore,Singapore,Singapore,North,13,42,35,92.43
+Singapore,Singapore,Singapore,Residential Zone,13,118,95,98.14
+Singapore,Singapore,Singapore,South,13,47,42,99.94
+Singapore,Singapore,Singapore,Suburban North,13,67,57,95.7
+Singapore,Singapore,Singapore,Suburban South,13,55,51,98.8
+Singapore,Singapore,Singapore,Transit Zone,13,47,41,91.13
+Singapore,Singapore,Singapore,Urban Core,13,31,27,91.42
+Singapore,Singapore,Singapore,West,13,57,54,103.6
+Singapore,Singapore,Singapore,Central,14,47,46,87.21
+Singapore,Singapore,Singapore,Commercial District,14,49,48,80.63
+Singapore,Singapore,Singapore,East,14,64,54,94.38
+Singapore,Singapore,Singapore,North,14,37,35,100.54
+Singapore,Singapore,Singapore,Residential Zone,14,101,87,90.55
+Singapore,Singapore,Singapore,South,14,66,57,92.17
+Singapore,Singapore,Singapore,Suburban North,14,44,41,103.27
+Singapore,Singapore,Singapore,Suburban South,14,46,40,83.89
+Singapore,Singapore,Singapore,Transit Zone,14,38,36,90.63
+Singapore,Singapore,Singapore,Urban Core,14,24,23,96.29
+Singapore,Singapore,Singapore,West,14,45,42,97.27
+Singapore,Singapore,Singapore,Central,15,52,48,95.02
+Singapore,Singapore,Singapore,Commercial District,15,53,49,102.53
+Singapore,Singapore,Singapore,East,15,60,56,94.6
+Singapore,Singapore,Singapore,North,15,45,38,96.29
+Singapore,Singapore,Singapore,Residential Zone,15,90,76,92.89
+Singapore,Singapore,Singapore,South,15,57,48,98.28
+Singapore,Singapore,Singapore,Suburban North,15,55,53,87.56
+Singapore,Singapore,Singapore,Suburban South,15,60,58,97.63
+Singapore,Singapore,Singapore,Transit Zone,15,39,35,101.28
+Singapore,Singapore,Singapore,Urban Core,15,39,35,110.46
+Singapore,Singapore,Singapore,West,15,52,45,93.23
+Singapore,Singapore,Singapore,Central,16,60,57,88.08
+Singapore,Singapore,Singapore,Commercial District,16,57,53,96.14
+Singapore,Singapore,Singapore,East,16,78,67,100.26
+Singapore,Singapore,Singapore,North,16,75,62,94.84
+Singapore,Singapore,Singapore,Residential Zone,16,106,86,89.4
+Singapore,Singapore,Singapore,South,16,64,57,99.14
+Singapore,Singapore,Singapore,Suburban North,16,43,42,96.19
+Singapore,Singapore,Singapore,Suburban South,16,64,56,93.81
+Singapore,Singapore,Singapore,Transit Zone,16,42,38,100.81
+Singapore,Singapore,Singapore,Urban Core,16,52,46,92.88
+Singapore,Singapore,Singapore,West,16,67,57,85.27
+Singapore,Singapore,Singapore,Central,17,57,51,86.37
+Singapore,Singapore,Singapore,Commercial District,17,78,67,98.09
+Singapore,Singapore,Singapore,East,17,85,73,101.94
+Singapore,Singapore,Singapore,North,17,75,57,88.89
+Singapore,Singapore,Singapore,Residential Zone,17,138,115,97.6
+Singapore,Singapore,Singapore,South,17,74,60,97.51
+Singapore,Singapore,Singapore,Suburban North,17,67,56,91.04
+Singapore,Singapore,Singapore,Suburban South,17,66,56,93.18
+Singapore,Singapore,Singapore,Transit Zone,17,58,49,86.4
+Singapore,Singapore,Singapore,Urban Core,17,37,35,96.81
+Singapore,Singapore,Singapore,West,17,65,54,99.91
+Singapore,Singapore,Singapore,Central,18,84,70,101.43
+Singapore,Singapore,Singapore,Commercial District,18,85,76,98.55
+Singapore,Singapore,Singapore,East,18,92,73,96.09
+Singapore,Singapore,Singapore,North,18,96,80,85.39
+Singapore,Singapore,Singapore,Residential Zone,18,150,127,93.75
+Singapore,Singapore,Singapore,South,18,87,77,98.16
+Singapore,Singapore,Singapore,Suburban North,18,67,60,98.04
+Singapore,Singapore,Singapore,Suburban South,18,81,68,98.9
+Singapore,Singapore,Singapore,Transit Zone,18,76,62,100.86
+Singapore,Singapore,Singapore,Urban Core,18,63,56,95.48
+Singapore,Singapore,Singapore,West,18,76,67,90.24
+Singapore,Singapore,Singapore,Central,19,65,59,98.35
+Singapore,Singapore,Singapore,Commercial District,19,64,56,89.72
+Singapore,Singapore,Singapore,East,19,64,59,90.44
+Singapore,Singapore,Singapore,North,19,68,61,100.79
+Singapore,Singapore,Singapore,Residential Zone,19,124,102,102.78
+Singapore,Singapore,Singapore,South,19,65,58,96.38
+Singapore,Singapore,Singapore,Suburban North,19,58,49,87.05
+Singapore,Singapore,Singapore,Suburban South,19,61,56,87.41
+Singapore,Singapore,Singapore,Transit Zone,19,45,40,107.47
+Singapore,Singapore,Singapore,Urban Core,19,42,39,101.02
+Singapore,Singapore,Singapore,West,19,67,54,104.31
+Singapore,Singapore,Singapore,Central,20,40,39,83.2
+Singapore,Singapore,Singapore,Commercial District,20,34,31,106.44
+Singapore,Singapore,Singapore,East,20,49,44,99.18
+Singapore,Singapore,Singapore,North,20,35,33,98.2
+Singapore,Singapore,Singapore,Residential Zone,20,76,64,104.84
+Singapore,Singapore,Singapore,South,20,44,41,93.05
+Singapore,Singapore,Singapore,Suburban North,20,34,32,93.06
+Singapore,Singapore,Singapore,Suburban South,20,38,35,95.79
+Singapore,Singapore,Singapore,Transit Zone,20,29,26,103.31
+Singapore,Singapore,Singapore,Urban Core,20,39,35,88.64
+Singapore,Singapore,Singapore,West,20,36,36,93.28
+Australia,New South Wales,Sydney,Central,9,6,6,85.5
+Australia,New South Wales,Sydney,Commercial District,9,33,30,89.48
+Australia,New South Wales,Sydney,East,9,38,36,106.18
+Australia,New South Wales,Sydney,North,9,8,8,98.5
+Australia,New South Wales,Sydney,Residential Zone,9,25,25,104.16
+Australia,New South Wales,Sydney,South,9,34,30,86.85
+Australia,New South Wales,Sydney,Suburban North,9,19,18,107.68
+Australia,New South Wales,Sydney,Suburban South,9,14,14,78.07
+Australia,New South Wales,Sydney,Transit Zone,9,18,18,73.33
+Australia,New South Wales,Sydney,Urban Core,9,9,9,112.67
+Australia,New South Wales,Sydney,West,9,18,17,100.22
+Australia,New South Wales,Sydney,Central,10,10,10,112.7
+Australia,New South Wales,Sydney,Commercial District,10,39,36,101.79
+Australia,New South Wales,Sydney,East,10,73,66,86.78
+Australia,New South Wales,Sydney,North,10,13,13,92.38
+Australia,New South Wales,Sydney,Residential Zone,10,44,41,89.07
+Australia,New South Wales,Sydney,South,10,55,50,87.71
+Australia,New South Wales,Sydney,Suburban North,10,30,28,83.9
+Australia,New South Wales,Sydney,Suburban South,10,32,31,97.56
+Australia,New South Wales,Sydney,Transit Zone,10,52,46,100.27
+Australia,New South Wales,Sydney,Urban Core,10,11,10,98.45
+Australia,New South Wales,Sydney,West,10,36,35,90.69
+Australia,New South Wales,Sydney,Central,11,15,13,89.6
+Australia,New South Wales,Sydney,Commercial District,11,76,65,92.71
+Australia,New South Wales,Sydney,East,11,131,106,85.65
+Australia,New South Wales,Sydney,North,11,22,20,94.64
+Australia,New South Wales,Sydney,Residential Zone,11,64,58,106.17
+Australia,New South Wales,Sydney,South,11,99,80,94.68
+Australia,New South Wales,Sydney,Suburban North,11,59,50,115.39
+Australia,New South Wales,Sydney,Suburban South,11,43,39,83.26
+Australia,New South Wales,Sydney,Transit Zone,11,72,60,91.42
+Australia,New South Wales,Sydney,Urban Core,11,18,17,106.72
+Australia,New South Wales,Sydney,West,11,47,43,99.85
+Australia,New South Wales,Sydney,Central,12,21,21,108.9
+Australia,New South Wales,Sydney,Commercial District,12,75,65,88.64
+Australia,New South Wales,Sydney,East,12,164,126,91.53
+Australia,New South Wales,Sydney,North,12,33,31,100.45
+Australia,New South Wales,Sydney,Residential Zone,12,78,67,101.94
+Australia,New South Wales,Sydney,South,12,112,92,100.53
+Australia,New South Wales,Sydney,Suburban North,12,60,52,98.8
+Australia,New South Wales,Sydney,Suburban South,12,46,44,101.3
+Australia,New South Wales,Sydney,Transit Zone,12,81,75,89.33
+Australia,New South Wales,Sydney,Urban Core,12,28,27,90.57
+Australia,New South Wales,Sydney,West,12,64,59,100.7
+Australia,New South Wales,Sydney,Central,13,16,16,95.0
+Australia,New South Wales,Sydney,Commercial District,13,65,58,105.88
+Australia,New South Wales,Sydney,East,13,108,92,100.18
+Australia,New South Wales,Sydney,North,13,32,28,100.53
+Australia,New South Wales,Sydney,Residential Zone,13,74,67,98.5
+Australia,New South Wales,Sydney,South,13,84,75,97.8
+Australia,New South Wales,Sydney,Suburban North,13,52,44,85.33
+Australia,New South Wales,Sydney,Suburban South,13,39,34,95.97
+Australia,New South Wales,Sydney,Transit Zone,13,59,53,73.32
+Australia,New South Wales,Sydney,Urban Core,13,24,20,96.58
+Australia,New South Wales,Sydney,West,13,44,38,93.59
+Australia,New South Wales,Sydney,Central,14,10,10,84.8
+Australia,New South Wales,Sydney,Commercial District,14,61,53,97.51
+Australia,New South Wales,Sydney,East,14,118,98,91.5
+Australia,New South Wales,Sydney,North,14,15,14,108.4
+Australia,New South Wales,Sydney,Residential Zone,14,60,54,98.48
+Australia,New South Wales,Sydney,South,14,65,59,104.37
+Australia,New South Wales,Sydney,Suburban North,14,40,37,104.4
+Australia,New South Wales,Sydney,Suburban South,14,32,28,83.53
+Australia,New South Wales,Sydney,Transit Zone,14,52,48,81.9
+Australia,New South Wales,Sydney,Urban Core,14,30,27,85.73
+Australia,New South Wales,Sydney,West,14,37,33,93.38
+Australia,New South Wales,Sydney,Central,15,11,11,92.36
+Australia,New South Wales,Sydney,Commercial District,15,69,61,98.84
+Australia,New South Wales,Sydney,East,15,110,97,94.62
+Australia,New South Wales,Sydney,North,15,23,20,92.0
+Australia,New South Wales,Sydney,Residential Zone,15,92,83,95.08
+Australia,New South Wales,Sydney,South,15,89,79,84.55
+Australia,New South Wales,Sydney,Suburban North,15,51,46,94.16
+Australia,New South Wales,Sydney,Suburban South,15,29,25,97.93
+Australia,New South Wales,Sydney,Transit Zone,15,67,64,93.3
+Australia,New South Wales,Sydney,Urban Core,15,17,17,72.35
+Australia,New South Wales,Sydney,West,15,54,45,98.3
+Australia,New South Wales,Sydney,Central,16,18,16,98.94
+Australia,New South Wales,Sydney,Commercial District,16,61,56,109.41
+Australia,New South Wales,Sydney,East,16,147,113,95.87
+Australia,New South Wales,Sydney,North,16,34,31,96.68
+Australia,New South Wales,Sydney,Residential Zone,16,95,82,104.13
+Australia,New South Wales,Sydney,South,16,111,89,93.09
+Australia,New South Wales,Sydney,Suburban North,16,58,48,95.33
+Australia,New South Wales,Sydney,Suburban South,16,49,41,97.41
+Australia,New South Wales,Sydney,Transit Zone,16,91,74,94.45
+Australia,New South Wales,Sydney,Urban Core,16,32,28,84.22
+Australia,New South Wales,Sydney,West,16,58,50,89.16
+Australia,New South Wales,Sydney,Central,17,25,22,99.52
+Australia,New South Wales,Sydney,Commercial District,17,87,74,91.66
+Australia,New South Wales,Sydney,East,17,183,145,91.56
+Australia,New South Wales,Sydney,North,17,29,27,105.83
+Australia,New South Wales,Sydney,Residential Zone,17,117,99,97.84
+Australia,New South Wales,Sydney,South,17,122,101,91.26
+Australia,New South Wales,Sydney,Suburban North,17,83,63,102.04
+Australia,New South Wales,Sydney,Suburban South,17,54,46,95.85
+Australia,New South Wales,Sydney,Transit Zone,17,86,74,99.73
+Australia,New South Wales,Sydney,Urban Core,17,37,32,88.86
+Australia,New South Wales,Sydney,West,17,68,60,94.19
+Australia,New South Wales,Sydney,Central,18,21,15,103.29
+Australia,New South Wales,Sydney,Commercial District,18,94,77,98.49
+Australia,New South Wales,Sydney,East,18,214,163,90.54
+Australia,New South Wales,Sydney,North,18,34,29,94.18
+Australia,New South Wales,Sydney,Residential Zone,18,116,98,94.72
+Australia,New South Wales,Sydney,South,18,120,94,89.68
+Australia,New South Wales,Sydney,Suburban North,18,83,69,89.48
+Australia,New South Wales,Sydney,Suburban South,18,52,46,97.42
+Australia,New South Wales,Sydney,Transit Zone,18,98,83,95.67
+Australia,New South Wales,Sydney,Urban Core,18,26,24,92.96
+Australia,New South Wales,Sydney,West,18,69,60,88.3
+Australia,New South Wales,Sydney,Central,19,9,9,62.56
+Australia,New South Wales,Sydney,Commercial District,19,67,56,100.39
+Australia,New South Wales,Sydney,East,19,152,121,89.15
+Australia,New South Wales,Sydney,North,19,32,31,82.19
+Australia,New South Wales,Sydney,Residential Zone,19,102,87,94.3
+Australia,New South Wales,Sydney,South,19,106,92,97.89
+Australia,New South Wales,Sydney,Suburban North,19,59,51,102.03
+Australia,New South Wales,Sydney,Suburban South,19,37,34,90.54
+Australia,New South Wales,Sydney,Transit Zone,19,98,74,98.1
+Australia,New South Wales,Sydney,Urban Core,19,28,28,77.04
+Australia,New South Wales,Sydney,West,19,59,48,84.42
+Australia,New South Wales,Sydney,Central,20,10,10,113.7
+Australia,New South Wales,Sydney,Commercial District,20,43,42,102.77
+Australia,New South Wales,Sydney,East,20,89,76,96.82
+Australia,New South Wales,Sydney,North,20,12,10,83.75
+Australia,New South Wales,Sydney,Residential Zone,20,66,62,85.94
+Australia,New South Wales,Sydney,South,20,64,59,93.17
+Australia,New South Wales,Sydney,Suburban North,20,37,33,105.95
+Australia,New South Wales,Sydney,Suburban South,20,25,25,90.0
+Australia,New South Wales,Sydney,Transit Zone,20,47,43,92.11
+Australia,New South Wales,Sydney,Urban Core,20,17,14,77.47
+Australia,New South Wales,Sydney,West,20,29,28,86.38
