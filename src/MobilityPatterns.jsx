@@ -1,473 +1,1050 @@
 
 import { useEffect, useMemo, useState } from "react";
-import { loadCSV } from "./csvLoader";
+
+import {
+  Activity,
+  Users,
+  Route,
+  Repeat,
+  Clock,
+  RefreshCw,
+  MapPin
+} from "lucide-react";
+
+import {
+  BarChart,
+  Bar,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  ResponsiveContainer
+} from "recharts";
+
+import { loadGlobalCSV } from "./csvLoader";
 
 const panel = {
   background: "#111827",
   border: "1px solid #253247",
-  borderRadius: "12px",
-  padding: "18px",
+  borderRadius: "14px",
+  padding: "20px",
+  minWidth: 0
 };
 
 const muted = "#94A3B8";
 
-const formatNumber = (value) => Number(value || 0).toLocaleString("en-IN");
+const selectStyle = {
+  background: "#1E293B",
+  border: "1px solid #334155",
+  color: "#E2E8F0",
+  padding: "10px 12px",
+  borderRadius: "8px",
+  minWidth: "155px"
+};
 
-function getField(row, candidates) {
-  const keys = Object.keys(row || {});
-  const normalized = keys.map((key => ({
-    original: key,
-    clean: key.toLowerCase().replace(/[^a-z0-9]/g, ""),
-  })));
+const num = (value) => {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? parsed : 0;
+};
 
-  for (const candidate of candidates) {
-    const match = normalized.find(
-      (key) => key.clean === candidate.toLowerCase().replace(/[^a-z0-9]/g, "")
-    );
-    if (match) return row[match.original];
-  }
+const format = (value) =>
+  num(value).toLocaleString("en-IN", {
+    maximumFractionDigits: 1
+  });
 
-  return "";
+const tableHeaderStyle = () => ({
+  textAlign: "left",
+  padding: "12px",
+  color: muted,
+  fontSize: "12px",
+  borderBottom: "1px solid #334155"
+});
+
+const tableCellStyle = () => ({
+  padding: "12px",
+  borderBottom: "1px solid #253247"
+});
+
+// Extract individual areas from the available area columns.
+function getAreas(row) {
+  const values = [
+    row?.Area,
+    row?.Areas_Visited,
+    row?.Store_A_Area,
+    row?.Store_B_Area
+  ];
+
+  return values
+    .filter(Boolean)
+    .flatMap((value) =>
+      String(value).split(/\s*->\s*|[,;|]/)
+    )
+    .map((value) => value.trim())
+    .filter(Boolean);
 }
 
-function parseDate(value) {
-  if (!value) return null;
-  const parsed = new Date(value);
-  return Number.isNaN(parsed.getTime()) ? null : parsed;
+// Apply country, city and area filters.
+function matchesFilters(row, country, city, area) {
+  if (
+    country !== "All Countries" &&
+    row?.Country !== country
+  ) {
+    return false;
+  }
+
+  if (
+    city !== "All Cities" &&
+    row?.City !== city
+  ) {
+    return false;
+  }
+
+  if (
+    area !== "All Areas" &&
+    !getAreas(row).includes(area)
+  ) {
+    return false;
+  }
+
+  return true;
+}
+
+// KPI card component.
+function MetricCard({ icon, title, value, subtitle, color }) {
+  return (
+    <div style={panel}>
+      <div style={{
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center"
+      }}>
+        <span style={{ color: muted, fontSize: "13px" }}>
+          {title}
+        </span>
+
+        <span style={{
+          color,
+          background: `${color}18`,
+          padding: "9px",
+          borderRadius: "10px"
+        }}>
+          {icon}
+        </span>
+      </div>
+
+      <h2 style={{
+        fontSize: "26px",
+        margin: "14px 0 6px",
+        color: "#F1F5F9"
+      }}>
+        {value}
+      </h2>
+
+      <span style={{ fontSize: "12px", color: muted }}>
+        {subtitle}
+      </span>
+    </div>
+  );
+}
+
+// Section heading component.
+function SectionTitle({ title, subtitle }) {
+  return (
+    <div style={{ marginBottom: "18px" }}>
+      <h3 style={{ margin: "0 0 7px", color: "#F1F5F9" }}>
+        {title}
+      </h3>
+
+      <p style={{ margin: 0, color: muted, fontSize: "12px" }}>
+        {subtitle}
+      </p>
+    </div>
+  );
+}
+
+// Display long text in three lines with the complete text on hover.
+function TruncatedText({ value, color = "#E2E8F0" }) {
+  return (
+    <div
+      title={value || "—"}
+      style={{
+        maxWidth: "100%",
+        minWidth: 0,
+        whiteSpace: "normal",
+        overflowWrap: "anywhere",
+        color,
+        lineHeight: "1.6"
+      }}
+    >
+      <div style={{
+        display: "-webkit-box",
+        WebkitLineClamp: 3,
+        WebkitBoxOrient: "vertical",
+        overflow: "hidden"
+      }}>
+        {value || "—"}
+      </div>
+    </div>
+  );
 }
 
 export default function MobilityPatterns() {
-  const [rawVisits, setRawVisits] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [selectedStore, setSelectedStore] = useState("All Stores");
+  const [journeys, setJourneys] = useState([]);
+  const [transitions, setTransitions] = useState([]);
+  const [hourly, setHourly] = useState([]);
+  const [repeats, setRepeats] = useState([]);
 
+  const [country, setCountry] = useState("All Countries");
+  const [city, setCity] = useState("All Cities");
+  const [area, setArea] = useState("All Areas");
+
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+
+  // Load the four global mobility datasets.
   useEffect(() => {
-    loadCSV("store_visits.csv")
-      .then((data) => setRawVisits(data))
-      .catch((error) => console.error("Mobility data loading error:", error))
-      .finally(() => setLoading(false));
+    let active = true;
+
+    Promise.all([
+      loadGlobalCSV("device_journey_sequences.csv"),
+      loadGlobalCSV("store_transition_analysis.csv"),
+      loadGlobalCSV("hourly_mobility_analysis.csv"),
+      loadGlobalCSV("repeat_visit_analysis.csv")
+    ])
+      .then(([journeyData, transitionData, hourlyData, repeatData]) => {
+        if (!active) return;
+
+        setJourneys(journeyData);
+        setTransitions(transitionData);
+        setHourly(hourlyData);
+        setRepeats(repeatData);
+      })
+      .catch((err) => {
+        if (active) {
+          setError(
+            err.message || "Unable to load mobility data."
+          );
+        }
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+
+    return () => {
+      active = false;
+    };
   }, []);
 
-  const visits = useMemo(() => {
-    return rawVisits
-      .map((row) => {
-        const device = getField(row, [
-          "Device_ID",
-          "DeviceID",
-          "Device",
-          "Visitor_ID",
-          "Customer_ID",
-          "Device",
-        ]);
-
-        const store = getField(row, [
-          "Store_ID",
-          "StoreID",
-          "Store",
-          "Location_ID",
-        ]);
-
-       const time = getField(row, [
-  "Arrival_Time",
-  "Departure_Time",
-  "Visit_Start",
-  "Visit_Start_Time",
-  "Start_Time",
-  "Timestamp",
-  "Visit_Timestamp",
-  "DateTime",
-  "Date",
-]);
-      
-
-        const date = parseDate(time);
-
-        return {
-          device: String(device || ""),
-          store: String(store || ""),
-          date,
-          hour: date ? date.getHours() : null,
-        };
-      })
-      .filter((row) => row.device && row.store && row.date)
-      .sort((a, b) => a.date - b.date);
-  }, [rawVisits]);
-
-  const storeOptions = useMemo(
-    () => [...new Set(visits.map((v) => v.store))].sort(),
-    [visits]
+  // Combine datasets for filter options.
+  const allRows = useMemo(
+    () => [...journeys, ...transitions, ...hourly, ...repeats],
+    [journeys, transitions, hourly, repeats]
   );
 
-  const filteredVisits = useMemo(
-    () =>
-      selectedStore === "All Stores"
-        ? visits
-        : visits.filter((v) => v.store === selectedStore),
-    [visits, selectedStore]
+  const countries = useMemo(
+    () => [...new Set(
+      allRows.map((row) => row.Country).filter(Boolean)
+    )].sort(),
+    [allRows]
   );
 
-  const transitions = useMemo(() => {
-    const deviceGroups = {};
+  const cities = useMemo(
+    () => [...new Set(
+      allRows
+        .filter((row) =>
+          country === "All Countries" ||
+          row.Country === country
+        )
+        .map((row) => row.City)
+        .filter(Boolean)
+    )].sort(),
+    [allRows, country]
+  );
 
-    visits.forEach((visit) => {
-      if (!deviceGroups[visit.device]) deviceGroups[visit.device] = [];
-      deviceGroups[visit.device].push(visit);
-    });
+  const areas = useMemo(
+    () => [...new Set(
+      allRows
+        .filter((row) =>
+          (country === "All Countries" ||
+            row.Country === country) &&
+          (city === "All Cities" ||
+            row.City === city)
+        )
+        .flatMap(getAreas)
+    )].sort(),
+    [allRows, country, city]
+  );
 
-    const transitionMap = {};
-    const hourly = Array.from({ length: 24 }, (_, hour) => ({
-      hour,
-      count: 0,
-    }));
+  // Filter each dataset independently.
+  const filteredJourneys = useMemo(
+    () => journeys.filter((row) =>
+      matchesFilters(row, country, city, area)
+    ),
+    [journeys, country, city, area]
+  );
 
-    let totalTransitions = 0;
+  const filteredTransitions = useMemo(
+    () => transitions.filter((row) =>
+      matchesFilters(row, country, city, area)
+    ),
+    [transitions, country, city, area]
+  );
 
-    Object.values(deviceGroups).forEach((group) => {
-      group.sort((a, b) => a.date - b.date);
+  const filteredHourly = useMemo(
+    () => hourly.filter((row) =>
+      matchesFilters(row, country, city, area)
+    ),
+    [hourly, country, city, area]
+  );
 
-      for (let i = 0; i < group.length - 1; i++) {
-        const current = group[i];
-        const next = group[i + 1];
+  const filteredRepeats = useMemo(
+    () => repeats.filter((row) =>
+      matchesFilters(row, country, city, area)
+    ),
+    [repeats, country, city, area]
+  );
 
-        if (current.store === next.store) continue;
+  // Journey KPIs.
+  const uniqueDevices = new Set(
+    filteredJourneys
+      .map((row) => row.Device_ID)
+      .filter(Boolean)
+  ).size;
 
-        const gapHours = (next.date - current.date) / 3600000;
-        if (gapHours < 0 || gapHours > 6) continue;
+  const totalJourneyVisits = filteredJourneys.reduce(
+    (sum, row) => sum + num(row.Total_Visits),
+    0
+  );
 
-        const key = `${current.store} → ${next.store}`;
+  const averageStores = filteredJourneys.length
+    ? filteredJourneys.reduce(
+        (sum, row) => sum + num(row.Unique_Stores_Visited),
+        0
+      ) / filteredJourneys.length
+    : 0;
 
-        if (!transitionMap[key]) {
-          transitionMap[key] = {
-            from: current.store,
-            to: next.store,
-            count: 0,
-          };
-        }
+  // Store transition KPI.
+  const totalTransitions = filteredTransitions.reduce(
+    (sum, row) => sum + num(row.Transition_Count),
+    0
+  );
 
-        transitionMap[key].count += 1;
-        hourly[current.hour].count += 1;
-        totalTransitions += 1;
+  // Repeat visitor KPIs.
+  const totalRepeatVisitors = filteredRepeats.reduce(
+    (sum, row) => sum + num(row.Repeat_Visitors),
+    0
+  );
+
+  const totalVisitors = filteredRepeats.reduce(
+    (sum, row) => sum + num(row.Unique_Visitors),
+    0
+  );
+
+  const repeatPercentage = totalVisitors
+    ? (totalRepeatVisitors / totalVisitors) * 100
+    : 0;
+
+  // Group hourly visits.
+  const hourlyData = useMemo(() => {
+    const grouped = {};
+
+    filteredHourly.forEach((row) => {
+      const hour = row.Arrival_Hour;
+
+      if (hour === undefined || hour === null || hour === "") {
+        return;
       }
+
+      grouped[hour] =
+        (grouped[hour] || 0) + num(row.Total_Visits);
     });
 
-    const sortedTransitions = Object.values(transitionMap).sort(
-      (a, b) => b.count - a.count
-    );
+    return Object.entries(grouped)
+      .map(([hour, visits]) => ({
+        hour: `${String(hour).padStart(2, "0")}:00`,
+        visits,
+        sort: num(hour)
+      }))
+      .sort((a, b) => a.sort - b.sort);
+  }, [filteredHourly]);
 
-    return {
-      transitionMap: sortedTransitions,
-      hourly,
-      totalTransitions,
-    };
-  }, [visits]);
-
-  const storeTransitions = useMemo(() => {
-    if (selectedStore === "All Stores") return transitions.transitionMap;
-
-    return transitions.transitionMap.filter(
-      (item) => item.from === selectedStore || item.to === selectedStore
-    );
-  }, [transitions, selectedStore]);
-
-  const repeatData = useMemo(() => {
-    const deviceStoreCount = {};
-
-    filteredVisits.forEach((visit) => {
-      const key = `${visit.device}_${visit.store}`;
-      deviceStoreCount[key] = (deviceStoreCount[key] || 0) + 1;
-    });
-
-    const repeated = Object.values(deviceStoreCount).filter(
-      (count) => count > 1
-    ).length;
-
-    const uniqueDevices = new Set(filteredVisits.map((v) => v.device)).size;
-
-    return {
-      uniqueDevices,
-      repeatRecords: repeated,
-      repeatRate: deviceStoreCount.length
-        ? ((repeated / Object.keys(deviceStoreCount).length) * 100).toFixed(1)
-        : "0.0",
-    };
-  }, [filteredVisits]);
-
-  const topTransitions = storeTransitions.slice(0, 10);
-
-  const maxTransition = Math.max(
-    ...topTransitions.map((t) => t.count),
-    1
-  );
-
-  const peakHour = [...transitions.hourly].sort(
-    (a, b) => b.count - a.count
+  const peakHour = [...hourlyData].sort(
+    (a, b) => b.visits - a.visits
   )[0];
 
-  const selectStyle = {
-    background: "#1E293B",
-    border: "1px solid #334155",
-    color: "#E2E8F0",
-    padding: "10px 12px",
-    borderRadius: "8px",
-    minWidth: "180px",
-  };
+  // Rank store transitions.
+  const transitionData = useMemo(
+    () => filteredTransitions
+      .map((row) => ({
+        from: row.Store_A || "Unknown",
+        to: row.Store_B || "Unknown",
+        fromArea: row.Store_A_Area || "",
+        toArea: row.Store_B_Area || "",
+        count: num(row.Transition_Count),
+        devices: num(row.Unique_Devices),
+        gap: num(row.Average_Gap_Hours)
+      }))
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 10),
+    [filteredTransitions]
+  );
 
-  if (loading) {
-    return <div style={{ color: "#E2E8F0", padding: "25px" }}>Loading mobility data...</div>;
+  // Rank repeat visitor stores.
+  const repeatData = useMemo(
+    () => filteredRepeats
+      .map((row) => ({
+        store: row.Store_ID || "Unknown",
+        visits: num(row.Total_Visits),
+        visitors: num(row.Unique_Visitors),
+        repeatVisitors: num(row.Repeat_Visitors),
+        percentage: num(row.Repeat_Visitor_Percent)
+      }))
+      .sort((a, b) => b.percentage - a.percentage)
+      .slice(0, 10),
+    [filteredRepeats]
+  );
+
+  // Rank device journeys.
+  const topJourneys = useMemo(
+    () => [...filteredJourneys]
+      .sort(
+        (a, b) =>
+          num(b.Total_Visits) - num(a.Total_Visits)
+      )
+      .slice(0, 10),
+    [filteredJourneys]
+  );
+
+  // Reset all filters.
+  function resetFilters() {
+    setCountry("All Countries");
+    setCity("All Cities");
+    setArea("All Areas");
   }
 
-  if (!visits.length) {
+  if (loading) {
     return (
-      <div style={{ color: "#F87171", padding: "25px" }}>
-        No mobility records with recognized device, store and timestamp fields were found.
-        Check the columns in store_visits.csv.
+      <div style={{ color: "#E2E8F0", padding: "30px" }}>
+        Loading global mobility analytics...
       </div>
     );
   }
 
-  const kpis = [
-    {
-      label: "Valid Visit Records",
-      value: formatNumber(filteredVisits.length),
-      color: "#22D3EE",
-    },
-    {
-      label: "Unique Devices",
-      value: formatNumber(repeatData.uniqueDevices),
-      color: "#818CF8",
-    },
-    {
-      label: "Store Transitions",
-      value: formatNumber(transitions.totalTransitions),
-      color: "#34D399",
-    },
-    {
-      label: "Peak Movement Hour",
-      value: peakHour ? `${peakHour.hour}:00` : "—",
-      color: "#F59E0B",
-    },
-  ];
+  if (error) {
+    return (
+      <div style={{ color: "#F87171", padding: "30px" }}>
+        {error}
+      </div>
+    );
+  }
 
   return (
-    <div style={{ display: "grid", gap: "20px", color: "#E2E8F0" }}>
+    <div style={{
+      display: "grid",
+      gap: "22px",
+      color: "#E2E8F0"
+    }}>
+
+      {/* Page Header */}
       <div>
-        <h1 style={{ fontSize: "25px", margin: "0 0 8px" }}>
-          Mobility Patterns
+        <h1 style={{ fontSize: "26px", margin: "0 0 8px" }}>
+          Global Mobility Patterns
         </h1>
+
         <p style={{ color: muted, margin: 0 }}>
-          Explore visitor movement, store transitions and repeat visitation behavior
+          Understand visitor journeys, movement between stores,
+          hourly mobility and repeat visitation across locations.
         </p>
       </div>
 
-      <select
-        value={selectedStore}
-        onChange={(e) => setSelectedStore(e.target.value)}
-        style={selectStyle}
-      >
-        <option>All Stores</option>
-        {storeOptions.map((store) => (
-          <option key={store}>{store}</option>
-        ))}
-      </select>
-
-      <div
-        style={{
+      {/* Filters */}
+      <div style={{
+        ...panel,
+        display: "flex",
+        gap: "12px",
+        flexWrap: "wrap",
+        alignItems: "end"
+      }}>
+        <label style={{
+          color: muted,
+          fontSize: "12px",
           display: "grid",
-          gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))",
-          gap: "14px",
-        }}
-      >
-        {kpis.map((item) => (
-          <div key={item.label} style={panel}>
-            <div style={{ color: muted, fontSize: "13px" }}>{item.label}</div>
-            <div
-              style={{
-                fontSize: "27px",
-                fontWeight: 750,
-                color: item.color,
-                marginTop: "12px",
-              }}
-            >
-              {item.value}
-            </div>
-            <div style={{ color: muted, fontSize: "12px", marginTop: "6px" }}>
-              Mobility analytics
-            </div>
-          </div>
-        ))}
-      </div>
+          gap: "6px"
+        }}>
+          Country
 
-      <div
-        style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-          gap: "16px",
-        }}
-      >
-        <div style={panel}>
-          <h3 style={{ marginTop: 0 }}>Hourly Movement Activity</h3>
-          <p style={{ color: muted, fontSize: "12px" }}>
-            Transitions by hour of the day
-          </p>
-
-          <div
-            style={{
-              height: "190px",
-              display: "flex",
-              alignItems: "end",
-              gap: "4px",
-              marginTop: "20px",
+          <select
+            style={selectStyle}
+            value={country}
+            onChange={(e) => {
+              setCountry(e.target.value);
+              setCity("All Cities");
+              setArea("All Areas");
             }}
           >
-            {transitions.hourly.map((item) => {
-              const max = Math.max(
-                ...transitions.hourly.map((h) => h.count),
-                1
-              );
+            <option>All Countries</option>
 
-              return (
-                <div
-                  key={item.hour}
-                  title={`${item.hour}:00 — ${formatNumber(item.count)} movements`}
-                  style={{
-                    flex: 1,
-                    height: `${Math.max((item.count / max) * 100, 2)}%`,
-                    background:
-                      item.hour === peakHour?.hour
-                        ? "#F59E0B"
-                        : "linear-gradient(180deg, #22D3EE, #6366F1)",
-                    borderRadius: "4px 4px 0 0",
-                  }}
-                />
-              );
-            })}
-          </div>
+            {countries.map((item) => (
+              <option key={item} value={item}>
+                {item}
+              </option>
+            ))}
+          </select>
+        </label>
 
-          <div
-            style={{
-              display: "flex",
-              justifyContent: "space-between",
-              color: muted,
-              fontSize: "11px",
-              marginTop: "8px",
+        <label style={{
+          color: muted,
+          fontSize: "12px",
+          display: "grid",
+          gap: "6px"
+        }}>
+          City
+
+          <select
+            style={selectStyle}
+            value={city}
+            onChange={(e) => {
+              setCity(e.target.value);
+              setArea("All Areas");
             }}
           >
-            <span>00:00</span>
-            <span>06:00</span>
-            <span>12:00</span>
-            <span>18:00</span>
-            <span>23:00</span>
-          </div>
-        </div>
+            <option>All Cities</option>
 
-        <div style={panel}>
-          <h3 style={{ marginTop: 0 }}>Movement Insights</h3>
+            {cities.map((item) => (
+              <option key={item} value={item}>
+                {item}
+              </option>
+            ))}
+          </select>
+        </label>
 
-          <div style={{ padding: "14px 0", borderBottom: "1px solid #253247" }}>
-            <div style={{ color: muted, fontSize: "12px" }}>Most Frequent Transition</div>
-            <div style={{ fontSize: "17px", fontWeight: 700, marginTop: "8px" }}>
-              {transitions.transitionMap[0]
-                ? `${transitions.transitionMap[0].from} → ${transitions.transitionMap[0].to}`
-                : "No transitions found"}
-            </div>
-            <div style={{ color: "#22D3EE", fontSize: "12px", marginTop: "5px" }}>
-              {formatNumber(transitions.transitionMap[0]?.count)} movements
-            </div>
-          </div>
+        <label style={{
+          color: muted,
+          fontSize: "12px",
+          display: "grid",
+          gap: "6px"
+        }}>
+          Area
 
-          <div style={{ padding: "14px 0", borderBottom: "1px solid #253247" }}>
-            <div style={{ color: muted, fontSize: "12px" }}>Total Movement Records</div>
-            <div style={{ fontSize: "22px", fontWeight: 700, marginTop: "8px" }}>
-              {formatNumber(transitions.totalTransitions)}
-            </div>
-          </div>
+          <select
+            style={selectStyle}
+            value={area}
+            onChange={(e) => setArea(e.target.value)}
+          >
+            <option>All Areas</option>
 
-          <div style={{ padding: "14px 0" }}>
-            <div style={{ color: muted, fontSize: "12px" }}>Repeat Device-Store Records</div>
-            <div style={{ fontSize: "22px", fontWeight: 700, marginTop: "8px" }}>
-              {formatNumber(repeatData.repeatRecords)}
-            </div>
-          </div>
-        </div>
+            {areas.map((item) => (
+              <option key={item} value={item}>
+                {item}
+              </option>
+            ))}
+          </select>
+        </label>
+
+        <button
+          onClick={resetFilters}
+          style={{
+            ...selectStyle,
+            background: "#334155",
+            cursor: "pointer"
+          }}
+        >
+          <RefreshCw
+            size={13}
+            style={{ verticalAlign: "middle" }}
+          />
+          {" "}Reset Filters
+        </button>
       </div>
 
+      {/* KPI Cards */}
+      <div style={{
+        display: "grid",
+        gridTemplateColumns: "repeat(auto-fit, minmax(185px, 1fr))",
+        gap: "14px"
+      }}>
+        <MetricCard
+          icon={<Users size={18} />}
+          title="Unique Devices"
+          value={format(uniqueDevices)}
+          subtitle="Distinct devices in journey data"
+          color="#38BDF8"
+        />
+
+        <MetricCard
+          icon={<Activity size={18} />}
+          title="Journey Visits"
+          value={format(totalJourneyVisits)}
+          subtitle="Sum of visits in journey records"
+          color="#13B8A6"
+        />
+
+        <MetricCard
+          icon={<Route size={18} />}
+          title="Store Transitions"
+          value={format(totalTransitions)}
+          subtitle="Total recorded store transitions"
+          color="#818CF8"
+        />
+
+        <MetricCard
+          icon={<Repeat size={18} />}
+          title="Repeat Visitors"
+          value={format(totalRepeatVisitors)}
+          subtitle="Sum across filtered store records"
+          color="#F59E0B"
+        />
+
+        <MetricCard
+          icon={<Clock size={18} />}
+          title="Peak Movement Hour"
+          value={peakHour?.hour || "—"}
+          subtitle={
+            peakHour
+              ? `${format(peakHour.visits)} visits`
+              : "No hourly data available"
+          }
+          color="#F472B6"
+        />
+
+        <MetricCard
+          icon={<MapPin size={18} />}
+          title="Avg. Stores Visited"
+          value={averageStores.toFixed(1)}
+          subtitle="Average unique stores per device"
+          color="#A78BFA"
+        />
+      </div>
+
+      {/* Hourly Mobility Trends */}
       <div style={panel}>
-        <h3 style={{ marginTop: 0 }}>Top Store-to-Store Transitions</h3>
-        <p style={{ color: muted, fontSize: "12px" }}>
-          Visits to different stores by the same device within six hours
-        </p>
+        <SectionTitle
+          title="Hourly Mobility Trends"
+          subtitle="Total recorded visits by arrival hour"
+        />
 
-        {topTransitions.length === 0 ? (
-          <p style={{ color: muted }}>No transitions available for this selection.</p>
-        ) : (
-          topTransitions.map((item, index) => (
-            <div key={`${item.from}-${item.to}`} style={{ marginBottom: "16px" }}>
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "space-between",
-                  fontSize: "13px",
-                  marginBottom: "7px",
-                  gap: "10px",
-                }}
-              >
-                <span>
-                  <span style={{ color: muted, marginRight: "10px" }}>{index + 1}.</span>
-                  {item.from} <span style={{ color: "#22D3EE" }}>→</span> {item.to}
-                </span>
-                <strong>{formatNumber(item.count)}</strong>
-              </div>
+        {hourlyData.length ? (
+          <ResponsiveContainer width="100%" height={300}>
+            <BarChart data={hourlyData}>
+              <CartesianGrid
+                stroke="#263448"
+                strokeDasharray="3 3"
+                vertical={false}
+              />
 
-              <div
-                style={{
-                  height: "8px",
-                  background: "#263449",
+              <XAxis
+                dataKey="hour"
+                stroke={muted}
+                tick={{ fill: muted, fontSize: 11 }}
+              />
+
+              <YAxis
+                stroke={muted}
+                tick={{ fill: muted, fontSize: 11 }}
+              />
+
+              <Tooltip
+                contentStyle={{
+                  background: "#111827",
+                  border: "1px solid #334155",
                   borderRadius: "8px",
-                  overflow: "hidden",
+                  color: "#F1F5F9"
                 }}
-              >
-                <div
-                  style={{
-                    width: `${(item.count / maxTransition) * 100}%`,
-                    height: "100%",
-                    background: "linear-gradient(90deg, #22D3EE, #6366F1)",
-                    borderRadius: "8px",
-                  }}
-                />
-              </div>
-            </div>
-          ))
+              />
+
+              <Bar
+                dataKey="visits"
+                name="Total Visits"
+                fill="#13B8A6"
+                radius={[5, 5, 0, 0]}
+              />
+            </BarChart>
+          </ResponsiveContainer>
+        ) : (
+          <p style={{ color: muted }}>
+            No hourly data available.
+          </p>
         )}
       </div>
 
+      {/* Store-to-Store Transitions */}
       <div style={panel}>
-        <h3 style={{ marginTop: 0 }}>Transition Details</h3>
+        <SectionTitle
+          title="Store-to-Store Transitions"
+          subtitle="Most frequent movement pairs between stores"
+        />
 
-        <div style={{ overflowX: "auto" }}>
-          <table style={{ width: "100%", borderCollapse: "collapse", minWidth: "500px" }}>
-            <thead>
-              <tr style={{ color: muted, textAlign: "left", borderBottom: "1px solid #334155" }}>
-                <th style={{ padding: "12px 8px" }}>Rank</th>
-                <th style={{ padding: "12px 8px" }}>Origin Store</th>
-                <th style={{ padding: "12px 8px" }}>Destination Store</th>
-                <th style={{ padding: "12px 8px" }}>Movement Count</th>
-              </tr>
-            </thead>
-            <tbody>
-              {storeTransitions.slice(0, 20).map((item, index) => (
-                <tr key={`${item.from}-${item.to}`} style={{ borderBottom: "1px solid #253247" }}>
-                  <td style={{ padding: "12px 8px", color: muted }}>{index + 1}</td>
-                  <td style={{ padding: "12px 8px" }}>{item.from}</td>
-                  <td style={{ padding: "12px 8px" }}>{item.to}</td>
-                  <td style={{ padding: "12px 8px", fontWeight: 600 }}>
-                    {formatNumber(item.count)}
-                  </td>
+        {transitionData.length ? (
+          <div style={{ overflowX: "auto" }}>
+            <table style={{
+              width: "100%",
+              minWidth: "650px",
+              borderCollapse: "collapse"
+            }}>
+              <thead>
+                <tr>
+                  {[
+                    "Rank",
+                    "Store A",
+                    "Store B",
+                    "Transitions",
+                    "Unique Devices",
+                    "Avg. Gap (Hours)"
+                  ].map((heading) => (
+                    <th key={heading} style={tableHeaderStyle()}>
+                      {heading}
+                    </th>
+                  ))}
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+
+              <tbody>
+                {transitionData.map((item, index) => (
+                  <tr key={`${item.from}-${item.to}-${index}`}>
+                    <td style={tableCellStyle()}>
+                      {index + 1}
+                    </td>
+
+                    <td style={tableCellStyle()}>
+                      {item.from}
+
+                      {item.fromArea && (
+                        <div style={{
+                          color: muted,
+                          fontSize: "11px"
+                        }}>
+                          {item.fromArea}
+                        </div>
+                      )}
+                    </td>
+
+                    <td style={{
+                      ...tableCellStyle(),
+                      color: "#38BDF8"
+                    }}>
+                      {item.to}
+
+                      {item.toArea && (
+                        <div style={{
+                          color: muted,
+                          fontSize: "11px"
+                        }}>
+                          {item.toArea}
+                        </div>
+                      )}
+                    </td>
+
+                    <td style={tableCellStyle()}>
+                      {format(item.count)}
+                    </td>
+
+                    <td style={tableCellStyle()}>
+                      {format(item.devices)}
+                    </td>
+
+                    <td style={tableCellStyle()}>
+                      {item.gap.toFixed(2)}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <p style={{ color: muted }}>
+            No transition data for these filters.
+          </p>
+        )}
+      </div>
+
+      {/* Repeat Visitor Analysis */}
+      <div style={panel}>
+        <SectionTitle
+          title="Repeat Visitor Analysis"
+          subtitle="Stores ranked by repeat visitor percentage"
+        />
+
+        {repeatData.length ? (
+          <>
+            <ResponsiveContainer width="100%" height={300}>
+              <BarChart
+                data={repeatData}
+                layout="vertical"
+                margin={{ left: 20, right: 25 }}
+              >
+                <CartesianGrid
+                  stroke="#263448"
+                  strokeDasharray="3 3"
+                  horizontal={false}
+                />
+
+                <XAxis
+                  type="number"
+                  domain={[0, 100]}
+                  stroke={muted}
+                  tick={{ fill: muted, fontSize: 11 }}
+                  unit="%"
+                />
+
+                <YAxis
+                  type="category"
+                  dataKey="store"
+                  stroke={muted}
+                  width={90}
+                  tick={{ fill: muted, fontSize: 10 }}
+                />
+
+                <Tooltip
+                  formatter={(value) => [
+                    `${num(value).toFixed(2)}%`,
+                    "Repeat Visitor %"
+                  ]}
+                  contentStyle={{
+                    background: "#111827",
+                    border: "1px solid #334155",
+                    borderRadius: "8px",
+                    color: "#F1F5F9"
+                  }}
+                />
+
+                <Bar
+                  dataKey="percentage"
+                  name="Repeat Visitor %"
+                  fill="#F59E0B"
+                  radius={[0, 5, 5, 0]}
+                />
+              </BarChart>
+            </ResponsiveContainer>
+
+            <div style={{
+              overflowX: "auto",
+              marginTop: "18px"
+            }}>
+              <table style={{
+                width: "100%",
+                minWidth: "550px",
+                borderCollapse: "collapse"
+              }}>
+                <thead>
+                  <tr>
+                    {[
+                      "Store ID",
+                      "Total Visits",
+                      "Unique Visitors",
+                      "Repeat Visitors",
+                      "Repeat Visitor %"
+                    ].map((heading) => (
+                      <th key={heading} style={tableHeaderStyle()}>
+                        {heading}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+
+                <tbody>
+                  {repeatData.map((item, index) => (
+                    <tr key={`${item.store}-${index}`}>
+                      <td style={tableCellStyle()}>
+                        {item.store}
+                      </td>
+
+                      <td style={tableCellStyle()}>
+                        {format(item.visits)}
+                      </td>
+
+                      <td style={tableCellStyle()}>
+                        {format(item.visitors)}
+                      </td>
+
+                      <td style={tableCellStyle()}>
+                        {format(item.repeatVisitors)}
+                      </td>
+
+                      <td style={{
+                        ...tableCellStyle(),
+                        color: "#F59E0B"
+                      }}>
+                        {item.percentage.toFixed(2)}%
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>
+        ) : (
+          <p style={{ color: muted }}>
+            No repeat visitor data available.
+          </p>
+        )}
+      </div>
+
+      {/* Device Journey Analysis */}
+      <div style={panel}>
+        <SectionTitle
+          title="Device Journey Analysis"
+          subtitle="Devices with the highest number of recorded visits"
+        />
+
+        {topJourneys.length ? (
+          <div style={{ overflowX: "auto" }}>
+            <table style={{
+              width: "100%",
+              minWidth: "850px",
+              borderCollapse: "collapse",
+              tableLayout: "fixed"
+            }}>
+              <colgroup>
+                <col style={{ width: "12%" }} />
+                <col style={{ width: "9%" }} />
+                <col style={{ width: "10%" }} />
+                <col style={{ width: "34%" }} />
+                <col style={{ width: "35%" }} />
+              </colgroup>
+
+              <thead>
+                <tr>
+                  {[
+                    "Device ID",
+                    "Total Visits",
+                    "Unique Stores",
+                    "Areas Visited",
+                    "Store Journey"
+                  ].map((heading) => (
+                    <th key={heading} style={tableHeaderStyle()}>
+                      {heading}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+
+              <tbody>
+                {topJourneys.map((row, index) => (
+                  <tr key={`${row.Device_ID}-${index}`}>
+                    <td style={{
+                      ...tableCellStyle(),
+                      verticalAlign: "top"
+                    }}>
+                      {row.Device_ID}
+                    </td>
+
+                    <td style={{
+                      ...tableCellStyle(),
+                      verticalAlign: "top"
+                    }}>
+                      {format(row.Total_Visits)}
+                    </td>
+
+                    <td style={{
+                      ...tableCellStyle(),
+                      verticalAlign: "top"
+                    }}>
+                      {format(row.Unique_Stores_Visited)}
+                    </td>
+
+                    <td style={{
+                      ...tableCellStyle(),
+                      verticalAlign: "top"
+                    }}>
+                      <TruncatedText
+                        value={row.Areas_Visited}
+                      />
+                    </td>
+
+                    <td style={{
+                      ...tableCellStyle(),
+                      verticalAlign: "top"
+                    }}>
+                      <TruncatedText
+                        value={row.Store_Journey}
+                        color="#38BDF8"
+                      />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <p style={{ color: muted }}>
+            No journey records available for the selected filters.
+          </p>
+        )}
+      </div>
+
+      {/* Mobility Summary */}
+      <div style={panel}>
+        <h3 style={{ margin: "0 0 16px" }}>
+          Mobility Summary
+        </h3>
+
+        <div style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))",
+          gap: "18px"
+        }}>
+          <div>
+            <MapPin size={18} color="#13B8A6" />
+
+            <h3 style={{ margin: "8px 0 4px" }}>
+              {country}
+            </h3>
+
+            <p style={{
+              color: muted,
+              fontSize: "12px",
+              margin: 0
+            }}>
+              Selected country
+            </p>
+          </div>
+
+          <div>
+            <MapPin size={18} color="#38BDF8" />
+
+            <h3 style={{ margin: "8px 0 4px" }}>
+              {city}
+            </h3>
+
+            <p style={{
+              color: muted,
+              fontSize: "12px",
+              margin: 0
+            }}>
+              Selected city
+            </p>
+          </div>
+
+          <div>
+            <Activity size={18} color="#818CF8" />
+
+            <h3 style={{ margin: "8px 0 4px" }}>
+              {repeatPercentage.toFixed(2)}%
+            </h3>
+
+            <p style={{
+              color: muted,
+              fontSize: "12px",
+              margin: 0
+            }}>
+              Repeat visitor percentage
+            </p>
+          </div>
         </div>
       </div>
+
+      <p style={{
+        color: muted,
+        fontSize: "11px",
+        lineHeight: 1.6,
+        margin: 0
+      }}>
+        Note: Repeat visitor totals are summed across store records.
+        The same visitor may appear at multiple stores, so these
+        totals should not be interpreted as globally distinct people.
+        Area filtering uses the available area fields in each dataset.
+      </p>
+
     </div>
   );
 }
